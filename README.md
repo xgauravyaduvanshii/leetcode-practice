@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1125)
+## Solved — Medium (1130)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -1993,6 +1993,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 2770 | [Maximum Number of Jumps to Reach the Last Index](https://leetcode.com/problems/maximum-number-of-jumps-to-reach-the-last-index/) | [medium/2770-maximum-number-of-jumps-to-reach-the-last-index.py](medium/2770-maximum-number-of-jumps-to-reach-the-last-index.py) · [medium/2770-maximum-number-of-jumps-to-reach-the-last-index.cs](medium/2770-maximum-number-of-jumps-to-reach-the-last-index.cs) |
 | 2771 | [Longest Non-decreasing Subarray From Two Arrays](https://leetcode.com/problems/longest-non-decreasing-subarray-from-two-arrays/) | [medium/2771-longest-non-decreasing-subarray-from-two-arrays.py](medium/2771-longest-non-decreasing-subarray-from-two-arrays.py) · [medium/2771-longest-non-decreasing-subarray-from-two-arrays.kt](medium/2771-longest-non-decreasing-subarray-from-two-arrays.kt) |
 | 2772 | [Apply Operations to Make All Array Elements Equal to Zero](https://leetcode.com/problems/apply-operations-to-make-all-array-elements-equal-to-zero/) | [medium/2772-apply-operations-to-make-all-array-elements-equal-to-zero.py](medium/2772-apply-operations-to-make-all-array-elements-equal-to-zero.py) · [medium/2772-apply-operations-to-make-all-array-elements-equal-to-zero.java](medium/2772-apply-operations-to-make-all-array-elements-equal-to-zero.java) |
+| 2779 | [Maximum Beauty of an Array After Applying Operation](https://leetcode.com/problems/maximum-beauty-of-an-array-after-applying-operation/) | [medium/2779-maximum-beauty-of-an-array-after-applying-operation.py](medium/2779-maximum-beauty-of-an-array-after-applying-operation.py) · [medium/2779-maximum-beauty-of-an-array-after-applying-operation.cpp](medium/2779-maximum-beauty-of-an-array-after-applying-operation.cpp) |
+| 2780 | [Minimum Index of a Valid Split](https://leetcode.com/problems/minimum-index-of-a-valid-split/) | [medium/2780-minimum-index-of-a-valid-split.py](medium/2780-minimum-index-of-a-valid-split.py) · [medium/2780-minimum-index-of-a-valid-split.js](medium/2780-minimum-index-of-a-valid-split.js) |
+| 2785 | [Sort Vowels in a String](https://leetcode.com/problems/sort-vowels-in-a-string/) | [medium/2785-sort-vowels-in-a-string.py](medium/2785-sort-vowels-in-a-string.py) · [medium/2785-sort-vowels-in-a-string.go](medium/2785-sort-vowels-in-a-string.go) |
+| 2786 | [Visit Array Positions to Maximize Score](https://leetcode.com/problems/visit-array-positions-to-maximize-score/) | [medium/2786-visit-array-positions-to-maximize-score.py](medium/2786-visit-array-positions-to-maximize-score.py) · [medium/2786-visit-array-positions-to-maximize-score.rs](medium/2786-visit-array-positions-to-maximize-score.rs) |
+| 2787 | [Ways to Express an Integer as Sum of Powers](https://leetcode.com/problems/ways-to-express-an-integer-as-sum-of-powers/) | [medium/2787-ways-to-express-an-integer-as-sum-of-powers.py](medium/2787-ways-to-express-an-integer-as-sum-of-powers.py) · [medium/2787-ways-to-express-an-integer-as-sum-of-powers.ts](medium/2787-ways-to-express-an-integer-as-sum-of-powers.ts) |
 | 3115 | [Maximum Prime Difference](https://leetcode.com/problems/maximum-prime-difference/) | [medium/3115-maximum-prime-difference.py](medium/3115-maximum-prime-difference.py) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
@@ -2763,4 +2768,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2739**
+**Total solved: 2744**
