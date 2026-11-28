@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1130)
+## Solved — Medium (1135)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -1998,6 +1998,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 2785 | [Sort Vowels in a String](https://leetcode.com/problems/sort-vowels-in-a-string/) | [medium/2785-sort-vowels-in-a-string.py](medium/2785-sort-vowels-in-a-string.py) · [medium/2785-sort-vowels-in-a-string.go](medium/2785-sort-vowels-in-a-string.go) |
 | 2786 | [Visit Array Positions to Maximize Score](https://leetcode.com/problems/visit-array-positions-to-maximize-score/) | [medium/2786-visit-array-positions-to-maximize-score.py](medium/2786-visit-array-positions-to-maximize-score.py) · [medium/2786-visit-array-positions-to-maximize-score.rs](medium/2786-visit-array-positions-to-maximize-score.rs) |
 | 2787 | [Ways to Express an Integer as Sum of Powers](https://leetcode.com/problems/ways-to-express-an-integer-as-sum-of-powers/) | [medium/2787-ways-to-express-an-integer-as-sum-of-powers.py](medium/2787-ways-to-express-an-integer-as-sum-of-powers.py) · [medium/2787-ways-to-express-an-integer-as-sum-of-powers.ts](medium/2787-ways-to-express-an-integer-as-sum-of-powers.ts) |
+| 2789 | [Largest Element in an Array after Merge Operations](https://leetcode.com/problems/largest-element-in-an-array-after-merge-operations/) | [medium/2789-largest-element-in-an-array-after-merge-operations.py](medium/2789-largest-element-in-an-array-after-merge-operations.py) · [medium/2789-largest-element-in-an-array-after-merge-operations.cs](medium/2789-largest-element-in-an-array-after-merge-operations.cs) |
+| 2799 | [Count Complete Subarrays in an Array](https://leetcode.com/problems/count-complete-subarrays-in-an-array/) | [medium/2799-count-complete-subarrays-in-an-array.py](medium/2799-count-complete-subarrays-in-an-array.py) · [medium/2799-count-complete-subarrays-in-an-array.kt](medium/2799-count-complete-subarrays-in-an-array.kt) |
+| 2800 | [Shortest String That Contains Three Strings](https://leetcode.com/problems/shortest-string-that-contains-three-strings/) | [medium/2800-shortest-string-that-contains-three-strings.py](medium/2800-shortest-string-that-contains-three-strings.py) · [medium/2800-shortest-string-that-contains-three-strings.java](medium/2800-shortest-string-that-contains-three-strings.java) |
+| 2807 | [Insert Greatest Common Divisors in Linked List](https://leetcode.com/problems/insert-greatest-common-divisors-in-linked-list/) | [medium/2807-insert-greatest-common-divisors-in-linked-list.py](medium/2807-insert-greatest-common-divisors-in-linked-list.py) · [medium/2807-insert-greatest-common-divisors-in-linked-list.cpp](medium/2807-insert-greatest-common-divisors-in-linked-list.cpp) |
+| 2808 | [Minimum Seconds to Equalize a Circular Array](https://leetcode.com/problems/minimum-seconds-to-equalize-a-circular-array/) | [medium/2808-minimum-seconds-to-equalize-a-circular-array.py](medium/2808-minimum-seconds-to-equalize-a-circular-array.py) · [medium/2808-minimum-seconds-to-equalize-a-circular-array.js](medium/2808-minimum-seconds-to-equalize-a-circular-array.js) |
 | 3115 | [Maximum Prime Difference](https://leetcode.com/problems/maximum-prime-difference/) | [medium/3115-maximum-prime-difference.py](medium/3115-maximum-prime-difference.py) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
@@ -2768,4 +2773,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2744**
+**Total solved: 2749**
