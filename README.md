@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1145)
+## Solved — Medium (1150)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2013,6 +2013,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 2830 | [Maximize the Profit as the Salesman](https://leetcode.com/problems/maximize-the-profit-as-the-salesman/) | [medium/2830-maximize-the-profit-as-the-salesman.py](medium/2830-maximize-the-profit-as-the-salesman.py) · [medium/2830-maximize-the-profit-as-the-salesman.js](medium/2830-maximize-the-profit-as-the-salesman.js) |
 | 2831 | [Find the Longest Equal Subarray](https://leetcode.com/problems/find-the-longest-equal-subarray/) | [medium/2831-find-the-longest-equal-subarray.py](medium/2831-find-the-longest-equal-subarray.py) · [medium/2831-find-the-longest-equal-subarray.go](medium/2831-find-the-longest-equal-subarray.go) |
 | 2834 | [Find the Minimum Possible Sum of a Beautiful Array](https://leetcode.com/problems/find-the-minimum-possible-sum-of-a-beautiful-array/) | [medium/2834-find-the-minimum-possible-sum-of-a-beautiful-array.py](medium/2834-find-the-minimum-possible-sum-of-a-beautiful-array.py) · [medium/2834-find-the-minimum-possible-sum-of-a-beautiful-array.rs](medium/2834-find-the-minimum-possible-sum-of-a-beautiful-array.rs) |
+| 2840 | [Check if Strings Can be Made Equal With Operations II](https://leetcode.com/problems/check-if-strings-can-be-made-equal-with-operations-ii/) | [medium/2840-check-if-strings-can-be-made-equal-with-operations-ii.py](medium/2840-check-if-strings-can-be-made-equal-with-operations-ii.py) · [medium/2840-check-if-strings-can-be-made-equal-with-operations-ii.ts](medium/2840-check-if-strings-can-be-made-equal-with-operations-ii.ts) |
+| 2841 | [Maximum Sum of Almost Unique Subarray](https://leetcode.com/problems/maximum-sum-of-almost-unique-subarray/) | [medium/2841-maximum-sum-of-almost-unique-subarray.py](medium/2841-maximum-sum-of-almost-unique-subarray.py) · [medium/2841-maximum-sum-of-almost-unique-subarray.cs](medium/2841-maximum-sum-of-almost-unique-subarray.cs) |
+| 2844 | [Minimum Operations to Make a Special Number](https://leetcode.com/problems/minimum-operations-to-make-a-special-number/) | [medium/2844-minimum-operations-to-make-a-special-number.py](medium/2844-minimum-operations-to-make-a-special-number.py) · [medium/2844-minimum-operations-to-make-a-special-number.kt](medium/2844-minimum-operations-to-make-a-special-number.kt) |
+| 2845 | [Count of Interesting Subarrays](https://leetcode.com/problems/count-of-interesting-subarrays/) | [medium/2845-count-of-interesting-subarrays.py](medium/2845-count-of-interesting-subarrays.py) · [medium/2845-count-of-interesting-subarrays.java](medium/2845-count-of-interesting-subarrays.java) |
+| 2850 | [Minimum Moves to Spread Stones Over Grid](https://leetcode.com/problems/minimum-moves-to-spread-stones-over-grid/) | [medium/2850-minimum-moves-to-spread-stones-over-grid.py](medium/2850-minimum-moves-to-spread-stones-over-grid.py) · [medium/2850-minimum-moves-to-spread-stones-over-grid.cpp](medium/2850-minimum-moves-to-spread-stones-over-grid.cpp) |
 | 3115 | [Maximum Prime Difference](https://leetcode.com/problems/maximum-prime-difference/) | [medium/3115-maximum-prime-difference.py](medium/3115-maximum-prime-difference.py) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
@@ -2783,4 +2788,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2759**
+**Total solved: 2764**
