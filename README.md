@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1150)
+## Solved — Medium (1155)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2018,6 +2018,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 2844 | [Minimum Operations to Make a Special Number](https://leetcode.com/problems/minimum-operations-to-make-a-special-number/) | [medium/2844-minimum-operations-to-make-a-special-number.py](medium/2844-minimum-operations-to-make-a-special-number.py) · [medium/2844-minimum-operations-to-make-a-special-number.kt](medium/2844-minimum-operations-to-make-a-special-number.kt) |
 | 2845 | [Count of Interesting Subarrays](https://leetcode.com/problems/count-of-interesting-subarrays/) | [medium/2845-count-of-interesting-subarrays.py](medium/2845-count-of-interesting-subarrays.py) · [medium/2845-count-of-interesting-subarrays.java](medium/2845-count-of-interesting-subarrays.java) |
 | 2850 | [Minimum Moves to Spread Stones Over Grid](https://leetcode.com/problems/minimum-moves-to-spread-stones-over-grid/) | [medium/2850-minimum-moves-to-spread-stones-over-grid.py](medium/2850-minimum-moves-to-spread-stones-over-grid.py) · [medium/2850-minimum-moves-to-spread-stones-over-grid.cpp](medium/2850-minimum-moves-to-spread-stones-over-grid.cpp) |
+| 2856 | [Minimum Array Length After Pair Removals](https://leetcode.com/problems/minimum-array-length-after-pair-removals/) | [medium/2856-minimum-array-length-after-pair-removals.py](medium/2856-minimum-array-length-after-pair-removals.py) · [medium/2856-minimum-array-length-after-pair-removals.js](medium/2856-minimum-array-length-after-pair-removals.js) |
+| 2857 | [Count Pairs of Points With Distance k](https://leetcode.com/problems/count-pairs-of-points-with-distance-k/) | [medium/2857-count-pairs-of-points-with-distance-k.py](medium/2857-count-pairs-of-points-with-distance-k.py) · [medium/2857-count-pairs-of-points-with-distance-k.go](medium/2857-count-pairs-of-points-with-distance-k.go) |
+| 2860 | [Happy Students](https://leetcode.com/problems/happy-students/) | [medium/2860-happy-students.py](medium/2860-happy-students.py) · [medium/2860-happy-students.rs](medium/2860-happy-students.rs) |
+| 2861 | [Maximum Number of Alloys](https://leetcode.com/problems/maximum-number-of-alloys/) | [medium/2861-maximum-number-of-alloys.py](medium/2861-maximum-number-of-alloys.py) · [medium/2861-maximum-number-of-alloys.ts](medium/2861-maximum-number-of-alloys.ts) |
+| 2865 | [Beautiful Towers I](https://leetcode.com/problems/beautiful-towers-i/) | [medium/2865-beautiful-towers-i.py](medium/2865-beautiful-towers-i.py) · [medium/2865-beautiful-towers-i.cs](medium/2865-beautiful-towers-i.cs) |
 | 3115 | [Maximum Prime Difference](https://leetcode.com/problems/maximum-prime-difference/) | [medium/3115-maximum-prime-difference.py](medium/3115-maximum-prime-difference.py) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
@@ -2788,4 +2793,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2764**
+**Total solved: 2769**
