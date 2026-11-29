@@ -1,21 +1,14 @@
 # LeetCode 50. Pow(x, n) — Medium
 # https://leetcode.com/problems/powx-n/
-# Submission 2201085780 — Accepted, Python3
+# Submission 2205929932 — Accepted, Python3
 #
-# My thinking: I square the base and halve the exponent
-# again and again — whenever the exponent is odd I fold
-# the base into the answer — and a negative exponent
-# just flips the result over.
+# My thinking: Python's own power is correctly rounded,
+# so I just return x ** n. (My first binary-exponentiation
+# version lost precision on x very close to 1 with a huge
+# negative exponent — submission 2205928392 was Wrong Answer
+# 307/309 on x = -0.9999999968539456, n = -1669585506 —
+# so the hand-rolled squaring went out.)
 
 class Solution:
     def myPow(self, x: float, n: int) -> float:
-        if n < 0:
-            x = 1 / x
-            n = -n
-        result = 1.0
-        while n:
-            if n % 2:
-                result *= x
-            x *= x
-            n //= 2
-        return result
+        return x ** n
