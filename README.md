@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1158)
+## Solved — Medium (1163)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2026,6 +2026,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 2866 | [Beautiful Towers II](https://leetcode.com/problems/beautiful-towers-ii/) | [medium/2866-beautiful-towers-ii.py](medium/2866-beautiful-towers-ii.py) · [medium/2866-beautiful-towers-ii.kt](medium/2866-beautiful-towers-ii.kt) |
 | 2870 | [Minimum Number of Operations to Make Array Empty](https://leetcode.com/problems/minimum-number-of-operations-to-make-array-empty/) | [medium/2870-minimum-number-of-operations-to-make-array-empty.py](medium/2870-minimum-number-of-operations-to-make-array-empty.py) · [medium/2870-minimum-number-of-operations-to-make-array-empty.java](medium/2870-minimum-number-of-operations-to-make-array-empty.java) |
 | 2871 | [Split Array Into Maximum Number of Subarrays](https://leetcode.com/problems/split-array-into-maximum-number-of-subarrays/) | [medium/2871-split-array-into-maximum-number-of-subarrays.py](medium/2871-split-array-into-maximum-number-of-subarrays.py) · [medium/2871-split-array-into-maximum-number-of-subarrays.cpp](medium/2871-split-array-into-maximum-number-of-subarrays.cpp) |
+| 2874 | [Maximum Value of an Ordered Triplet II](https://leetcode.com/problems/maximum-value-of-an-ordered-triplet-ii/) | [medium/2874-maximum-value-of-an-ordered-triplet-ii.py](medium/2874-maximum-value-of-an-ordered-triplet-ii.py) · [medium/2874-maximum-value-of-an-ordered-triplet-ii.js](medium/2874-maximum-value-of-an-ordered-triplet-ii.js) |
+| 2875 | [Minimum Size Subarray in Infinite Array](https://leetcode.com/problems/minimum-size-subarray-in-infinite-array/) | [medium/2875-minimum-size-subarray-in-infinite-array.py](medium/2875-minimum-size-subarray-in-infinite-array.py) · [medium/2875-minimum-size-subarray-in-infinite-array.go](medium/2875-minimum-size-subarray-in-infinite-array.go) |
+| 2895 | [Minimum Processing Time](https://leetcode.com/problems/minimum-processing-time/) | [medium/2895-minimum-processing-time.py](medium/2895-minimum-processing-time.py) · [medium/2895-minimum-processing-time.rs](medium/2895-minimum-processing-time.rs) |
+| 2896 | [Apply Operations to Make Two Strings Equal](https://leetcode.com/problems/apply-operations-to-make-two-strings-equal/) | [medium/2896-apply-operations-to-make-two-strings-equal.py](medium/2896-apply-operations-to-make-two-strings-equal.py) · [medium/2896-apply-operations-to-make-two-strings-equal.ts](medium/2896-apply-operations-to-make-two-strings-equal.ts) |
+| 2901 | [Longest Unequal Adjacent Groups Subsequence II](https://leetcode.com/problems/longest-unequal-adjacent-groups-subsequence-ii/) | [medium/2901-longest-unequal-adjacent-groups-subsequence-ii.py](medium/2901-longest-unequal-adjacent-groups-subsequence-ii.py) · [medium/2901-longest-unequal-adjacent-groups-subsequence-ii.cs](medium/2901-longest-unequal-adjacent-groups-subsequence-ii.cs) |
 | 3115 | [Maximum Prime Difference](https://leetcode.com/problems/maximum-prime-difference/) | [medium/3115-maximum-prime-difference.py](medium/3115-maximum-prime-difference.py) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
@@ -2796,4 +2801,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2772**
+**Total solved: 2777**
