@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1207)
+## Solved — Medium (1212)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2075,6 +2075,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3016 | [Minimum Number of Pushes to Type Word II](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-ii/) | [medium/3016-minimum-number-of-pushes-to-type-word-ii.py](medium/3016-minimum-number-of-pushes-to-type-word-ii.py) · [medium/3016-minimum-number-of-pushes-to-type-word-ii.cpp](medium/3016-minimum-number-of-pushes-to-type-word-ii.cpp) |
 | 3020 | [Find the Maximum Number of Elements in Subset](https://leetcode.com/problems/find-the-maximum-number-of-elements-in-subset/) | [medium/3020-find-the-maximum-number-of-elements-in-subset.py](medium/3020-find-the-maximum-number-of-elements-in-subset.py) · [medium/3020-find-the-maximum-number-of-elements-in-subset.js](medium/3020-find-the-maximum-number-of-elements-in-subset.js) |
 | 3021 | [Alice and Bob Playing Flower Game](https://leetcode.com/problems/alice-and-bob-playing-flower-game/) | [medium/3021-alice-and-bob-playing-flower-game.py](medium/3021-alice-and-bob-playing-flower-game.py) · [medium/3021-alice-and-bob-playing-flower-game.go](medium/3021-alice-and-bob-playing-flower-game.go) |
+| 3025 | [Find the Number of Ways to Place People I](https://leetcode.com/problems/find-the-number-of-ways-to-place-people-i/) | [medium/3025-find-the-number-of-ways-to-place-people-i.py](medium/3025-find-the-number-of-ways-to-place-people-i.py) · [medium/3025-find-the-number-of-ways-to-place-people-i.rs](medium/3025-find-the-number-of-ways-to-place-people-i.rs) |
+| 3026 | [Maximum Good Subarray Sum](https://leetcode.com/problems/maximum-good-subarray-sum/) | [medium/3026-maximum-good-subarray-sum.py](medium/3026-maximum-good-subarray-sum.py) · [medium/3026-maximum-good-subarray-sum.ts](medium/3026-maximum-good-subarray-sum.ts) |
+| 3029 | [Minimum Time to Revert Word to Initial State I](https://leetcode.com/problems/minimum-time-to-revert-word-to-initial-state-i/) | [medium/3029-minimum-time-to-revert-word-to-initial-state-i.py](medium/3029-minimum-time-to-revert-word-to-initial-state-i.py) · [medium/3029-minimum-time-to-revert-word-to-initial-state-i.cs](medium/3029-minimum-time-to-revert-word-to-initial-state-i.cs) |
+| 3030 | [Find the Grid of Region Average](https://leetcode.com/problems/find-the-grid-of-region-average/) | [medium/3030-find-the-grid-of-region-average.py](medium/3030-find-the-grid-of-region-average.py) · [medium/3030-find-the-grid-of-region-average.kt](medium/3030-find-the-grid-of-region-average.kt) |
+| 3034 | [Number of Subarrays That Match a Pattern I](https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i/) | [medium/3034-number-of-subarrays-that-match-a-pattern-i.py](medium/3034-number-of-subarrays-that-match-a-pattern-i.py) · [medium/3034-number-of-subarrays-that-match-a-pattern-i.java](medium/3034-number-of-subarrays-that-match-a-pattern-i.java) |
 | 3115 | [Maximum Prime Difference](https://leetcode.com/problems/maximum-prime-difference/) | [medium/3115-maximum-prime-difference.py](medium/3115-maximum-prime-difference.py) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
@@ -2845,4 +2850,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2821**
+**Total solved: 2826**
