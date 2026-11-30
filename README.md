@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1247)
+## Solved — Medium (1252)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2116,6 +2116,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3133 | [Minimum Array End](https://leetcode.com/problems/minimum-array-end/) | [medium/3133-minimum-array-end.py](medium/3133-minimum-array-end.py) · [medium/3133-minimum-array-end.cpp](medium/3133-minimum-array-end.cpp) |
 | 3137 | [Minimum Number of Operations to Make Word K-Periodic](https://leetcode.com/problems/minimum-number-of-operations-to-make-word-k-periodic/) | [medium/3137-minimum-number-of-operations-to-make-word-k-periodic.py](medium/3137-minimum-number-of-operations-to-make-word-k-periodic.py) · [medium/3137-minimum-number-of-operations-to-make-word-k-periodic.js](medium/3137-minimum-number-of-operations-to-make-word-k-periodic.js) |
 | 3138 | [Minimum Length of Anagram Concatenation](https://leetcode.com/problems/minimum-length-of-anagram-concatenation/) | [medium/3138-minimum-length-of-anagram-concatenation.py](medium/3138-minimum-length-of-anagram-concatenation.py) · [medium/3138-minimum-length-of-anagram-concatenation.go](medium/3138-minimum-length-of-anagram-concatenation.go) |
+| 3143 | [Maximum Points Inside the Square](https://leetcode.com/problems/maximum-points-inside-the-square/) | [medium/3143-maximum-points-inside-the-square.py](medium/3143-maximum-points-inside-the-square.py) · [medium/3143-maximum-points-inside-the-square.rs](medium/3143-maximum-points-inside-the-square.rs) |
+| 3144 | [Minimum Substring Partition of Equal Character Frequency](https://leetcode.com/problems/minimum-substring-partition-of-equal-character-frequency/) | [medium/3144-minimum-substring-partition-of-equal-character-frequency.py](medium/3144-minimum-substring-partition-of-equal-character-frequency.py) · [medium/3144-minimum-substring-partition-of-equal-character-frequency.ts](medium/3144-minimum-substring-partition-of-equal-character-frequency.ts) |
+| 3147 | [Taking Maximum Energy From the Mystic Dungeon](https://leetcode.com/problems/taking-maximum-energy-from-the-mystic-dungeon/) | [medium/3147-taking-maximum-energy-from-the-mystic-dungeon.py](medium/3147-taking-maximum-energy-from-the-mystic-dungeon.py) · [medium/3147-taking-maximum-energy-from-the-mystic-dungeon.cs](medium/3147-taking-maximum-energy-from-the-mystic-dungeon.cs) |
+| 3148 | [Maximum Difference Score in a Grid](https://leetcode.com/problems/maximum-difference-score-in-a-grid/) | [medium/3148-maximum-difference-score-in-a-grid.py](medium/3148-maximum-difference-score-in-a-grid.py) · [medium/3148-maximum-difference-score-in-a-grid.kt](medium/3148-maximum-difference-score-in-a-grid.kt) |
+| 3152 | [Special Array II](https://leetcode.com/problems/special-array-ii/) | [medium/3152-special-array-ii.py](medium/3152-special-array-ii.py) · [medium/3152-special-array-ii.java](medium/3152-special-array-ii.java) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
@@ -2885,4 +2890,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2861**
+**Total solved: 2866**
