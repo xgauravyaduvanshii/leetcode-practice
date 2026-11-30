@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1212)
+## Solved — Medium (1217)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2080,6 +2080,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3029 | [Minimum Time to Revert Word to Initial State I](https://leetcode.com/problems/minimum-time-to-revert-word-to-initial-state-i/) | [medium/3029-minimum-time-to-revert-word-to-initial-state-i.py](medium/3029-minimum-time-to-revert-word-to-initial-state-i.py) · [medium/3029-minimum-time-to-revert-word-to-initial-state-i.cs](medium/3029-minimum-time-to-revert-word-to-initial-state-i.cs) |
 | 3030 | [Find the Grid of Region Average](https://leetcode.com/problems/find-the-grid-of-region-average/) | [medium/3030-find-the-grid-of-region-average.py](medium/3030-find-the-grid-of-region-average.py) · [medium/3030-find-the-grid-of-region-average.kt](medium/3030-find-the-grid-of-region-average.kt) |
 | 3034 | [Number of Subarrays That Match a Pattern I](https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i/) | [medium/3034-number-of-subarrays-that-match-a-pattern-i.py](medium/3034-number-of-subarrays-that-match-a-pattern-i.py) · [medium/3034-number-of-subarrays-that-match-a-pattern-i.java](medium/3034-number-of-subarrays-that-match-a-pattern-i.java) |
+| 3035 | [Maximum Palindromes After Operations](https://leetcode.com/problems/maximum-palindromes-after-operations/) | [medium/3035-maximum-palindromes-after-operations.py](medium/3035-maximum-palindromes-after-operations.py) · [medium/3035-maximum-palindromes-after-operations.cpp](medium/3035-maximum-palindromes-after-operations.cpp) |
+| 3039 | [Apply Operations to Make String Empty](https://leetcode.com/problems/apply-operations-to-make-string-empty/) | [medium/3039-apply-operations-to-make-string-empty.py](medium/3039-apply-operations-to-make-string-empty.py) · [medium/3039-apply-operations-to-make-string-empty.js](medium/3039-apply-operations-to-make-string-empty.js) |
+| 3040 | [Maximum Number of Operations With the Same Score II](https://leetcode.com/problems/maximum-number-of-operations-with-the-same-score-ii/) | [medium/3040-maximum-number-of-operations-with-the-same-score-ii.py](medium/3040-maximum-number-of-operations-with-the-same-score-ii.py) · [medium/3040-maximum-number-of-operations-with-the-same-score-ii.go](medium/3040-maximum-number-of-operations-with-the-same-score-ii.go) |
+| 3043 | [Find the Length of the Longest Common Prefix](https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix/) | [medium/3043-find-the-length-of-the-longest-common-prefix.py](medium/3043-find-the-length-of-the-longest-common-prefix.py) · [medium/3043-find-the-length-of-the-longest-common-prefix.rs](medium/3043-find-the-length-of-the-longest-common-prefix.rs) |
+| 3044 | [Most Frequent Prime](https://leetcode.com/problems/most-frequent-prime/) | [medium/3044-most-frequent-prime.py](medium/3044-most-frequent-prime.py) · [medium/3044-most-frequent-prime.ts](medium/3044-most-frequent-prime.ts) |
 | 3115 | [Maximum Prime Difference](https://leetcode.com/problems/maximum-prime-difference/) | [medium/3115-maximum-prime-difference.py](medium/3115-maximum-prime-difference.py) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
@@ -2850,4 +2855,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2826**
+**Total solved: 2831**
