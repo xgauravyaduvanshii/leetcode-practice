@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1252)
+## Solved — Medium (1257)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2121,6 +2121,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3147 | [Taking Maximum Energy From the Mystic Dungeon](https://leetcode.com/problems/taking-maximum-energy-from-the-mystic-dungeon/) | [medium/3147-taking-maximum-energy-from-the-mystic-dungeon.py](medium/3147-taking-maximum-energy-from-the-mystic-dungeon.py) · [medium/3147-taking-maximum-energy-from-the-mystic-dungeon.cs](medium/3147-taking-maximum-energy-from-the-mystic-dungeon.cs) |
 | 3148 | [Maximum Difference Score in a Grid](https://leetcode.com/problems/maximum-difference-score-in-a-grid/) | [medium/3148-maximum-difference-score-in-a-grid.py](medium/3148-maximum-difference-score-in-a-grid.py) · [medium/3148-maximum-difference-score-in-a-grid.kt](medium/3148-maximum-difference-score-in-a-grid.kt) |
 | 3152 | [Special Array II](https://leetcode.com/problems/special-array-ii/) | [medium/3152-special-array-ii.py](medium/3152-special-array-ii.py) · [medium/3152-special-array-ii.java](medium/3152-special-array-ii.java) |
+| 3153 | [Sum of Digit Differences of All Pairs](https://leetcode.com/problems/sum-of-digit-differences-of-all-pairs/) | [medium/3153-sum-of-digit-differences-of-all-pairs.py](medium/3153-sum-of-digit-differences-of-all-pairs.py) · [medium/3153-sum-of-digit-differences-of-all-pairs.cpp](medium/3153-sum-of-digit-differences-of-all-pairs.cpp) |
+| 3159 | [Find Occurrences of an Element in an Array](https://leetcode.com/problems/find-occurrences-of-an-element-in-an-array/) | [medium/3159-find-occurrences-of-an-element-in-an-array.py](medium/3159-find-occurrences-of-an-element-in-an-array.py) · [medium/3159-find-occurrences-of-an-element-in-an-array.js](medium/3159-find-occurrences-of-an-element-in-an-array.js) |
+| 3160 | [Find the Number of Distinct Colors Among the Balls](https://leetcode.com/problems/find-the-number-of-distinct-colors-among-the-balls/) | [medium/3160-find-the-number-of-distinct-colors-among-the-balls.py](medium/3160-find-the-number-of-distinct-colors-among-the-balls.py) · [medium/3160-find-the-number-of-distinct-colors-among-the-balls.go](medium/3160-find-the-number-of-distinct-colors-among-the-balls.go) |
+| 3163 | [String Compression III](https://leetcode.com/problems/string-compression-iii/) | [medium/3163-string-compression-iii.py](medium/3163-string-compression-iii.py) · [medium/3163-string-compression-iii.rs](medium/3163-string-compression-iii.rs) |
+| 3164 | [Find the Number of Good Pairs II](https://leetcode.com/problems/find-the-number-of-good-pairs-ii/) | [medium/3164-find-the-number-of-good-pairs-ii.py](medium/3164-find-the-number-of-good-pairs-ii.py) · [medium/3164-find-the-number-of-good-pairs-ii.ts](medium/3164-find-the-number-of-good-pairs-ii.ts) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
@@ -2890,4 +2895,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2866**
+**Total solved: 2871**
