@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1183)
+## Solved — Medium (1188)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2051,6 +2051,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 2943 | [Maximize Area of Square Hole in Grid](https://leetcode.com/problems/maximize-area-of-square-hole-in-grid/) | [medium/2943-maximize-area-of-square-hole-in-grid.py](medium/2943-maximize-area-of-square-hole-in-grid.py) · [medium/2943-maximize-area-of-square-hole-in-grid.java](medium/2943-maximize-area-of-square-hole-in-grid.java) |
 | 2944 | [Minimum Number of Coins for Fruits](https://leetcode.com/problems/minimum-number-of-coins-for-fruits/) | [medium/2944-minimum-number-of-coins-for-fruits.py](medium/2944-minimum-number-of-coins-for-fruits.py) · [medium/2944-minimum-number-of-coins-for-fruits.cpp](medium/2944-minimum-number-of-coins-for-fruits.cpp) |
 | 2947 | [Count Beautiful Substrings I](https://leetcode.com/problems/count-beautiful-substrings-i/) | [medium/2947-count-beautiful-substrings-i.py](medium/2947-count-beautiful-substrings-i.py) · [medium/2947-count-beautiful-substrings-i.js](medium/2947-count-beautiful-substrings-i.js) |
+| 2948 | [Make Lexicographically Smallest Array by Swapping Elements](https://leetcode.com/problems/make-lexicographically-smallest-array-by-swapping-elements/) | [medium/2948-make-lexicographically-smallest-array-by-swapping-elements.py](medium/2948-make-lexicographically-smallest-array-by-swapping-elements.py) · [medium/2948-make-lexicographically-smallest-array-by-swapping-elements.go](medium/2948-make-lexicographically-smallest-array-by-swapping-elements.go) |
+| 2952 | [Minimum Number of Coins to be Added](https://leetcode.com/problems/minimum-number-of-coins-to-be-added/) | [medium/2952-minimum-number-of-coins-to-be-added.py](medium/2952-minimum-number-of-coins-to-be-added.py) · [medium/2952-minimum-number-of-coins-to-be-added.rs](medium/2952-minimum-number-of-coins-to-be-added.rs) |
+| 2957 | [Remove Adjacent Almost-Equal Characters](https://leetcode.com/problems/remove-adjacent-almost-equal-characters/) | [medium/2957-remove-adjacent-almost-equal-characters.py](medium/2957-remove-adjacent-almost-equal-characters.py) · [medium/2957-remove-adjacent-almost-equal-characters.ts](medium/2957-remove-adjacent-almost-equal-characters.ts) |
+| 2958 | [Length of Longest Subarray With at Most K Frequency](https://leetcode.com/problems/length-of-longest-subarray-with-at-most-k-frequency/) | [medium/2958-length-of-longest-subarray-with-at-most-k-frequency.py](medium/2958-length-of-longest-subarray-with-at-most-k-frequency.py) · [medium/2958-length-of-longest-subarray-with-at-most-k-frequency.cs](medium/2958-length-of-longest-subarray-with-at-most-k-frequency.cs) |
+| 2961 | [Double Modular Exponentiation](https://leetcode.com/problems/double-modular-exponentiation/) | [medium/2961-double-modular-exponentiation.py](medium/2961-double-modular-exponentiation.py) · [medium/2961-double-modular-exponentiation.kt](medium/2961-double-modular-exponentiation.kt) |
 | 3115 | [Maximum Prime Difference](https://leetcode.com/problems/maximum-prime-difference/) | [medium/3115-maximum-prime-difference.py](medium/3115-maximum-prime-difference.py) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
@@ -2821,4 +2826,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2797**
+**Total solved: 2802**
