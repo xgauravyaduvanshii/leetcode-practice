@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1232)
+## Solved — Medium (1237)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2100,6 +2100,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3091 | [Apply Operations to Make Sum of Array Greater Than or Equal to K](https://leetcode.com/problems/apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k/) | [medium/3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k.py](medium/3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k.py) · [medium/3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k.js](medium/3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k.js) |
 | 3092 | [Most Frequent IDs](https://leetcode.com/problems/most-frequent-ids/) | [medium/3092-most-frequent-ids.py](medium/3092-most-frequent-ids.py) · [medium/3092-most-frequent-ids.go](medium/3092-most-frequent-ids.go) |
 | 3096 | [Minimum Levels to Gain More Points](https://leetcode.com/problems/minimum-levels-to-gain-more-points/) | [medium/3096-minimum-levels-to-gain-more-points.py](medium/3096-minimum-levels-to-gain-more-points.py) · [medium/3096-minimum-levels-to-gain-more-points.rs](medium/3096-minimum-levels-to-gain-more-points.rs) |
+| 3097 | [Shortest Subarray With OR at Least K II](https://leetcode.com/problems/shortest-subarray-with-or-at-least-k-ii/) | [medium/3097-shortest-subarray-with-or-at-least-k-ii.py](medium/3097-shortest-subarray-with-or-at-least-k-ii.py) · [medium/3097-shortest-subarray-with-or-at-least-k-ii.ts](medium/3097-shortest-subarray-with-or-at-least-k-ii.ts) |
+| 3100 | [Water Bottles II](https://leetcode.com/problems/water-bottles-ii/) | [medium/3100-water-bottles-ii.py](medium/3100-water-bottles-ii.py) · [medium/3100-water-bottles-ii.cs](medium/3100-water-bottles-ii.cs) |
+| 3101 | [Count Alternating Subarrays](https://leetcode.com/problems/count-alternating-subarrays/) | [medium/3101-count-alternating-subarrays.py](medium/3101-count-alternating-subarrays.py) · [medium/3101-count-alternating-subarrays.kt](medium/3101-count-alternating-subarrays.kt) |
+| 3106 | [Lexicographically Smallest String After Operations With Constraint](https://leetcode.com/problems/lexicographically-smallest-string-after-operations-with-constraint/) | [medium/3106-lexicographically-smallest-string-after-operations-with-constraint.py](medium/3106-lexicographically-smallest-string-after-operations-with-constraint.py) · [medium/3106-lexicographically-smallest-string-after-operations-with-constraint.java](medium/3106-lexicographically-smallest-string-after-operations-with-constraint.java) |
+| 3107 | [Minimum Operations to Make Median of Array Equal to K](https://leetcode.com/problems/minimum-operations-to-make-median-of-array-equal-to-k/) | [medium/3107-minimum-operations-to-make-median-of-array-equal-to-k.py](medium/3107-minimum-operations-to-make-median-of-array-equal-to-k.py) · [medium/3107-minimum-operations-to-make-median-of-array-equal-to-k.cpp](medium/3107-minimum-operations-to-make-median-of-array-equal-to-k.cpp) |
 | 3115 | [Maximum Prime Difference](https://leetcode.com/problems/maximum-prime-difference/) | [medium/3115-maximum-prime-difference.py](medium/3115-maximum-prime-difference.py) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
@@ -2870,4 +2875,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2846**
+**Total solved: 2851**
