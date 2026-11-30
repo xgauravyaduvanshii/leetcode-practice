@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1227)
+## Solved — Medium (1232)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2095,6 +2095,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3076 | [Shortest Uncommon Substring in an Array](https://leetcode.com/problems/shortest-uncommon-substring-in-an-array/) | [medium/3076-shortest-uncommon-substring-in-an-array.py](medium/3076-shortest-uncommon-substring-in-an-array.py) · [medium/3076-shortest-uncommon-substring-in-an-array.ts](medium/3076-shortest-uncommon-substring-in-an-array.ts) |
 | 3080 | [Mark Elements on Array by Performing Queries](https://leetcode.com/problems/mark-elements-on-array-by-performing-queries/) | [medium/3080-mark-elements-on-array-by-performing-queries.py](medium/3080-mark-elements-on-array-by-performing-queries.py) · [medium/3080-mark-elements-on-array-by-performing-queries.cs](medium/3080-mark-elements-on-array-by-performing-queries.cs) |
 | 3081 | [Replace Question Marks in String to Minimize Its Value](https://leetcode.com/problems/replace-question-marks-in-string-to-minimize-its-value/) | [medium/3081-replace-question-marks-in-string-to-minimize-its-value.py](medium/3081-replace-question-marks-in-string-to-minimize-its-value.py) · [medium/3081-replace-question-marks-in-string-to-minimize-its-value.kt](medium/3081-replace-question-marks-in-string-to-minimize-its-value.kt) |
+| 3084 | [Count Substrings Starting and Ending with Given Character](https://leetcode.com/problems/count-substrings-starting-and-ending-with-given-character/) | [medium/3084-count-substrings-starting-and-ending-with-given-character.py](medium/3084-count-substrings-starting-and-ending-with-given-character.py) · [medium/3084-count-substrings-starting-and-ending-with-given-character.java](medium/3084-count-substrings-starting-and-ending-with-given-character.java) |
+| 3085 | [Minimum Deletions to Make String K-Special](https://leetcode.com/problems/minimum-deletions-to-make-string-k-special/) | [medium/3085-minimum-deletions-to-make-string-k-special.py](medium/3085-minimum-deletions-to-make-string-k-special.py) · [medium/3085-minimum-deletions-to-make-string-k-special.cpp](medium/3085-minimum-deletions-to-make-string-k-special.cpp) |
+| 3091 | [Apply Operations to Make Sum of Array Greater Than or Equal to K](https://leetcode.com/problems/apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k/) | [medium/3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k.py](medium/3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k.py) · [medium/3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k.js](medium/3091-apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k.js) |
+| 3092 | [Most Frequent IDs](https://leetcode.com/problems/most-frequent-ids/) | [medium/3092-most-frequent-ids.py](medium/3092-most-frequent-ids.py) · [medium/3092-most-frequent-ids.go](medium/3092-most-frequent-ids.go) |
+| 3096 | [Minimum Levels to Gain More Points](https://leetcode.com/problems/minimum-levels-to-gain-more-points/) | [medium/3096-minimum-levels-to-gain-more-points.py](medium/3096-minimum-levels-to-gain-more-points.py) · [medium/3096-minimum-levels-to-gain-more-points.rs](medium/3096-minimum-levels-to-gain-more-points.rs) |
 | 3115 | [Maximum Prime Difference](https://leetcode.com/problems/maximum-prime-difference/) | [medium/3115-maximum-prime-difference.py](medium/3115-maximum-prime-difference.py) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
@@ -2865,4 +2870,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2841**
+**Total solved: 2846**
