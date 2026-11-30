@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1257)
+## Solved — Medium (1262)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2126,6 +2126,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3160 | [Find the Number of Distinct Colors Among the Balls](https://leetcode.com/problems/find-the-number-of-distinct-colors-among-the-balls/) | [medium/3160-find-the-number-of-distinct-colors-among-the-balls.py](medium/3160-find-the-number-of-distinct-colors-among-the-balls.py) · [medium/3160-find-the-number-of-distinct-colors-among-the-balls.go](medium/3160-find-the-number-of-distinct-colors-among-the-balls.go) |
 | 3163 | [String Compression III](https://leetcode.com/problems/string-compression-iii/) | [medium/3163-string-compression-iii.py](medium/3163-string-compression-iii.py) · [medium/3163-string-compression-iii.rs](medium/3163-string-compression-iii.rs) |
 | 3164 | [Find the Number of Good Pairs II](https://leetcode.com/problems/find-the-number-of-good-pairs-ii/) | [medium/3164-find-the-number-of-good-pairs-ii.py](medium/3164-find-the-number-of-good-pairs-ii.py) · [medium/3164-find-the-number-of-good-pairs-ii.ts](medium/3164-find-the-number-of-good-pairs-ii.ts) |
+| 3169 | [Count Days Without Meetings](https://leetcode.com/problems/count-days-without-meetings/) | [medium/3169-count-days-without-meetings.py](medium/3169-count-days-without-meetings.py) · [medium/3169-count-days-without-meetings.cs](medium/3169-count-days-without-meetings.cs) |
+| 3170 | [Lexicographically Minimum String After Removing Stars](https://leetcode.com/problems/lexicographically-minimum-string-after-removing-stars/) | [medium/3170-lexicographically-minimum-string-after-removing-stars.py](medium/3170-lexicographically-minimum-string-after-removing-stars.py) · [medium/3170-lexicographically-minimum-string-after-removing-stars.kt](medium/3170-lexicographically-minimum-string-after-removing-stars.kt) |
+| 3175 | [Find the First Player to Win K Games in a Row](https://leetcode.com/problems/find-the-first-player-to-win-k-games-in-a-row/) | [medium/3175-find-the-first-player-to-win-k-games-in-a-row.py](medium/3175-find-the-first-player-to-win-k-games-in-a-row.py) · [medium/3175-find-the-first-player-to-win-k-games-in-a-row.java](medium/3175-find-the-first-player-to-win-k-games-in-a-row.java) |
+| 3176 | [Find the Maximum Length of a Good Subsequence I](https://leetcode.com/problems/find-the-maximum-length-of-a-good-subsequence-i/) | [medium/3176-find-the-maximum-length-of-a-good-subsequence-i.py](medium/3176-find-the-maximum-length-of-a-good-subsequence-i.py) · [medium/3176-find-the-maximum-length-of-a-good-subsequence-i.cpp](medium/3176-find-the-maximum-length-of-a-good-subsequence-i.cpp) |
+| 3179 | [Find the N-th Value After K Seconds](https://leetcode.com/problems/find-the-n-th-value-after-k-seconds/) | [medium/3179-find-the-n-th-value-after-k-seconds.py](medium/3179-find-the-n-th-value-after-k-seconds.py) · [medium/3179-find-the-n-th-value-after-k-seconds.js](medium/3179-find-the-n-th-value-after-k-seconds.js) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
@@ -2895,4 +2900,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2871**
+**Total solved: 2876**
