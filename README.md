@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1367)
+## Solved — Medium (1372)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2236,6 +2236,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3479 | [Fruits Into Baskets III](https://leetcode.com/problems/fruits-into-baskets-iii/) | [medium/3479-fruits-into-baskets-iii.py](medium/3479-fruits-into-baskets-iii.py) · [medium/3479-fruits-into-baskets-iii.cpp](medium/3479-fruits-into-baskets-iii.cpp) |
 | 3484 | [Design Spreadsheet](https://leetcode.com/problems/design-spreadsheet/) | [medium/3484-design-spreadsheet.py](medium/3484-design-spreadsheet.py) · [medium/3484-design-spreadsheet.js](medium/3484-design-spreadsheet.js) |
 | 3488 | [Closest Equal Element Queries](https://leetcode.com/problems/closest-equal-element-queries/) | [medium/3488-closest-equal-element-queries.py](medium/3488-closest-equal-element-queries.py) · [medium/3488-closest-equal-element-queries.go](medium/3488-closest-equal-element-queries.go) |
+| 3489 | [Zero Array Transformation IV](https://leetcode.com/problems/zero-array-transformation-iv/) | [medium/3489-zero-array-transformation-iv.py](medium/3489-zero-array-transformation-iv.py) · [medium/3489-zero-array-transformation-iv.rs](medium/3489-zero-array-transformation-iv.rs) |
+| 3493 | [Properties Graph](https://leetcode.com/problems/properties-graph/) | [medium/3493-properties-graph.py](medium/3493-properties-graph.py) · [medium/3493-properties-graph.ts](medium/3493-properties-graph.ts) |
+| 3494 | [Find the Minimum Amount of Time to Brew Potions](https://leetcode.com/problems/find-the-minimum-amount-of-time-to-brew-potions/) | [medium/3494-find-the-minimum-amount-of-time-to-brew-potions.py](medium/3494-find-the-minimum-amount-of-time-to-brew-potions.py) · [medium/3494-find-the-minimum-amount-of-time-to-brew-potions.cs](medium/3494-find-the-minimum-amount-of-time-to-brew-potions.cs) |
+| 3499 | [Maximize Active Section with Trade I](https://leetcode.com/problems/maximize-active-section-with-trade-i/) | [medium/3499-maximize-active-section-with-trade-i.py](medium/3499-maximize-active-section-with-trade-i.py) · [medium/3499-maximize-active-section-with-trade-i.kt](medium/3499-maximize-active-section-with-trade-i.kt) |
+| 3503 | [Longest Palindrome After Substring Concatenation I](https://leetcode.com/problems/longest-palindrome-after-substring-concatenation-i/) | [medium/3503-longest-palindrome-after-substring-concatenation-i.py](medium/3503-longest-palindrome-after-substring-concatenation-i.py) · [medium/3503-longest-palindrome-after-substring-concatenation-i.java](medium/3503-longest-palindrome-after-substring-concatenation-i.java) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
@@ -3005,4 +3010,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2981**
+**Total solved: 2986**
