@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1347)
+## Solved — Medium (1352)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2216,6 +2216,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3419 | [Minimize the Maximum Edge Weight of Graph](https://leetcode.com/problems/minimize-the-maximum-edge-weight-of-graph/) | [medium/3419-minimize-the-maximum-edge-weight-of-graph.py](medium/3419-minimize-the-maximum-edge-weight-of-graph.py) · [medium/3419-minimize-the-maximum-edge-weight-of-graph.ts](medium/3419-minimize-the-maximum-edge-weight-of-graph.ts) |
 | 3424 | [Minimum Cost to Make Arrays Identical](https://leetcode.com/problems/minimum-cost-to-make-arrays-identical/) | [medium/3424-minimum-cost-to-make-arrays-identical.py](medium/3424-minimum-cost-to-make-arrays-identical.py) · [medium/3424-minimum-cost-to-make-arrays-identical.cs](medium/3424-minimum-cost-to-make-arrays-identical.cs) |
 | 3428 | [Maximum and Minimum Sums of at Most Size K Subsequences](https://leetcode.com/problems/maximum-and-minimum-sums-of-at-most-size-k-subsequences/) | [medium/3428-maximum-and-minimum-sums-of-at-most-size-k-subsequences.py](medium/3428-maximum-and-minimum-sums-of-at-most-size-k-subsequences.py) · [medium/3428-maximum-and-minimum-sums-of-at-most-size-k-subsequences.kt](medium/3428-maximum-and-minimum-sums-of-at-most-size-k-subsequences.kt) |
+| 3429 | [Paint House IV](https://leetcode.com/problems/paint-house-iv/) | [medium/3429-paint-house-iv.py](medium/3429-paint-house-iv.py) · [medium/3429-paint-house-iv.java](medium/3429-paint-house-iv.java) |
+| 3433 | [Count Mentions Per User](https://leetcode.com/problems/count-mentions-per-user/) | [medium/3433-count-mentions-per-user.py](medium/3433-count-mentions-per-user.py) · [medium/3433-count-mentions-per-user.cpp](medium/3433-count-mentions-per-user.cpp) |
+| 3434 | [Maximum Frequency After Subarray Operation](https://leetcode.com/problems/maximum-frequency-after-subarray-operation/) | [medium/3434-maximum-frequency-after-subarray-operation.py](medium/3434-maximum-frequency-after-subarray-operation.py) · [medium/3434-maximum-frequency-after-subarray-operation.js](medium/3434-maximum-frequency-after-subarray-operation.js) |
+| 3439 | [Reschedule Meetings for Maximum Free Time I](https://leetcode.com/problems/reschedule-meetings-for-maximum-free-time-i/) | [medium/3439-reschedule-meetings-for-maximum-free-time-i.py](medium/3439-reschedule-meetings-for-maximum-free-time-i.py) · [medium/3439-reschedule-meetings-for-maximum-free-time-i.go](medium/3439-reschedule-meetings-for-maximum-free-time-i.go) |
+| 3440 | [Reschedule Meetings for Maximum Free Time II](https://leetcode.com/problems/reschedule-meetings-for-maximum-free-time-ii/) | [medium/3440-reschedule-meetings-for-maximum-free-time-ii.py](medium/3440-reschedule-meetings-for-maximum-free-time-ii.py) · [medium/3440-reschedule-meetings-for-maximum-free-time-ii.rs](medium/3440-reschedule-meetings-for-maximum-free-time-ii.rs) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
@@ -2985,4 +2990,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2961**
+**Total solved: 2966**
