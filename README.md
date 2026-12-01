@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1277)
+## Solved — Medium (1282)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2146,6 +2146,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3212 | [Count Submatrices With Equal Frequency of X and Y](https://leetcode.com/problems/count-submatrices-with-equal-frequency-of-x-and-y/) | [medium/3212-count-submatrices-with-equal-frequency-of-x-and-y.py](medium/3212-count-submatrices-with-equal-frequency-of-x-and-y.py) · [medium/3212-count-submatrices-with-equal-frequency-of-x-and-y.kt](medium/3212-count-submatrices-with-equal-frequency-of-x-and-y.kt) |
 | 3217 | [Delete Nodes From Linked List Present in Array](https://leetcode.com/problems/delete-nodes-from-linked-list-present-in-array/) | [medium/3217-delete-nodes-from-linked-list-present-in-array.py](medium/3217-delete-nodes-from-linked-list-present-in-array.py) · [medium/3217-delete-nodes-from-linked-list-present-in-array.java](medium/3217-delete-nodes-from-linked-list-present-in-array.java) |
 | 3218 | [Minimum Cost for Cutting Cake I](https://leetcode.com/problems/minimum-cost-for-cutting-cake-i/) | [medium/3218-minimum-cost-for-cutting-cake-i.py](medium/3218-minimum-cost-for-cutting-cake-i.py) · [medium/3218-minimum-cost-for-cutting-cake-i.cpp](medium/3218-minimum-cost-for-cutting-cake-i.cpp) |
+| 3223 | [Minimum Length of String After Operations](https://leetcode.com/problems/minimum-length-of-string-after-operations/) | [medium/3223-minimum-length-of-string-after-operations.py](medium/3223-minimum-length-of-string-after-operations.py) · [medium/3223-minimum-length-of-string-after-operations.js](medium/3223-minimum-length-of-string-after-operations.js) |
+| 3224 | [Minimum Array Changes to Make Differences Equal](https://leetcode.com/problems/minimum-array-changes-to-make-differences-equal/) | [medium/3224-minimum-array-changes-to-make-differences-equal.py](medium/3224-minimum-array-changes-to-make-differences-equal.py) · [medium/3224-minimum-array-changes-to-make-differences-equal.go](medium/3224-minimum-array-changes-to-make-differences-equal.go) |
+| 3227 | [Vowels Game in a String](https://leetcode.com/problems/vowels-game-in-a-string/) | [medium/3227-vowels-game-in-a-string.py](medium/3227-vowels-game-in-a-string.py) · [medium/3227-vowels-game-in-a-string.rs](medium/3227-vowels-game-in-a-string.rs) |
+| 3228 | [Maximum Number of Operations to Move Ones to the End](https://leetcode.com/problems/maximum-number-of-operations-to-move-ones-to-the-end/) | [medium/3228-maximum-number-of-operations-to-move-ones-to-the-end.py](medium/3228-maximum-number-of-operations-to-move-ones-to-the-end.py) · [medium/3228-maximum-number-of-operations-to-move-ones-to-the-end.ts](medium/3228-maximum-number-of-operations-to-move-ones-to-the-end.ts) |
+| 3233 | [Find the Count of Numbers Which Are Not Special](https://leetcode.com/problems/find-the-count-of-numbers-which-are-not-special/) | [medium/3233-find-the-count-of-numbers-which-are-not-special.py](medium/3233-find-the-count-of-numbers-which-are-not-special.py) · [medium/3233-find-the-count-of-numbers-which-are-not-special.cs](medium/3233-find-the-count-of-numbers-which-are-not-special.cs) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
@@ -2915,4 +2920,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2891**
+**Total solved: 2896**
