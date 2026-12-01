@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1287)
+## Solved — Medium (1292)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2156,6 +2156,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3240 | [Minimum Number of Flips to Make Binary Grid Palindromic II](https://leetcode.com/problems/minimum-number-of-flips-to-make-binary-grid-palindromic-ii/) | [medium/3240-minimum-number-of-flips-to-make-binary-grid-palindromic-ii.py](medium/3240-minimum-number-of-flips-to-make-binary-grid-palindromic-ii.py) · [medium/3240-minimum-number-of-flips-to-make-binary-grid-palindromic-ii.cpp](medium/3240-minimum-number-of-flips-to-make-binary-grid-palindromic-ii.cpp) |
 | 3243 | [Shortest Distance After Road Addition Queries I](https://leetcode.com/problems/shortest-distance-after-road-addition-queries-i/) | [medium/3243-shortest-distance-after-road-addition-queries-i.py](medium/3243-shortest-distance-after-road-addition-queries-i.py) · [medium/3243-shortest-distance-after-road-addition-queries-i.js](medium/3243-shortest-distance-after-road-addition-queries-i.js) |
 | 3249 | [Count the Number of Good Nodes](https://leetcode.com/problems/count-the-number-of-good-nodes/) | [medium/3249-count-the-number-of-good-nodes.py](medium/3249-count-the-number-of-good-nodes.py) · [medium/3249-count-the-number-of-good-nodes.go](medium/3249-count-the-number-of-good-nodes.go) |
+| 3254 | [Find the Power of K-Size Subarrays I](https://leetcode.com/problems/find-the-power-of-k-size-subarrays-i/) | [medium/3254-find-the-power-of-k-size-subarrays-i.py](medium/3254-find-the-power-of-k-size-subarrays-i.py) · [medium/3254-find-the-power-of-k-size-subarrays-i.rs](medium/3254-find-the-power-of-k-size-subarrays-i.rs) |
+| 3255 | [Find the Power of K-Size Subarrays II](https://leetcode.com/problems/find-the-power-of-k-size-subarrays-ii/) | [medium/3255-find-the-power-of-k-size-subarrays-ii.py](medium/3255-find-the-power-of-k-size-subarrays-ii.py) · [medium/3255-find-the-power-of-k-size-subarrays-ii.ts](medium/3255-find-the-power-of-k-size-subarrays-ii.ts) |
+| 3259 | [Maximum Energy Boost From Two Drinks](https://leetcode.com/problems/maximum-energy-boost-from-two-drinks/) | [medium/3259-maximum-energy-boost-from-two-drinks.py](medium/3259-maximum-energy-boost-from-two-drinks.py) · [medium/3259-maximum-energy-boost-from-two-drinks.cs](medium/3259-maximum-energy-boost-from-two-drinks.cs) |
+| 3265 | [Count Almost Equal Pairs I](https://leetcode.com/problems/count-almost-equal-pairs-i/) | [medium/3265-count-almost-equal-pairs-i.py](medium/3265-count-almost-equal-pairs-i.py) · [medium/3265-count-almost-equal-pairs-i.kt](medium/3265-count-almost-equal-pairs-i.kt) |
+| 3271 | [Hash Divided String](https://leetcode.com/problems/hash-divided-string/) | [medium/3271-hash-divided-string.py](medium/3271-hash-divided-string.py) · [medium/3271-hash-divided-string.java](medium/3271-hash-divided-string.java) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
@@ -2925,4 +2930,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2901**
+**Total solved: 2906**
