@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1317)
+## Solved — Medium (1322)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2186,6 +2186,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3334 | [Find the Maximum Factor Score of Array](https://leetcode.com/problems/find-the-maximum-factor-score-of-array/) | [medium/3334-find-the-maximum-factor-score-of-array.py](medium/3334-find-the-maximum-factor-score-of-array.py) · [medium/3334-find-the-maximum-factor-score-of-array.kt](medium/3334-find-the-maximum-factor-score-of-array.kt) |
 | 3335 | [Total Characters in String After Transformations I](https://leetcode.com/problems/total-characters-in-string-after-transformations-i/) | [medium/3335-total-characters-in-string-after-transformations-i.py](medium/3335-total-characters-in-string-after-transformations-i.py) · [medium/3335-total-characters-in-string-after-transformations-i.java](medium/3335-total-characters-in-string-after-transformations-i.java) |
 | 3341 | [Find Minimum Time to Reach Last Room I](https://leetcode.com/problems/find-minimum-time-to-reach-last-room-i/) | [medium/3341-find-minimum-time-to-reach-last-room-i.py](medium/3341-find-minimum-time-to-reach-last-room-i.py) · [medium/3341-find-minimum-time-to-reach-last-room-i.cpp](medium/3341-find-minimum-time-to-reach-last-room-i.cpp) |
+| 3342 | [Find Minimum Time to Reach Last Room II](https://leetcode.com/problems/find-minimum-time-to-reach-last-room-ii/) | [medium/3342-find-minimum-time-to-reach-last-room-ii.py](medium/3342-find-minimum-time-to-reach-last-room-ii.py) · [medium/3342-find-minimum-time-to-reach-last-room-ii.js](medium/3342-find-minimum-time-to-reach-last-room-ii.js) |
+| 3346 | [Maximum Frequency of an Element After Performing Operations I](https://leetcode.com/problems/maximum-frequency-of-an-element-after-performing-operations-i/) | [medium/3346-maximum-frequency-of-an-element-after-performing-operations-i.py](medium/3346-maximum-frequency-of-an-element-after-performing-operations-i.py) · [medium/3346-maximum-frequency-of-an-element-after-performing-operations-i.go](medium/3346-maximum-frequency-of-an-element-after-performing-operations-i.go) |
+| 3350 | [Adjacent Increasing Subarrays Detection II](https://leetcode.com/problems/adjacent-increasing-subarrays-detection-ii/) | [medium/3350-adjacent-increasing-subarrays-detection-ii.py](medium/3350-adjacent-increasing-subarrays-detection-ii.py) · [medium/3350-adjacent-increasing-subarrays-detection-ii.rs](medium/3350-adjacent-increasing-subarrays-detection-ii.rs) |
+| 3355 | [Zero Array Transformation I](https://leetcode.com/problems/zero-array-transformation-i/) | [medium/3355-zero-array-transformation-i.py](medium/3355-zero-array-transformation-i.py) · [medium/3355-zero-array-transformation-i.ts](medium/3355-zero-array-transformation-i.ts) |
+| 3356 | [Zero Array Transformation II](https://leetcode.com/problems/zero-array-transformation-ii/) | [medium/3356-zero-array-transformation-ii.py](medium/3356-zero-array-transformation-ii.py) · [medium/3356-zero-array-transformation-ii.cs](medium/3356-zero-array-transformation-ii.cs) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
@@ -2955,4 +2960,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2931**
+**Total solved: 2936**
