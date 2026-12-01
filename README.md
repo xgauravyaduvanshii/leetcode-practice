@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1352)
+## Solved — Medium (1357)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2221,6 +2221,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3434 | [Maximum Frequency After Subarray Operation](https://leetcode.com/problems/maximum-frequency-after-subarray-operation/) | [medium/3434-maximum-frequency-after-subarray-operation.py](medium/3434-maximum-frequency-after-subarray-operation.py) · [medium/3434-maximum-frequency-after-subarray-operation.js](medium/3434-maximum-frequency-after-subarray-operation.js) |
 | 3439 | [Reschedule Meetings for Maximum Free Time I](https://leetcode.com/problems/reschedule-meetings-for-maximum-free-time-i/) | [medium/3439-reschedule-meetings-for-maximum-free-time-i.py](medium/3439-reschedule-meetings-for-maximum-free-time-i.py) · [medium/3439-reschedule-meetings-for-maximum-free-time-i.go](medium/3439-reschedule-meetings-for-maximum-free-time-i.go) |
 | 3440 | [Reschedule Meetings for Maximum Free Time II](https://leetcode.com/problems/reschedule-meetings-for-maximum-free-time-ii/) | [medium/3440-reschedule-meetings-for-maximum-free-time-ii.py](medium/3440-reschedule-meetings-for-maximum-free-time-ii.py) · [medium/3440-reschedule-meetings-for-maximum-free-time-ii.rs](medium/3440-reschedule-meetings-for-maximum-free-time-ii.rs) |
+| 3443 | [Maximum Manhattan Distance After K Changes](https://leetcode.com/problems/maximum-manhattan-distance-after-k-changes/) | [medium/3443-maximum-manhattan-distance-after-k-changes.py](medium/3443-maximum-manhattan-distance-after-k-changes.py) · [medium/3443-maximum-manhattan-distance-after-k-changes.ts](medium/3443-maximum-manhattan-distance-after-k-changes.ts) |
+| 3446 | [Sort Matrix by Diagonals](https://leetcode.com/problems/sort-matrix-by-diagonals/) | [medium/3446-sort-matrix-by-diagonals.py](medium/3446-sort-matrix-by-diagonals.py) · [medium/3446-sort-matrix-by-diagonals.cs](medium/3446-sort-matrix-by-diagonals.cs) |
+| 3447 | [Assign Elements to Groups with Constraints](https://leetcode.com/problems/assign-elements-to-groups-with-constraints/) | [medium/3447-assign-elements-to-groups-with-constraints.py](medium/3447-assign-elements-to-groups-with-constraints.py) · [medium/3447-assign-elements-to-groups-with-constraints.kt](medium/3447-assign-elements-to-groups-with-constraints.kt) |
+| 3453 | [Separate Squares I](https://leetcode.com/problems/separate-squares-i/) | [medium/3453-separate-squares-i.py](medium/3453-separate-squares-i.py) · [medium/3453-separate-squares-i.java](medium/3453-separate-squares-i.java) |
+| 3457 | [Eat Pizzas!](https://leetcode.com/problems/eat-pizzas/) | [medium/3457-eat-pizzas.py](medium/3457-eat-pizzas.py) · [medium/3457-eat-pizzas.cpp](medium/3457-eat-pizzas.cpp) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
@@ -2990,4 +2995,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2966**
+**Total solved: 2971**
