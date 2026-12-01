@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1297)
+## Solved — Medium (1302)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2166,6 +2166,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3282 | [Reach End of Array With Max Score](https://leetcode.com/problems/reach-end-of-array-with-max-score/) | [medium/3282-reach-end-of-array-with-max-score.py](medium/3282-reach-end-of-array-with-max-score.py) · [medium/3282-reach-end-of-array-with-max-score.go](medium/3282-reach-end-of-array-with-max-score.go) |
 | 3286 | [Find a Safe Walk Through a Grid](https://leetcode.com/problems/find-a-safe-walk-through-a-grid/) | [medium/3286-find-a-safe-walk-through-a-grid.py](medium/3286-find-a-safe-walk-through-a-grid.py) · [medium/3286-find-a-safe-walk-through-a-grid.rs](medium/3286-find-a-safe-walk-through-a-grid.rs) |
 | 3290 | [Maximum Multiplication Score](https://leetcode.com/problems/maximum-multiplication-score/) | [medium/3290-maximum-multiplication-score.py](medium/3290-maximum-multiplication-score.py) · [medium/3290-maximum-multiplication-score.ts](medium/3290-maximum-multiplication-score.ts) |
+| 3291 | [Minimum Number of Valid Strings to Form Target I](https://leetcode.com/problems/minimum-number-of-valid-strings-to-form-target-i/) | [medium/3291-minimum-number-of-valid-strings-to-form-target-i.py](medium/3291-minimum-number-of-valid-strings-to-form-target-i.py) · [medium/3291-minimum-number-of-valid-strings-to-form-target-i.cs](medium/3291-minimum-number-of-valid-strings-to-form-target-i.cs) |
+| 3295 | [Report Spam Message](https://leetcode.com/problems/report-spam-message/) | [medium/3295-report-spam-message.py](medium/3295-report-spam-message.py) · [medium/3295-report-spam-message.kt](medium/3295-report-spam-message.kt) |
+| 3296 | [Minimum Number of Seconds to Make Mountain Height Zero](https://leetcode.com/problems/minimum-number-of-seconds-to-make-mountain-height-zero/) | [medium/3296-minimum-number-of-seconds-to-make-mountain-height-zero.py](medium/3296-minimum-number-of-seconds-to-make-mountain-height-zero.py) · [medium/3296-minimum-number-of-seconds-to-make-mountain-height-zero.java](medium/3296-minimum-number-of-seconds-to-make-mountain-height-zero.java) |
+| 3297 | [Count Substrings That Can Be Rearranged to Contain a String I](https://leetcode.com/problems/count-substrings-that-can-be-rearranged-to-contain-a-string-i/) | [medium/3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i.py](medium/3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i.py) · [medium/3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i.cpp](medium/3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i.cpp) |
+| 3301 | [Maximize the Total Height of Unique Towers](https://leetcode.com/problems/maximize-the-total-height-of-unique-towers/) | [medium/3301-maximize-the-total-height-of-unique-towers.py](medium/3301-maximize-the-total-height-of-unique-towers.py) · [medium/3301-maximize-the-total-height-of-unique-towers.js](medium/3301-maximize-the-total-height-of-unique-towers.js) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
@@ -2935,4 +2940,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2911**
+**Total solved: 2916**
