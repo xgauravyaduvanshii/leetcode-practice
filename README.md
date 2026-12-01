@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1327)
+## Solved — Medium (1332)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2196,6 +2196,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3365 | [Rearrange K Substrings to Form Target String](https://leetcode.com/problems/rearrange-k-substrings-to-form-target-string/) | [medium/3365-rearrange-k-substrings-to-form-target-string.py](medium/3365-rearrange-k-substrings-to-form-target-string.py) · [medium/3365-rearrange-k-substrings-to-form-target-string.cpp](medium/3365-rearrange-k-substrings-to-form-target-string.cpp) |
 | 3366 | [Minimum Array Sum](https://leetcode.com/problems/minimum-array-sum/) | [medium/3366-minimum-array-sum.py](medium/3366-minimum-array-sum.py) · [medium/3366-minimum-array-sum.js](medium/3366-minimum-array-sum.js) |
 | 3371 | [Identify the Largest Outlier in an Array](https://leetcode.com/problems/identify-the-largest-outlier-in-an-array/) | [medium/3371-identify-the-largest-outlier-in-an-array.py](medium/3371-identify-the-largest-outlier-in-an-array.py) · [medium/3371-identify-the-largest-outlier-in-an-array.go](medium/3371-identify-the-largest-outlier-in-an-array.go) |
+| 3372 | [Maximize the Number of Target Nodes After Connecting Trees I](https://leetcode.com/problems/maximize-the-number-of-target-nodes-after-connecting-trees-i/) | [medium/3372-maximize-the-number-of-target-nodes-after-connecting-trees-i.py](medium/3372-maximize-the-number-of-target-nodes-after-connecting-trees-i.py) · [medium/3372-maximize-the-number-of-target-nodes-after-connecting-trees-i.rs](medium/3372-maximize-the-number-of-target-nodes-after-connecting-trees-i.rs) |
+| 3376 | [Minimum Time to Break Locks I](https://leetcode.com/problems/minimum-time-to-break-locks-i/) | [medium/3376-minimum-time-to-break-locks-i.py](medium/3376-minimum-time-to-break-locks-i.py) · [medium/3376-minimum-time-to-break-locks-i.ts](medium/3376-minimum-time-to-break-locks-i.ts) |
+| 3377 | [Digit Operations to Make Two Integers Equal](https://leetcode.com/problems/digit-operations-to-make-two-integers-equal/) | [medium/3377-digit-operations-to-make-two-integers-equal.py](medium/3377-digit-operations-to-make-two-integers-equal.py) · [medium/3377-digit-operations-to-make-two-integers-equal.cs](medium/3377-digit-operations-to-make-two-integers-equal.cs) |
+| 3380 | [Maximum Area Rectangle With Point Constraints I](https://leetcode.com/problems/maximum-area-rectangle-with-point-constraints-i/) | [medium/3380-maximum-area-rectangle-with-point-constraints-i.py](medium/3380-maximum-area-rectangle-with-point-constraints-i.py) · [medium/3380-maximum-area-rectangle-with-point-constraints-i.kt](medium/3380-maximum-area-rectangle-with-point-constraints-i.kt) |
+| 3381 | [Maximum Subarray Sum With Length Divisible by K](https://leetcode.com/problems/maximum-subarray-sum-with-length-divisible-by-k/) | [medium/3381-maximum-subarray-sum-with-length-divisible-by-k.py](medium/3381-maximum-subarray-sum-with-length-divisible-by-k.py) · [medium/3381-maximum-subarray-sum-with-length-divisible-by-k.java](medium/3381-maximum-subarray-sum-with-length-divisible-by-k.java) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
@@ -2965,4 +2970,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2941**
+**Total solved: 2946**
