@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1322)
+## Solved — Medium (1327)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2191,6 +2191,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3350 | [Adjacent Increasing Subarrays Detection II](https://leetcode.com/problems/adjacent-increasing-subarrays-detection-ii/) | [medium/3350-adjacent-increasing-subarrays-detection-ii.py](medium/3350-adjacent-increasing-subarrays-detection-ii.py) · [medium/3350-adjacent-increasing-subarrays-detection-ii.rs](medium/3350-adjacent-increasing-subarrays-detection-ii.rs) |
 | 3355 | [Zero Array Transformation I](https://leetcode.com/problems/zero-array-transformation-i/) | [medium/3355-zero-array-transformation-i.py](medium/3355-zero-array-transformation-i.py) · [medium/3355-zero-array-transformation-i.ts](medium/3355-zero-array-transformation-i.ts) |
 | 3356 | [Zero Array Transformation II](https://leetcode.com/problems/zero-array-transformation-ii/) | [medium/3356-zero-array-transformation-ii.py](medium/3356-zero-array-transformation-ii.py) · [medium/3356-zero-array-transformation-ii.cs](medium/3356-zero-array-transformation-ii.cs) |
+| 3361 | [Shift Distance Between Two Strings](https://leetcode.com/problems/shift-distance-between-two-strings/) | [medium/3361-shift-distance-between-two-strings.py](medium/3361-shift-distance-between-two-strings.py) · [medium/3361-shift-distance-between-two-strings.kt](medium/3361-shift-distance-between-two-strings.kt) |
+| 3362 | [Zero Array Transformation III](https://leetcode.com/problems/zero-array-transformation-iii/) | [medium/3362-zero-array-transformation-iii.py](medium/3362-zero-array-transformation-iii.py) · [medium/3362-zero-array-transformation-iii.java](medium/3362-zero-array-transformation-iii.java) |
+| 3365 | [Rearrange K Substrings to Form Target String](https://leetcode.com/problems/rearrange-k-substrings-to-form-target-string/) | [medium/3365-rearrange-k-substrings-to-form-target-string.py](medium/3365-rearrange-k-substrings-to-form-target-string.py) · [medium/3365-rearrange-k-substrings-to-form-target-string.cpp](medium/3365-rearrange-k-substrings-to-form-target-string.cpp) |
+| 3366 | [Minimum Array Sum](https://leetcode.com/problems/minimum-array-sum/) | [medium/3366-minimum-array-sum.py](medium/3366-minimum-array-sum.py) · [medium/3366-minimum-array-sum.js](medium/3366-minimum-array-sum.js) |
+| 3371 | [Identify the Largest Outlier in an Array](https://leetcode.com/problems/identify-the-largest-outlier-in-an-array/) | [medium/3371-identify-the-largest-outlier-in-an-array.py](medium/3371-identify-the-largest-outlier-in-an-array.py) · [medium/3371-identify-the-largest-outlier-in-an-array.go](medium/3371-identify-the-largest-outlier-in-an-array.go) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
@@ -2960,4 +2965,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2936**
+**Total solved: 2941**
