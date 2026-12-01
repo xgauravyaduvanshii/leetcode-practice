@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1337)
+## Solved — Medium (1342)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2206,6 +2206,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3393 | [Count Paths With the Given XOR Value](https://leetcode.com/problems/count-paths-with-the-given-xor-value/) | [medium/3393-count-paths-with-the-given-xor-value.py](medium/3393-count-paths-with-the-given-xor-value.py) · [medium/3393-count-paths-with-the-given-xor-value.go](medium/3393-count-paths-with-the-given-xor-value.go) |
 | 3394 | [Check if Grid can be Cut into Sections](https://leetcode.com/problems/check-if-grid-can-be-cut-into-sections/) | [medium/3394-check-if-grid-can-be-cut-into-sections.py](medium/3394-check-if-grid-can-be-cut-into-sections.py) · [medium/3394-check-if-grid-can-be-cut-into-sections.rs](medium/3394-check-if-grid-can-be-cut-into-sections.rs) |
 | 3397 | [Maximum Number of Distinct Elements After Operations](https://leetcode.com/problems/maximum-number-of-distinct-elements-after-operations/) | [medium/3397-maximum-number-of-distinct-elements-after-operations.py](medium/3397-maximum-number-of-distinct-elements-after-operations.py) · [medium/3397-maximum-number-of-distinct-elements-after-operations.ts](medium/3397-maximum-number-of-distinct-elements-after-operations.ts) |
+| 3403 | [Find the Lexicographically Largest String From the Box I](https://leetcode.com/problems/find-the-lexicographically-largest-string-from-the-box-i/) | [medium/3403-find-the-lexicographically-largest-string-from-the-box-i.py](medium/3403-find-the-lexicographically-largest-string-from-the-box-i.py) · [medium/3403-find-the-lexicographically-largest-string-from-the-box-i.cs](medium/3403-find-the-lexicographically-largest-string-from-the-box-i.cs) |
+| 3404 | [Count Special Subsequences](https://leetcode.com/problems/count-special-subsequences/) | [medium/3404-count-special-subsequences.py](medium/3404-count-special-subsequences.py) · [medium/3404-count-special-subsequences.kt](medium/3404-count-special-subsequences.kt) |
+| 3408 | [Design Task Manager](https://leetcode.com/problems/design-task-manager/) | [medium/3408-design-task-manager.py](medium/3408-design-task-manager.py) · [medium/3408-design-task-manager.java](medium/3408-design-task-manager.java) |
+| 3409 | [Longest Subsequence With Decreasing Adjacent Difference](https://leetcode.com/problems/longest-subsequence-with-decreasing-adjacent-difference/) | [medium/3409-longest-subsequence-with-decreasing-adjacent-difference.py](medium/3409-longest-subsequence-with-decreasing-adjacent-difference.py) · [medium/3409-longest-subsequence-with-decreasing-adjacent-difference.cpp](medium/3409-longest-subsequence-with-decreasing-adjacent-difference.cpp) |
+| 3412 | [Find Mirror Score of a String](https://leetcode.com/problems/find-mirror-score-of-a-string/) | [medium/3412-find-mirror-score-of-a-string.py](medium/3412-find-mirror-score-of-a-string.py) · [medium/3412-find-mirror-score-of-a-string.js](medium/3412-find-mirror-score-of-a-string.js) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
@@ -2975,4 +2980,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2951**
+**Total solved: 2956**
