@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1292)
+## Solved — Medium (1297)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2161,6 +2161,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3259 | [Maximum Energy Boost From Two Drinks](https://leetcode.com/problems/maximum-energy-boost-from-two-drinks/) | [medium/3259-maximum-energy-boost-from-two-drinks.py](medium/3259-maximum-energy-boost-from-two-drinks.py) · [medium/3259-maximum-energy-boost-from-two-drinks.cs](medium/3259-maximum-energy-boost-from-two-drinks.cs) |
 | 3265 | [Count Almost Equal Pairs I](https://leetcode.com/problems/count-almost-equal-pairs-i/) | [medium/3265-count-almost-equal-pairs-i.py](medium/3265-count-almost-equal-pairs-i.py) · [medium/3265-count-almost-equal-pairs-i.kt](medium/3265-count-almost-equal-pairs-i.kt) |
 | 3271 | [Hash Divided String](https://leetcode.com/problems/hash-divided-string/) | [medium/3271-hash-divided-string.py](medium/3271-hash-divided-string.py) · [medium/3271-hash-divided-string.java](medium/3271-hash-divided-string.java) |
+| 3275 | [K-th Nearest Obstacle Queries](https://leetcode.com/problems/k-th-nearest-obstacle-queries/) | [medium/3275-k-th-nearest-obstacle-queries.py](medium/3275-k-th-nearest-obstacle-queries.py) · [medium/3275-k-th-nearest-obstacle-queries.cpp](medium/3275-k-th-nearest-obstacle-queries.cpp) |
+| 3281 | [Maximize Score of Numbers in Ranges](https://leetcode.com/problems/maximize-score-of-numbers-in-ranges/) | [medium/3281-maximize-score-of-numbers-in-ranges.py](medium/3281-maximize-score-of-numbers-in-ranges.py) · [medium/3281-maximize-score-of-numbers-in-ranges.js](medium/3281-maximize-score-of-numbers-in-ranges.js) |
+| 3282 | [Reach End of Array With Max Score](https://leetcode.com/problems/reach-end-of-array-with-max-score/) | [medium/3282-reach-end-of-array-with-max-score.py](medium/3282-reach-end-of-array-with-max-score.py) · [medium/3282-reach-end-of-array-with-max-score.go](medium/3282-reach-end-of-array-with-max-score.go) |
+| 3286 | [Find a Safe Walk Through a Grid](https://leetcode.com/problems/find-a-safe-walk-through-a-grid/) | [medium/3286-find-a-safe-walk-through-a-grid.py](medium/3286-find-a-safe-walk-through-a-grid.py) · [medium/3286-find-a-safe-walk-through-a-grid.rs](medium/3286-find-a-safe-walk-through-a-grid.rs) |
+| 3290 | [Maximum Multiplication Score](https://leetcode.com/problems/maximum-multiplication-score/) | [medium/3290-maximum-multiplication-score.py](medium/3290-maximum-multiplication-score.py) · [medium/3290-maximum-multiplication-score.ts](medium/3290-maximum-multiplication-score.ts) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
@@ -2930,4 +2935,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2906**
+**Total solved: 2911**
