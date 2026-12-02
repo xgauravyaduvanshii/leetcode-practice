@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1452)
+## Solved — Medium (1457)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2322,6 +2322,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3693 | [Climbing Stairs II](https://leetcode.com/problems/climbing-stairs-ii/) | [medium/3693-climbing-stairs-ii.py](medium/3693-climbing-stairs-ii.py) · [medium/3693-climbing-stairs-ii.cs](medium/3693-climbing-stairs-ii.cs) |
 | 3694 | [Distinct Points Reachable After Substring Removal](https://leetcode.com/problems/distinct-points-reachable-after-substring-removal/) | [medium/3694-distinct-points-reachable-after-substring-removal.py](medium/3694-distinct-points-reachable-after-substring-removal.py) · [medium/3694-distinct-points-reachable-after-substring-removal.kt](medium/3694-distinct-points-reachable-after-substring-removal.kt) |
 | 3698 | [Split Array With Minimum Difference](https://leetcode.com/problems/split-array-with-minimum-difference/) | [medium/3698-split-array-with-minimum-difference.py](medium/3698-split-array-with-minimum-difference.py) · [medium/3698-split-array-with-minimum-difference.java](medium/3698-split-array-with-minimum-difference.java) |
+| 3702 | [Longest Subsequence With Non-Zero Bitwise XOR](https://leetcode.com/problems/longest-subsequence-with-non-zero-bitwise-xor/) | [medium/3702-longest-subsequence-with-non-zero-bitwise-xor.py](medium/3702-longest-subsequence-with-non-zero-bitwise-xor.py) · [medium/3702-longest-subsequence-with-non-zero-bitwise-xor.cpp](medium/3702-longest-subsequence-with-non-zero-bitwise-xor.cpp) |
+| 3703 | [Remove K-Balanced Substrings](https://leetcode.com/problems/remove-k-balanced-substrings/) | [medium/3703-remove-k-balanced-substrings.py](medium/3703-remove-k-balanced-substrings.py) · [medium/3703-remove-k-balanced-substrings.js](medium/3703-remove-k-balanced-substrings.js) |
+| 3708 | [Longest Fibonacci Subarray](https://leetcode.com/problems/longest-fibonacci-subarray/) | [medium/3708-longest-fibonacci-subarray.py](medium/3708-longest-fibonacci-subarray.py) · [medium/3708-longest-fibonacci-subarray.go](medium/3708-longest-fibonacci-subarray.go) |
+| 3709 | [Design Exam Scores Tracker](https://leetcode.com/problems/design-exam-scores-tracker/) | [medium/3709-design-exam-scores-tracker.py](medium/3709-design-exam-scores-tracker.py) · [medium/3709-design-exam-scores-tracker.rs](medium/3709-design-exam-scores-tracker.rs) |
+| 3713 | [Longest Balanced Substring I](https://leetcode.com/problems/longest-balanced-substring-i/) | [medium/3713-longest-balanced-substring-i.py](medium/3713-longest-balanced-substring-i.py) · [medium/3713-longest-balanced-substring-i.ts](medium/3713-longest-balanced-substring-i.ts) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
 ## Solved — Hard (761)
@@ -3090,4 +3095,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3066**
+**Total solved: 3071**
