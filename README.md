@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1427)
+## Solved — Medium (1432)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2297,6 +2297,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3634 | [Minimum Removals to Balance Array](https://leetcode.com/problems/minimum-removals-to-balance-array/) | [medium/3634-minimum-removals-to-balance-array.py](medium/3634-minimum-removals-to-balance-array.py) · [medium/3634-minimum-removals-to-balance-array.ts](medium/3634-minimum-removals-to-balance-array.ts) |
 | 3635 | [Earliest Finish Time for Land and Water Rides II](https://leetcode.com/problems/earliest-finish-time-for-land-and-water-rides-ii/) | [medium/3635-earliest-finish-time-for-land-and-water-rides-ii.py](medium/3635-earliest-finish-time-for-land-and-water-rides-ii.py) · [medium/3635-earliest-finish-time-for-land-and-water-rides-ii.cs](medium/3635-earliest-finish-time-for-land-and-water-rides-ii.cs) |
 | 3638 | [Maximum Balanced Shipments](https://leetcode.com/problems/maximum-balanced-shipments/) | [medium/3638-maximum-balanced-shipments.py](medium/3638-maximum-balanced-shipments.py) · [medium/3638-maximum-balanced-shipments.kt](medium/3638-maximum-balanced-shipments.kt) |
+| 3639 | [Minimum Time to Activate String](https://leetcode.com/problems/minimum-time-to-activate-string/) | [medium/3639-minimum-time-to-activate-string.py](medium/3639-minimum-time-to-activate-string.py) · [medium/3639-minimum-time-to-activate-string.java](medium/3639-minimum-time-to-activate-string.java) |
+| 3644 | [Maximum K to Sort a Permutation](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) | [medium/3644-maximum-k-to-sort-a-permutation.py](medium/3644-maximum-k-to-sort-a-permutation.py) · [medium/3644-maximum-k-to-sort-a-permutation.cpp](medium/3644-maximum-k-to-sort-a-permutation.cpp) |
+| 3645 | [Maximum Total from Optimal Activation Order](https://leetcode.com/problems/maximum-total-from-optimal-activation-order/) | [medium/3645-maximum-total-from-optimal-activation-order.py](medium/3645-maximum-total-from-optimal-activation-order.py) · [medium/3645-maximum-total-from-optimal-activation-order.js](medium/3645-maximum-total-from-optimal-activation-order.js) |
+| 3648 | [Minimum Sensors to Cover Grid](https://leetcode.com/problems/minimum-sensors-to-cover-grid/) | [medium/3648-minimum-sensors-to-cover-grid.py](medium/3648-minimum-sensors-to-cover-grid.py) · [medium/3648-minimum-sensors-to-cover-grid.go](medium/3648-minimum-sensors-to-cover-grid.go) |
+| 3649 | [Number of Perfect Pairs](https://leetcode.com/problems/number-of-perfect-pairs/) | [medium/3649-number-of-perfect-pairs.py](medium/3649-number-of-perfect-pairs.py) · [medium/3649-number-of-perfect-pairs.rs](medium/3649-number-of-perfect-pairs.rs) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
 ## Solved — Hard (761)
@@ -3065,4 +3070,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3041**
+**Total solved: 3046**
