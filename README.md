@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1392)
+## Solved — Medium (1397)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2261,6 +2261,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3552 | [Grid Teleportation Traversal](https://leetcode.com/problems/grid-teleportation-traversal/) | [medium/3552-grid-teleportation-traversal.py](medium/3552-grid-teleportation-traversal.py) · [medium/3552-grid-teleportation-traversal.js](medium/3552-grid-teleportation-traversal.js) |
 | 3556 | [Sum of Largest Prime Substrings](https://leetcode.com/problems/sum-of-largest-prime-substrings/) | [medium/3556-sum-of-largest-prime-substrings.py](medium/3556-sum-of-largest-prime-substrings.py) · [medium/3556-sum-of-largest-prime-substrings.go](medium/3556-sum-of-largest-prime-substrings.go) |
 | 3557 | [Find Maximum Number of Non Intersecting Substrings](https://leetcode.com/problems/find-maximum-number-of-non-intersecting-substrings/) | [medium/3557-find-maximum-number-of-non-intersecting-substrings.py](medium/3557-find-maximum-number-of-non-intersecting-substrings.py) · [medium/3557-find-maximum-number-of-non-intersecting-substrings.rs](medium/3557-find-maximum-number-of-non-intersecting-substrings.rs) |
+| 3558 | [Number of Ways to Assign Edge Weights I](https://leetcode.com/problems/number-of-ways-to-assign-edge-weights-i/) | [medium/3558-number-of-ways-to-assign-edge-weights-i.py](medium/3558-number-of-ways-to-assign-edge-weights-i.py) · [medium/3558-number-of-ways-to-assign-edge-weights-i.ts](medium/3558-number-of-ways-to-assign-edge-weights-i.ts) |
+| 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | [medium/3561-resulting-string-after-adjacent-removals.py](medium/3561-resulting-string-after-adjacent-removals.py) · [medium/3561-resulting-string-after-adjacent-removals.cs](medium/3561-resulting-string-after-adjacent-removals.cs) |
+| 3566 | [Partition Array into Two Equal Product Subsets](https://leetcode.com/problems/partition-array-into-two-equal-product-subsets/) | [medium/3566-partition-array-into-two-equal-product-subsets.py](medium/3566-partition-array-into-two-equal-product-subsets.py) · [medium/3566-partition-array-into-two-equal-product-subsets.kt](medium/3566-partition-array-into-two-equal-product-subsets.kt) |
+| 3567 | [Minimum Absolute Difference in Sliding Submatrix](https://leetcode.com/problems/minimum-absolute-difference-in-sliding-submatrix/) | [medium/3567-minimum-absolute-difference-in-sliding-submatrix.py](medium/3567-minimum-absolute-difference-in-sliding-submatrix.py) · [medium/3567-minimum-absolute-difference-in-sliding-submatrix.java](medium/3567-minimum-absolute-difference-in-sliding-submatrix.java) |
+| 3568 | [Minimum Moves to Clean the Classroom](https://leetcode.com/problems/minimum-moves-to-clean-the-classroom/) | [medium/3568-minimum-moves-to-clean-the-classroom.py](medium/3568-minimum-moves-to-clean-the-classroom.py) · [medium/3568-minimum-moves-to-clean-the-classroom.cpp](medium/3568-minimum-moves-to-clean-the-classroom.cpp) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
@@ -3030,4 +3035,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3006**
+**Total solved: 3011**
