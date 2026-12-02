@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1402)
+## Solved — Medium (1407)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2272,6 +2272,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3576 | [Transform Array to All Equal Elements](https://leetcode.com/problems/transform-array-to-all-equal-elements/) | [medium/3576-transform-array-to-all-equal-elements.py](medium/3576-transform-array-to-all-equal-elements.py) · [medium/3576-transform-array-to-all-equal-elements.rs](medium/3576-transform-array-to-all-equal-elements.rs) |
 | 3577 | [Count the Number of Computer Unlocking Permutations](https://leetcode.com/problems/count-the-number-of-computer-unlocking-permutations/) | [medium/3577-count-the-number-of-computer-unlocking-permutations.py](medium/3577-count-the-number-of-computer-unlocking-permutations.py) · [medium/3577-count-the-number-of-computer-unlocking-permutations.ts](medium/3577-count-the-number-of-computer-unlocking-permutations.ts) |
 | 3578 | [Count Partitions With Max-Min Difference at Most K](https://leetcode.com/problems/count-partitions-with-max-min-difference-at-most-k/) | [medium/3578-count-partitions-with-max-min-difference-at-most-k.py](medium/3578-count-partitions-with-max-min-difference-at-most-k.py) · [medium/3578-count-partitions-with-max-min-difference-at-most-k.cs](medium/3578-count-partitions-with-max-min-difference-at-most-k.cs) |
+| 3583 | [Count Special Triplets](https://leetcode.com/problems/count-special-triplets/) | [medium/3583-count-special-triplets.py](medium/3583-count-special-triplets.py) · [medium/3583-count-special-triplets.kt](medium/3583-count-special-triplets.kt) |
+| 3584 | [Maximum Product of First and Last Elements of a Subsequence](https://leetcode.com/problems/maximum-product-of-first-and-last-elements-of-a-subsequence/) | [medium/3584-maximum-product-of-first-and-last-elements-of-a-subsequence.py](medium/3584-maximum-product-of-first-and-last-elements-of-a-subsequence.py) · [medium/3584-maximum-product-of-first-and-last-elements-of-a-subsequence.java](medium/3584-maximum-product-of-first-and-last-elements-of-a-subsequence.java) |
+| 3587 | [Minimum Adjacent Swaps to Alternate Parity](https://leetcode.com/problems/minimum-adjacent-swaps-to-alternate-parity/) | [medium/3587-minimum-adjacent-swaps-to-alternate-parity.py](medium/3587-minimum-adjacent-swaps-to-alternate-parity.py) · [medium/3587-minimum-adjacent-swaps-to-alternate-parity.cpp](medium/3587-minimum-adjacent-swaps-to-alternate-parity.cpp) |
+| 3588 | [Find Maximum Area of a Triangle](https://leetcode.com/problems/find-maximum-area-of-a-triangle/) | [medium/3588-find-maximum-area-of-a-triangle.py](medium/3588-find-maximum-area-of-a-triangle.py) · [medium/3588-find-maximum-area-of-a-triangle.js](medium/3588-find-maximum-area-of-a-triangle.js) |
+| 3589 | [Count Prime-Gap Balanced Subarrays](https://leetcode.com/problems/count-prime-gap-balanced-subarrays/) | [medium/3589-count-prime-gap-balanced-subarrays.py](medium/3589-count-prime-gap-balanced-subarrays.py) · [medium/3589-count-prime-gap-balanced-subarrays.go](medium/3589-count-prime-gap-balanced-subarrays.go) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
 ## Solved — Hard (761)
@@ -3040,4 +3045,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3016**
+**Total solved: 3021**
