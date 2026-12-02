@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1412)
+## Solved — Medium (1417)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2282,6 +2282,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3597 | [Partition String](https://leetcode.com/problems/partition-string/) | [medium/3597-partition-string.py](medium/3597-partition-string.py) · [medium/3597-partition-string.cs](medium/3597-partition-string.cs) |
 | 3598 | [Longest Common Prefix Between Adjacent Strings After Removals](https://leetcode.com/problems/longest-common-prefix-between-adjacent-strings-after-removals/) | [medium/3598-longest-common-prefix-between-adjacent-strings-after-removals.py](medium/3598-longest-common-prefix-between-adjacent-strings-after-removals.py) · [medium/3598-longest-common-prefix-between-adjacent-strings-after-removals.kt](medium/3598-longest-common-prefix-between-adjacent-strings-after-removals.kt) |
 | 3599 | [Partition Array to Minimize XOR](https://leetcode.com/problems/partition-array-to-minimize-xor/) | [medium/3599-partition-array-to-minimize-xor.py](medium/3599-partition-array-to-minimize-xor.py) · [medium/3599-partition-array-to-minimize-xor.java](medium/3599-partition-array-to-minimize-xor.java) |
+| 3603 | [Minimum Cost Path with Alternating Directions II](https://leetcode.com/problems/minimum-cost-path-with-alternating-directions-ii/) | [medium/3603-minimum-cost-path-with-alternating-directions-ii.py](medium/3603-minimum-cost-path-with-alternating-directions-ii.py) · [medium/3603-minimum-cost-path-with-alternating-directions-ii.cpp](medium/3603-minimum-cost-path-with-alternating-directions-ii.cpp) |
+| 3604 | [Minimum Time to Reach Destination in Directed Graph](https://leetcode.com/problems/minimum-time-to-reach-destination-in-directed-graph/) | [medium/3604-minimum-time-to-reach-destination-in-directed-graph.py](medium/3604-minimum-time-to-reach-destination-in-directed-graph.py) · [medium/3604-minimum-time-to-reach-destination-in-directed-graph.js](medium/3604-minimum-time-to-reach-destination-in-directed-graph.js) |
+| 3607 | [Power Grid Maintenance](https://leetcode.com/problems/power-grid-maintenance/) | [medium/3607-power-grid-maintenance.py](medium/3607-power-grid-maintenance.py) · [medium/3607-power-grid-maintenance.go](medium/3607-power-grid-maintenance.go) |
+| 3608 | [Minimum Time for K Connected Components](https://leetcode.com/problems/minimum-time-for-k-connected-components/) | [medium/3608-minimum-time-for-k-connected-components.py](medium/3608-minimum-time-for-k-connected-components.py) · [medium/3608-minimum-time-for-k-connected-components.rs](medium/3608-minimum-time-for-k-connected-components.rs) |
+| 3612 | [Process String with Special Operations I](https://leetcode.com/problems/process-string-with-special-operations-i/) | [medium/3612-process-string-with-special-operations-i.py](medium/3612-process-string-with-special-operations-i.py) · [medium/3612-process-string-with-special-operations-i.ts](medium/3612-process-string-with-special-operations-i.ts) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
 ## Solved — Hard (761)
@@ -3050,4 +3055,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3026**
+**Total solved: 3031**
