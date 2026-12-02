@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1382)
+## Solved — Medium (1387)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2251,6 +2251,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3527 | [Find the Most Common Response](https://leetcode.com/problems/find-the-most-common-response/) | [medium/3527-find-the-most-common-response.py](medium/3527-find-the-most-common-response.py) · [medium/3527-find-the-most-common-response.java](medium/3527-find-the-most-common-response.java) |
 | 3528 | [Unit Conversion I](https://leetcode.com/problems/unit-conversion-i/) | [medium/3528-unit-conversion-i.py](medium/3528-unit-conversion-i.py) · [medium/3528-unit-conversion-i.cpp](medium/3528-unit-conversion-i.cpp) |
 | 3529 | [Count Cells in Overlapping Horizontal and Vertical Substrings](https://leetcode.com/problems/count-cells-in-overlapping-horizontal-and-vertical-substrings/) | [medium/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings.py](medium/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings.py) · [medium/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings.js](medium/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings.js) |
+| 3531 | [Count Covered Buildings](https://leetcode.com/problems/count-covered-buildings/) | [medium/3531-count-covered-buildings.py](medium/3531-count-covered-buildings.py) · [medium/3531-count-covered-buildings.go](medium/3531-count-covered-buildings.go) |
+| 3532 | [Path Existence Queries in a Graph I](https://leetcode.com/problems/path-existence-queries-in-a-graph-i/) | [medium/3532-path-existence-queries-in-a-graph-i.py](medium/3532-path-existence-queries-in-a-graph-i.py) · [medium/3532-path-existence-queries-in-a-graph-i.rs](medium/3532-path-existence-queries-in-a-graph-i.rs) |
+| 3537 | [Fill a Special Grid](https://leetcode.com/problems/fill-a-special-grid/) | [medium/3537-fill-a-special-grid.py](medium/3537-fill-a-special-grid.py) · [medium/3537-fill-a-special-grid.ts](medium/3537-fill-a-special-grid.ts) |
+| 3542 | [Minimum Operations to Convert All Elements to Zero](https://leetcode.com/problems/minimum-operations-to-convert-all-elements-to-zero/) | [medium/3542-minimum-operations-to-convert-all-elements-to-zero.py](medium/3542-minimum-operations-to-convert-all-elements-to-zero.py) · [medium/3542-minimum-operations-to-convert-all-elements-to-zero.cs](medium/3542-minimum-operations-to-convert-all-elements-to-zero.cs) |
+| 3543 | [Maximum Weighted K-Edge Path](https://leetcode.com/problems/maximum-weighted-k-edge-path/) | [medium/3543-maximum-weighted-k-edge-path.py](medium/3543-maximum-weighted-k-edge-path.py) · [medium/3543-maximum-weighted-k-edge-path.kt](medium/3543-maximum-weighted-k-edge-path.kt) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
@@ -3020,4 +3025,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2996**
+**Total solved: 3001**
