@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1432)
+## Solved — Medium (1437)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2302,6 +2302,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3645 | [Maximum Total from Optimal Activation Order](https://leetcode.com/problems/maximum-total-from-optimal-activation-order/) | [medium/3645-maximum-total-from-optimal-activation-order.py](medium/3645-maximum-total-from-optimal-activation-order.py) · [medium/3645-maximum-total-from-optimal-activation-order.js](medium/3645-maximum-total-from-optimal-activation-order.js) |
 | 3648 | [Minimum Sensors to Cover Grid](https://leetcode.com/problems/minimum-sensors-to-cover-grid/) | [medium/3648-minimum-sensors-to-cover-grid.py](medium/3648-minimum-sensors-to-cover-grid.py) · [medium/3648-minimum-sensors-to-cover-grid.go](medium/3648-minimum-sensors-to-cover-grid.go) |
 | 3649 | [Number of Perfect Pairs](https://leetcode.com/problems/number-of-perfect-pairs/) | [medium/3649-number-of-perfect-pairs.py](medium/3649-number-of-perfect-pairs.py) · [medium/3649-number-of-perfect-pairs.rs](medium/3649-number-of-perfect-pairs.rs) |
+| 3650 | [Minimum Cost Path with Edge Reversals](https://leetcode.com/problems/minimum-cost-path-with-edge-reversals/) | [medium/3650-minimum-cost-path-with-edge-reversals.py](medium/3650-minimum-cost-path-with-edge-reversals.py) · [medium/3650-minimum-cost-path-with-edge-reversals.ts](medium/3650-minimum-cost-path-with-edge-reversals.ts) |
+| 3652 | [Best Time to Buy and Sell Stock using Strategy](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-using-strategy/) | [medium/3652-best-time-to-buy-and-sell-stock-using-strategy.py](medium/3652-best-time-to-buy-and-sell-stock-using-strategy.py) · [medium/3652-best-time-to-buy-and-sell-stock-using-strategy.cs](medium/3652-best-time-to-buy-and-sell-stock-using-strategy.cs) |
+| 3653 | [XOR After Range Multiplication Queries I](https://leetcode.com/problems/xor-after-range-multiplication-queries-i/) | [medium/3653-xor-after-range-multiplication-queries-i.py](medium/3653-xor-after-range-multiplication-queries-i.py) · [medium/3653-xor-after-range-multiplication-queries-i.kt](medium/3653-xor-after-range-multiplication-queries-i.kt) |
+| 3654 | [Minimum Sum After Divisible Sum Deletions](https://leetcode.com/problems/minimum-sum-after-divisible-sum-deletions/) | [medium/3654-minimum-sum-after-divisible-sum-deletions.py](medium/3654-minimum-sum-after-divisible-sum-deletions.py) · [medium/3654-minimum-sum-after-divisible-sum-deletions.java](medium/3654-minimum-sum-after-divisible-sum-deletions.java) |
+| 3659 | [Partition Array Into K-Distinct Groups](https://leetcode.com/problems/partition-array-into-k-distinct-groups/) | [medium/3659-partition-array-into-k-distinct-groups.py](medium/3659-partition-array-into-k-distinct-groups.py) · [medium/3659-partition-array-into-k-distinct-groups.cpp](medium/3659-partition-array-into-k-distinct-groups.cpp) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
 ## Solved — Hard (761)
@@ -3070,4 +3075,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3046**
+**Total solved: 3051**
