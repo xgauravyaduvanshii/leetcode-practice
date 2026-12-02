@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1422)
+## Solved — Medium (1427)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2292,6 +2292,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3619 | [Count Islands With Total Value Divisible by K](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) | [medium/3619-count-islands-with-total-value-divisible-by-k.py](medium/3619-count-islands-with-total-value-divisible-by-k.py) · [medium/3619-count-islands-with-total-value-divisible-by-k.java](medium/3619-count-islands-with-total-value-divisible-by-k.java) |
 | 3623 | [Count Number of Trapezoids I](https://leetcode.com/problems/count-number-of-trapezoids-i/) | [medium/3623-count-number-of-trapezoids-i.py](medium/3623-count-number-of-trapezoids-i.py) · [medium/3623-count-number-of-trapezoids-i.cpp](medium/3623-count-number-of-trapezoids-i.cpp) |
 | 3627 | [Maximum Median Sum of Subsequences of Size 3](https://leetcode.com/problems/maximum-median-sum-of-subsequences-of-size-3/) | [medium/3627-maximum-median-sum-of-subsequences-of-size-3.py](medium/3627-maximum-median-sum-of-subsequences-of-size-3.py) · [medium/3627-maximum-median-sum-of-subsequences-of-size-3.js](medium/3627-maximum-median-sum-of-subsequences-of-size-3.js) |
+| 3628 | [Maximum Number of Subsequences After One Inserting](https://leetcode.com/problems/maximum-number-of-subsequences-after-one-inserting/) | [medium/3628-maximum-number-of-subsequences-after-one-inserting.py](medium/3628-maximum-number-of-subsequences-after-one-inserting.py) · [medium/3628-maximum-number-of-subsequences-after-one-inserting.go](medium/3628-maximum-number-of-subsequences-after-one-inserting.go) |
+| 3629 | [Minimum Jumps to Reach End via Prime Teleportation](https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation/) | [medium/3629-minimum-jumps-to-reach-end-via-prime-teleportation.py](medium/3629-minimum-jumps-to-reach-end-via-prime-teleportation.py) · [medium/3629-minimum-jumps-to-reach-end-via-prime-teleportation.rs](medium/3629-minimum-jumps-to-reach-end-via-prime-teleportation.rs) |
+| 3634 | [Minimum Removals to Balance Array](https://leetcode.com/problems/minimum-removals-to-balance-array/) | [medium/3634-minimum-removals-to-balance-array.py](medium/3634-minimum-removals-to-balance-array.py) · [medium/3634-minimum-removals-to-balance-array.ts](medium/3634-minimum-removals-to-balance-array.ts) |
+| 3635 | [Earliest Finish Time for Land and Water Rides II](https://leetcode.com/problems/earliest-finish-time-for-land-and-water-rides-ii/) | [medium/3635-earliest-finish-time-for-land-and-water-rides-ii.py](medium/3635-earliest-finish-time-for-land-and-water-rides-ii.py) · [medium/3635-earliest-finish-time-for-land-and-water-rides-ii.cs](medium/3635-earliest-finish-time-for-land-and-water-rides-ii.cs) |
+| 3638 | [Maximum Balanced Shipments](https://leetcode.com/problems/maximum-balanced-shipments/) | [medium/3638-maximum-balanced-shipments.py](medium/3638-maximum-balanced-shipments.py) · [medium/3638-maximum-balanced-shipments.kt](medium/3638-maximum-balanced-shipments.kt) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
 ## Solved — Hard (761)
@@ -3060,4 +3065,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3036**
+**Total solved: 3041**
