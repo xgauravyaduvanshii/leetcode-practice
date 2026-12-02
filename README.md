@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1387)
+## Solved — Medium (1392)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2256,6 +2256,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3537 | [Fill a Special Grid](https://leetcode.com/problems/fill-a-special-grid/) | [medium/3537-fill-a-special-grid.py](medium/3537-fill-a-special-grid.py) · [medium/3537-fill-a-special-grid.ts](medium/3537-fill-a-special-grid.ts) |
 | 3542 | [Minimum Operations to Convert All Elements to Zero](https://leetcode.com/problems/minimum-operations-to-convert-all-elements-to-zero/) | [medium/3542-minimum-operations-to-convert-all-elements-to-zero.py](medium/3542-minimum-operations-to-convert-all-elements-to-zero.py) · [medium/3542-minimum-operations-to-convert-all-elements-to-zero.cs](medium/3542-minimum-operations-to-convert-all-elements-to-zero.cs) |
 | 3543 | [Maximum Weighted K-Edge Path](https://leetcode.com/problems/maximum-weighted-k-edge-path/) | [medium/3543-maximum-weighted-k-edge-path.py](medium/3543-maximum-weighted-k-edge-path.py) · [medium/3543-maximum-weighted-k-edge-path.kt](medium/3543-maximum-weighted-k-edge-path.kt) |
+| 3546 | [Equal Sum Grid Partition I](https://leetcode.com/problems/equal-sum-grid-partition-i/) | [medium/3546-equal-sum-grid-partition-i.py](medium/3546-equal-sum-grid-partition-i.py) · [medium/3546-equal-sum-grid-partition-i.java](medium/3546-equal-sum-grid-partition-i.java) |
+| 3551 | [Minimum Swaps to Sort by Digit Sum](https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum/) | [medium/3551-minimum-swaps-to-sort-by-digit-sum.py](medium/3551-minimum-swaps-to-sort-by-digit-sum.py) · [medium/3551-minimum-swaps-to-sort-by-digit-sum.cpp](medium/3551-minimum-swaps-to-sort-by-digit-sum.cpp) |
+| 3552 | [Grid Teleportation Traversal](https://leetcode.com/problems/grid-teleportation-traversal/) | [medium/3552-grid-teleportation-traversal.py](medium/3552-grid-teleportation-traversal.py) · [medium/3552-grid-teleportation-traversal.js](medium/3552-grid-teleportation-traversal.js) |
+| 3556 | [Sum of Largest Prime Substrings](https://leetcode.com/problems/sum-of-largest-prime-substrings/) | [medium/3556-sum-of-largest-prime-substrings.py](medium/3556-sum-of-largest-prime-substrings.py) · [medium/3556-sum-of-largest-prime-substrings.go](medium/3556-sum-of-largest-prime-substrings.go) |
+| 3557 | [Find Maximum Number of Non Intersecting Substrings](https://leetcode.com/problems/find-maximum-number-of-non-intersecting-substrings/) | [medium/3557-find-maximum-number-of-non-intersecting-substrings.py](medium/3557-find-maximum-number-of-non-intersecting-substrings.py) · [medium/3557-find-maximum-number-of-non-intersecting-substrings.rs](medium/3557-find-maximum-number-of-non-intersecting-substrings.rs) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
@@ -3025,4 +3030,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3001**
+**Total solved: 3006**
