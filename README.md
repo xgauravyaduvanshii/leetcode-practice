@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1437)
+## Solved — Medium (1442)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2307,6 +2307,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3653 | [XOR After Range Multiplication Queries I](https://leetcode.com/problems/xor-after-range-multiplication-queries-i/) | [medium/3653-xor-after-range-multiplication-queries-i.py](medium/3653-xor-after-range-multiplication-queries-i.py) · [medium/3653-xor-after-range-multiplication-queries-i.kt](medium/3653-xor-after-range-multiplication-queries-i.kt) |
 | 3654 | [Minimum Sum After Divisible Sum Deletions](https://leetcode.com/problems/minimum-sum-after-divisible-sum-deletions/) | [medium/3654-minimum-sum-after-divisible-sum-deletions.py](medium/3654-minimum-sum-after-divisible-sum-deletions.py) · [medium/3654-minimum-sum-after-divisible-sum-deletions.java](medium/3654-minimum-sum-after-divisible-sum-deletions.java) |
 | 3659 | [Partition Array Into K-Distinct Groups](https://leetcode.com/problems/partition-array-into-k-distinct-groups/) | [medium/3659-partition-array-into-k-distinct-groups.py](medium/3659-partition-array-into-k-distinct-groups.py) · [medium/3659-partition-array-into-k-distinct-groups.cpp](medium/3659-partition-array-into-k-distinct-groups.cpp) |
+| 3660 | [Jump Game IX](https://leetcode.com/problems/jump-game-ix/) | [medium/3660-jump-game-ix.py](medium/3660-jump-game-ix.py) · [medium/3660-jump-game-ix.js](medium/3660-jump-game-ix.js) |
+| 3664 | [Two-Letter Card Game](https://leetcode.com/problems/two-letter-card-game/) | [medium/3664-two-letter-card-game.py](medium/3664-two-letter-card-game.py) · [medium/3664-two-letter-card-game.go](medium/3664-two-letter-card-game.go) |
+| 3665 | [Twisted Mirror Path Count](https://leetcode.com/problems/twisted-mirror-path-count/) | [medium/3665-twisted-mirror-path-count.py](medium/3665-twisted-mirror-path-count.py) · [medium/3665-twisted-mirror-path-count.rs](medium/3665-twisted-mirror-path-count.rs) |
+| 3669 | [Balanced K-Factor Decomposition](https://leetcode.com/problems/balanced-k-factor-decomposition/) | [medium/3669-balanced-k-factor-decomposition.py](medium/3669-balanced-k-factor-decomposition.py) · [medium/3669-balanced-k-factor-decomposition.ts](medium/3669-balanced-k-factor-decomposition.ts) |
+| 3670 | [Maximum Product of Two Integers With No Common Bits](https://leetcode.com/problems/maximum-product-of-two-integers-with-no-common-bits/) | [medium/3670-maximum-product-of-two-integers-with-no-common-bits.py](medium/3670-maximum-product-of-two-integers-with-no-common-bits.py) · [medium/3670-maximum-product-of-two-integers-with-no-common-bits.cs](medium/3670-maximum-product-of-two-integers-with-no-common-bits.cs) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
 ## Solved — Hard (761)
@@ -3075,4 +3080,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3051**
+**Total solved: 3056**
