@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1457)
+## Solved — Medium (1462)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2327,6 +2327,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3708 | [Longest Fibonacci Subarray](https://leetcode.com/problems/longest-fibonacci-subarray/) | [medium/3708-longest-fibonacci-subarray.py](medium/3708-longest-fibonacci-subarray.py) · [medium/3708-longest-fibonacci-subarray.go](medium/3708-longest-fibonacci-subarray.go) |
 | 3709 | [Design Exam Scores Tracker](https://leetcode.com/problems/design-exam-scores-tracker/) | [medium/3709-design-exam-scores-tracker.py](medium/3709-design-exam-scores-tracker.py) · [medium/3709-design-exam-scores-tracker.rs](medium/3709-design-exam-scores-tracker.rs) |
 | 3713 | [Longest Balanced Substring I](https://leetcode.com/problems/longest-balanced-substring-i/) | [medium/3713-longest-balanced-substring-i.py](medium/3713-longest-balanced-substring-i.py) · [medium/3713-longest-balanced-substring-i.ts](medium/3713-longest-balanced-substring-i.ts) |
+| 3719 | [Longest Balanced Subarray I](https://leetcode.com/problems/longest-balanced-subarray-i/) | [medium/3719-longest-balanced-subarray-i.py](medium/3719-longest-balanced-subarray-i.py) · [medium/3719-longest-balanced-subarray-i.cs](medium/3719-longest-balanced-subarray-i.cs) |
+| 3720 | [Lexicographically Smallest Permutation Greater Than Target](https://leetcode.com/problems/lexicographically-smallest-permutation-greater-than-target/) | [medium/3720-lexicographically-smallest-permutation-greater-than-target.py](medium/3720-lexicographically-smallest-permutation-greater-than-target.py) · [medium/3720-lexicographically-smallest-permutation-greater-than-target.kt](medium/3720-lexicographically-smallest-permutation-greater-than-target.kt) |
+| 3722 | [Lexicographically Smallest String After Reverse](https://leetcode.com/problems/lexicographically-smallest-string-after-reverse/) | [medium/3722-lexicographically-smallest-string-after-reverse.py](medium/3722-lexicographically-smallest-string-after-reverse.py) · [medium/3722-lexicographically-smallest-string-after-reverse.java](medium/3722-lexicographically-smallest-string-after-reverse.java) |
+| 3723 | [Maximize Sum of Squares of Digits](https://leetcode.com/problems/maximize-sum-of-squares-of-digits/) | [medium/3723-maximize-sum-of-squares-of-digits.py](medium/3723-maximize-sum-of-squares-of-digits.py) · [medium/3723-maximize-sum-of-squares-of-digits.cpp](medium/3723-maximize-sum-of-squares-of-digits.cpp) |
+| 3724 | [Minimum Operations to Transform Array](https://leetcode.com/problems/minimum-operations-to-transform-array/) | [medium/3724-minimum-operations-to-transform-array.py](medium/3724-minimum-operations-to-transform-array.py) · [medium/3724-minimum-operations-to-transform-array.js](medium/3724-minimum-operations-to-transform-array.js) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
 ## Solved — Hard (761)
@@ -3095,4 +3100,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3071**
+**Total solved: 3076**
