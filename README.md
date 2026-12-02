@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1462)
+## Solved — Medium (1467)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2332,6 +2332,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3722 | [Lexicographically Smallest String After Reverse](https://leetcode.com/problems/lexicographically-smallest-string-after-reverse/) | [medium/3722-lexicographically-smallest-string-after-reverse.py](medium/3722-lexicographically-smallest-string-after-reverse.py) · [medium/3722-lexicographically-smallest-string-after-reverse.java](medium/3722-lexicographically-smallest-string-after-reverse.java) |
 | 3723 | [Maximize Sum of Squares of Digits](https://leetcode.com/problems/maximize-sum-of-squares-of-digits/) | [medium/3723-maximize-sum-of-squares-of-digits.py](medium/3723-maximize-sum-of-squares-of-digits.py) · [medium/3723-maximize-sum-of-squares-of-digits.cpp](medium/3723-maximize-sum-of-squares-of-digits.cpp) |
 | 3724 | [Minimum Operations to Transform Array](https://leetcode.com/problems/minimum-operations-to-transform-array/) | [medium/3724-minimum-operations-to-transform-array.py](medium/3724-minimum-operations-to-transform-array.py) · [medium/3724-minimum-operations-to-transform-array.js](medium/3724-minimum-operations-to-transform-array.js) |
+| 3727 | [Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | [medium/3727-maximum-alternating-sum-of-squares.py](medium/3727-maximum-alternating-sum-of-squares.py) · [medium/3727-maximum-alternating-sum-of-squares.go](medium/3727-maximum-alternating-sum-of-squares.go) |
+| 3728 | [Stable Subarrays With Equal Boundary and Interior Sum](https://leetcode.com/problems/stable-subarrays-with-equal-boundary-and-interior-sum/) | [medium/3728-stable-subarrays-with-equal-boundary-and-interior-sum.py](medium/3728-stable-subarrays-with-equal-boundary-and-interior-sum.py) · [medium/3728-stable-subarrays-with-equal-boundary-and-interior-sum.rs](medium/3728-stable-subarrays-with-equal-boundary-and-interior-sum.rs) |
+| 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | [medium/3732-maximum-product-of-three-elements-after-one-replacement.py](medium/3732-maximum-product-of-three-elements-after-one-replacement.py) · [medium/3732-maximum-product-of-three-elements-after-one-replacement.ts](medium/3732-maximum-product-of-three-elements-after-one-replacement.ts) |
+| 3733 | [Minimum Time to Complete All Deliveries](https://leetcode.com/problems/minimum-time-to-complete-all-deliveries/) | [medium/3733-minimum-time-to-complete-all-deliveries.py](medium/3733-minimum-time-to-complete-all-deliveries.py) · [medium/3733-minimum-time-to-complete-all-deliveries.cs](medium/3733-minimum-time-to-complete-all-deliveries.cs) |
+| 3737 | [Count Subarrays With Majority Element I](https://leetcode.com/problems/count-subarrays-with-majority-element-i/) | [medium/3737-count-subarrays-with-majority-element-i.py](medium/3737-count-subarrays-with-majority-element-i.py) · [medium/3737-count-subarrays-with-majority-element-i.kt](medium/3737-count-subarrays-with-majority-element-i.kt) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
 ## Solved — Hard (761)
@@ -3100,4 +3105,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3076**
+**Total solved: 3081**
