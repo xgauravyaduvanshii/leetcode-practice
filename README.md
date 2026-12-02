@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1377)
+## Solved — Medium (1382)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2246,6 +2246,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3514 | [Number of Unique XOR Triplets II](https://leetcode.com/problems/number-of-unique-xor-triplets-ii/) | [medium/3514-number-of-unique-xor-triplets-ii.py](medium/3514-number-of-unique-xor-triplets-ii.py) · [medium/3514-number-of-unique-xor-triplets-ii.go](medium/3514-number-of-unique-xor-triplets-ii.go) |
 | 3517 | [Smallest Palindromic Rearrangement I](https://leetcode.com/problems/smallest-palindromic-rearrangement-i/) | [medium/3517-smallest-palindromic-rearrangement-i.py](medium/3517-smallest-palindromic-rearrangement-i.py) · [medium/3517-smallest-palindromic-rearrangement-i.rs](medium/3517-smallest-palindromic-rearrangement-i.rs) |
 | 3522 | [Calculate Score After Performing Instructions](https://leetcode.com/problems/calculate-score-after-performing-instructions/) | [medium/3522-calculate-score-after-performing-instructions.py](medium/3522-calculate-score-after-performing-instructions.py) · [medium/3522-calculate-score-after-performing-instructions.ts](medium/3522-calculate-score-after-performing-instructions.ts) |
+| 3523 | [Make Array Non-decreasing](https://leetcode.com/problems/make-array-non-decreasing/) | [medium/3523-make-array-non-decreasing.py](medium/3523-make-array-non-decreasing.py) · [medium/3523-make-array-non-decreasing.cs](medium/3523-make-array-non-decreasing.cs) |
+| 3524 | [Find X Value of Array I](https://leetcode.com/problems/find-x-value-of-array-i/) | [medium/3524-find-x-value-of-array-i.py](medium/3524-find-x-value-of-array-i.py) · [medium/3524-find-x-value-of-array-i.kt](medium/3524-find-x-value-of-array-i.kt) |
+| 3527 | [Find the Most Common Response](https://leetcode.com/problems/find-the-most-common-response/) | [medium/3527-find-the-most-common-response.py](medium/3527-find-the-most-common-response.py) · [medium/3527-find-the-most-common-response.java](medium/3527-find-the-most-common-response.java) |
+| 3528 | [Unit Conversion I](https://leetcode.com/problems/unit-conversion-i/) | [medium/3528-unit-conversion-i.py](medium/3528-unit-conversion-i.py) · [medium/3528-unit-conversion-i.cpp](medium/3528-unit-conversion-i.cpp) |
+| 3529 | [Count Cells in Overlapping Horizontal and Vertical Substrings](https://leetcode.com/problems/count-cells-in-overlapping-horizontal-and-vertical-substrings/) | [medium/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings.py](medium/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings.py) · [medium/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings.js](medium/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings.js) |
 | 3576 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [medium/3576-find-subtree-sizes-after-changes.py](medium/3576-find-subtree-sizes-after-changes.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
@@ -3015,4 +3020,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 2991**
+**Total solved: 2996**
