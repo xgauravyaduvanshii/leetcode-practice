@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1477)
+## Solved — Medium (1482)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2347,6 +2347,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3755 | [Find Maximum Balanced XOR Subarray Length](https://leetcode.com/problems/find-maximum-balanced-xor-subarray-length/) | [medium/3755-find-maximum-balanced-xor-subarray-length.py](medium/3755-find-maximum-balanced-xor-subarray-length.py) · [medium/3755-find-maximum-balanced-xor-subarray-length.kt](medium/3755-find-maximum-balanced-xor-subarray-length.kt) |
 | 3756 | [Concatenate Non-Zero Digits and Multiply by Sum II](https://leetcode.com/problems/concatenate-non-zero-digits-and-multiply-by-sum-ii/) | [medium/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii.py](medium/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii.py) · [medium/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii.java](medium/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii.java) |
 | 3759 | [Count Elements With at Least K Greater Values](https://leetcode.com/problems/count-elements-with-at-least-k-greater-values/) | [medium/3759-count-elements-with-at-least-k-greater-values.py](medium/3759-count-elements-with-at-least-k-greater-values.py) · [medium/3759-count-elements-with-at-least-k-greater-values.cpp](medium/3759-count-elements-with-at-least-k-greater-values.cpp) |
+| 3760 | [Maximum Substrings With Distinct Start](https://leetcode.com/problems/maximum-substrings-with-distinct-start/) | [medium/3760-maximum-substrings-with-distinct-start.py](medium/3760-maximum-substrings-with-distinct-start.py) · [medium/3760-maximum-substrings-with-distinct-start.js](medium/3760-maximum-substrings-with-distinct-start.js) |
+| 3761 | [Minimum Absolute Distance Between Mirror Pairs](https://leetcode.com/problems/minimum-absolute-distance-between-mirror-pairs/) | [medium/3761-minimum-absolute-distance-between-mirror-pairs.py](medium/3761-minimum-absolute-distance-between-mirror-pairs.py) · [medium/3761-minimum-absolute-distance-between-mirror-pairs.go](medium/3761-minimum-absolute-distance-between-mirror-pairs.go) |
+| 3765 | [Complete Prime Number](https://leetcode.com/problems/complete-prime-number/) | [medium/3765-complete-prime-number.py](medium/3765-complete-prime-number.py) · [medium/3765-complete-prime-number.rs](medium/3765-complete-prime-number.rs) |
+| 3766 | [Minimum Operations to Make Binary Palindrome](https://leetcode.com/problems/minimum-operations-to-make-binary-palindrome/) | [medium/3766-minimum-operations-to-make-binary-palindrome.py](medium/3766-minimum-operations-to-make-binary-palindrome.py) · [medium/3766-minimum-operations-to-make-binary-palindrome.ts](medium/3766-minimum-operations-to-make-binary-palindrome.ts) |
+| 3767 | [Maximize Points After Choosing K Tasks](https://leetcode.com/problems/maximize-points-after-choosing-k-tasks/) | [medium/3767-maximize-points-after-choosing-k-tasks.py](medium/3767-maximize-points-after-choosing-k-tasks.py) · [medium/3767-maximize-points-after-choosing-k-tasks.cs](medium/3767-maximize-points-after-choosing-k-tasks.cs) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
 ## Solved — Hard (761)
@@ -3115,4 +3120,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3086**
+**Total solved: 3096**
