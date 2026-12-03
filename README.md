@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1482)
+## Solved — Medium (1487)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2352,6 +2352,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3765 | [Complete Prime Number](https://leetcode.com/problems/complete-prime-number/) | [medium/3765-complete-prime-number.py](medium/3765-complete-prime-number.py) · [medium/3765-complete-prime-number.rs](medium/3765-complete-prime-number.rs) |
 | 3766 | [Minimum Operations to Make Binary Palindrome](https://leetcode.com/problems/minimum-operations-to-make-binary-palindrome/) | [medium/3766-minimum-operations-to-make-binary-palindrome.py](medium/3766-minimum-operations-to-make-binary-palindrome.py) · [medium/3766-minimum-operations-to-make-binary-palindrome.ts](medium/3766-minimum-operations-to-make-binary-palindrome.ts) |
 | 3767 | [Maximize Points After Choosing K Tasks](https://leetcode.com/problems/maximize-points-after-choosing-k-tasks/) | [medium/3767-maximize-points-after-choosing-k-tasks.py](medium/3767-maximize-points-after-choosing-k-tasks.py) · [medium/3767-maximize-points-after-choosing-k-tasks.cs](medium/3767-maximize-points-after-choosing-k-tasks.cs) |
+| 3770 | [Largest Prime from Consecutive Prime Sum](https://leetcode.com/problems/largest-prime-from-consecutive-prime-sum/) | [medium/3770-largest-prime-from-consecutive-prime-sum.py](medium/3770-largest-prime-from-consecutive-prime-sum.py) · [medium/3770-largest-prime-from-consecutive-prime-sum.kt](medium/3770-largest-prime-from-consecutive-prime-sum.kt) |
+| 3771 | [Total Score of Dungeon Runs](https://leetcode.com/problems/total-score-of-dungeon-runs/) | [medium/3771-total-score-of-dungeon-runs.py](medium/3771-total-score-of-dungeon-runs.py) · [medium/3771-total-score-of-dungeon-runs.java](medium/3771-total-score-of-dungeon-runs.java) |
+| 3775 | [Reverse Words With Same Vowel Count](https://leetcode.com/problems/reverse-words-with-same-vowel-count/) | [medium/3775-reverse-words-with-same-vowel-count.py](medium/3775-reverse-words-with-same-vowel-count.py) · [medium/3775-reverse-words-with-same-vowel-count.cpp](medium/3775-reverse-words-with-same-vowel-count.cpp) |
+| 3776 | [Minimum Moves to Balance Circular Array](https://leetcode.com/problems/minimum-moves-to-balance-circular-array/) | [medium/3776-minimum-moves-to-balance-circular-array.py](medium/3776-minimum-moves-to-balance-circular-array.py) · [medium/3776-minimum-moves-to-balance-circular-array.js](medium/3776-minimum-moves-to-balance-circular-array.js) |
+| 3779 | [Minimum Number of Operations to Have Distinct Elements](https://leetcode.com/problems/minimum-number-of-operations-to-have-distinct-elements/) | [medium/3779-minimum-number-of-operations-to-have-distinct-elements.py](medium/3779-minimum-number-of-operations-to-have-distinct-elements.py) · [medium/3779-minimum-number-of-operations-to-have-distinct-elements.go](medium/3779-minimum-number-of-operations-to-have-distinct-elements.go) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
 ## Solved — Hard (761)
@@ -3120,4 +3125,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3096**
+**Total solved: 3101**
