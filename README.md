@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1497)
+## Solved — Medium (1502)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2367,6 +2367,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3796 | [Find Maximum Value in a Constrained Sequence](https://leetcode.com/problems/find-maximum-value-in-a-constrained-sequence/) | [medium/3796-find-maximum-value-in-a-constrained-sequence.py](medium/3796-find-maximum-value-in-a-constrained-sequence.py) · [medium/3796-find-maximum-value-in-a-constrained-sequence.go](medium/3796-find-maximum-value-in-a-constrained-sequence.go) |
 | 3799 | [Word Squares II](https://leetcode.com/problems/word-squares-ii/) | [medium/3799-word-squares-ii.py](medium/3799-word-squares-ii.py) · [medium/3799-word-squares-ii.rs](medium/3799-word-squares-ii.rs) |
 | 3800 | [Minimum Cost to Make Two Binary Strings Equal](https://leetcode.com/problems/minimum-cost-to-make-two-binary-strings-equal/) | [medium/3800-minimum-cost-to-make-two-binary-strings-equal.py](medium/3800-minimum-cost-to-make-two-binary-strings-equal.py) · [medium/3800-minimum-cost-to-make-two-binary-strings-equal.ts](medium/3800-minimum-cost-to-make-two-binary-strings-equal.ts) |
+| 3804 | [Number of Centered Subarrays](https://leetcode.com/problems/number-of-centered-subarrays/) | [medium/3804-number-of-centered-subarrays.py](medium/3804-number-of-centered-subarrays.py) · [medium/3804-number-of-centered-subarrays.cs](medium/3804-number-of-centered-subarrays.cs) |
+| 3805 | [Count Caesar Cipher Pairs](https://leetcode.com/problems/count-caesar-cipher-pairs/) | [medium/3805-count-caesar-cipher-pairs.py](medium/3805-count-caesar-cipher-pairs.py) · [medium/3805-count-caesar-cipher-pairs.kt](medium/3805-count-caesar-cipher-pairs.kt) |
+| 3809 | [Best Reachable Tower](https://leetcode.com/problems/best-reachable-tower/) | [medium/3809-best-reachable-tower.py](medium/3809-best-reachable-tower.py) · [medium/3809-best-reachable-tower.java](medium/3809-best-reachable-tower.java) |
+| 3810 | [Minimum Operations to Reach Target Array](https://leetcode.com/problems/minimum-operations-to-reach-target-array/) | [medium/3810-minimum-operations-to-reach-target-array.py](medium/3810-minimum-operations-to-reach-target-array.py) · [medium/3810-minimum-operations-to-reach-target-array.cpp](medium/3810-minimum-operations-to-reach-target-array.cpp) |
+| 3811 | [Number of Alternating XOR Partitions](https://leetcode.com/problems/number-of-alternating-xor-partitions/) | [medium/3811-number-of-alternating-xor-partitions.py](medium/3811-number-of-alternating-xor-partitions.py) · [medium/3811-number-of-alternating-xor-partitions.js](medium/3811-number-of-alternating-xor-partitions.js) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
 ## Solved — Hard (761)
