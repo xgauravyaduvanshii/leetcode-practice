@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1502)
+## Solved — Medium (1507)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2372,6 +2372,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3809 | [Best Reachable Tower](https://leetcode.com/problems/best-reachable-tower/) | [medium/3809-best-reachable-tower.py](medium/3809-best-reachable-tower.py) · [medium/3809-best-reachable-tower.java](medium/3809-best-reachable-tower.java) |
 | 3810 | [Minimum Operations to Reach Target Array](https://leetcode.com/problems/minimum-operations-to-reach-target-array/) | [medium/3810-minimum-operations-to-reach-target-array.py](medium/3810-minimum-operations-to-reach-target-array.py) · [medium/3810-minimum-operations-to-reach-target-array.cpp](medium/3810-minimum-operations-to-reach-target-array.cpp) |
 | 3811 | [Number of Alternating XOR Partitions](https://leetcode.com/problems/number-of-alternating-xor-partitions/) | [medium/3811-number-of-alternating-xor-partitions.py](medium/3811-number-of-alternating-xor-partitions.py) · [medium/3811-number-of-alternating-xor-partitions.js](medium/3811-number-of-alternating-xor-partitions.js) |
+| 3814 | [Maximum Capacity Within Budget](https://leetcode.com/problems/maximum-capacity-within-budget/) | [medium/3814-maximum-capacity-within-budget.py](medium/3814-maximum-capacity-within-budget.py) · [medium/3814-maximum-capacity-within-budget.go](medium/3814-maximum-capacity-within-budget.go) |
+| 3815 | [Design Auction System](https://leetcode.com/problems/design-auction-system/) | [medium/3815-design-auction-system.py](medium/3815-design-auction-system.py) · [medium/3815-design-auction-system.rs](medium/3815-design-auction-system.rs) |
+| 3818 | [Minimum Prefix Removal to Make Array Strictly Increasing](https://leetcode.com/problems/minimum-prefix-removal-to-make-array-strictly-increasing/) | [medium/3818-minimum-prefix-removal-to-make-array-strictly-increasing.py](medium/3818-minimum-prefix-removal-to-make-array-strictly-increasing.py) · [medium/3818-minimum-prefix-removal-to-make-array-strictly-increasing.ts](medium/3818-minimum-prefix-removal-to-make-array-strictly-increasing.ts) |
+| 3819 | [Rotate Non Negative Elements](https://leetcode.com/problems/rotate-non-negative-elements/) | [medium/3819-rotate-non-negative-elements.py](medium/3819-rotate-non-negative-elements.py) · [medium/3819-rotate-non-negative-elements.cs](medium/3819-rotate-non-negative-elements.cs) |
+| 3820 | [Pythagorean Distance Nodes in a Tree](https://leetcode.com/problems/pythagorean-distance-nodes-in-a-tree/) | [medium/3820-pythagorean-distance-nodes-in-a-tree.py](medium/3820-pythagorean-distance-nodes-in-a-tree.py) · [medium/3820-pythagorean-distance-nodes-in-a-tree.kt](medium/3820-pythagorean-distance-nodes-in-a-tree.kt) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
 ## Solved — Hard (761)
