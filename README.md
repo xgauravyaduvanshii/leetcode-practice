@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1557)
+## Solved — Medium (1562)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2427,8 +2427,13 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3933 | [Largest Local Values in a Matrix II](https://leetcode.com/problems/largest-local-values-in-a-matrix-ii/) | [medium/3933-largest-local-values-in-a-matrix-ii.py](medium/3933-largest-local-values-in-a-matrix-ii.py) · [medium/3933-largest-local-values-in-a-matrix-ii.kt](medium/3933-largest-local-values-in-a-matrix-ii.kt) |
 | 3937 | [Minimum Operations to Make Array Modulo Alternating I](https://leetcode.com/problems/minimum-operations-to-make-array-modulo-alternating-i/) | [medium/3937-minimum-operations-to-make-array-modulo-alternating-i.py](medium/3937-minimum-operations-to-make-array-modulo-alternating-i.py) · [medium/3937-minimum-operations-to-make-array-modulo-alternating-i.java](medium/3937-minimum-operations-to-make-array-modulo-alternating-i.java) |
 | 3938 | [Maximum Path Intersection Sum in a Grid](https://leetcode.com/problems/maximum-path-intersection-sum-in-a-grid/) | [medium/3938-maximum-path-intersection-sum-in-a-grid.py](medium/3938-maximum-path-intersection-sum-in-a-grid.py) · [medium/3938-maximum-path-intersection-sum-in-a-grid.cpp](medium/3938-maximum-path-intersection-sum-in-a-grid.cpp) |
+| 3941 | [Password Strength](https://leetcode.com/problems/password-strength/) | [medium/3941-password-strength.py](medium/3941-password-strength.py) · [medium/3941-password-strength.js](medium/3941-password-strength.js) |
+| 3942 | [Minimum Operations to Sort a Permutation](https://leetcode.com/problems/minimum-operations-to-sort-a-permutation/) | [medium/3942-minimum-operations-to-sort-a-permutation.py](medium/3942-minimum-operations-to-sort-a-permutation.py) · [medium/3942-minimum-operations-to-sort-a-permutation.go](medium/3942-minimum-operations-to-sort-a-permutation.go) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
+| 3951 | [Minimum Energy to Maintain Brightness](https://leetcode.com/problems/minimum-energy-to-maintain-brightness/) | [medium/3951-minimum-energy-to-maintain-brightness.py](medium/3951-minimum-energy-to-maintain-brightness.py) · [medium/3951-minimum-energy-to-maintain-brightness.rs](medium/3951-minimum-energy-to-maintain-brightness.rs) |
+| 3952 | [Maximum Total Value of Covered Indices](https://leetcode.com/problems/maximum-total-value-of-covered-indices/) | [medium/3952-maximum-total-value-of-covered-indices.py](medium/3952-maximum-total-value-of-covered-indices.py) · [medium/3952-maximum-total-value-of-covered-indices.ts](medium/3952-maximum-total-value-of-covered-indices.ts) |
+| 3955 | [Valid Binary Strings With Cost Limit](https://leetcode.com/problems/valid-binary-strings-with-cost-limit/) | [medium/3955-valid-binary-strings-with-cost-limit.py](medium/3955-valid-binary-strings-with-cost-limit.py) · [medium/3955-valid-binary-strings-with-cost-limit.cs](medium/3955-valid-binary-strings-with-cost-limit.cs) |
 ## Solved — Hard (761)
 
 | # | Problem | Solution |
@@ -3195,4 +3200,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3171**
+**Total solved: 3176**
