@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1512)
+## Solved — Medium (1517)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2382,6 +2382,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3828 | [Final Element After Subarray Deletions](https://leetcode.com/problems/final-element-after-subarray-deletions/) | [medium/3828-final-element-after-subarray-deletions.py](medium/3828-final-element-after-subarray-deletions.py) · [medium/3828-final-element-after-subarray-deletions.js](medium/3828-final-element-after-subarray-deletions.js) |
 | 3829 | [Design Ride Sharing System](https://leetcode.com/problems/design-ride-sharing-system/) | [medium/3829-design-ride-sharing-system.py](medium/3829-design-ride-sharing-system.py) · [medium/3829-design-ride-sharing-system.go](medium/3829-design-ride-sharing-system.go) |
 | 3834 | [Merge Adjacent Equal Elements](https://leetcode.com/problems/merge-adjacent-equal-elements/) | [medium/3834-merge-adjacent-equal-elements.py](medium/3834-merge-adjacent-equal-elements.py) · [medium/3834-merge-adjacent-equal-elements.rs](medium/3834-merge-adjacent-equal-elements.rs) |
+| 3835 | [Count Subarrays With Cost Less Than or Equal to K](https://leetcode.com/problems/count-subarrays-with-cost-less-than-or-equal-to-k/) | [medium/3835-count-subarrays-with-cost-less-than-or-equal-to-k.py](medium/3835-count-subarrays-with-cost-less-than-or-equal-to-k.py) · [medium/3835-count-subarrays-with-cost-less-than-or-equal-to-k.ts](medium/3835-count-subarrays-with-cost-less-than-or-equal-to-k.ts) |
+| 3839 | [Number of Prefix Connected Groups](https://leetcode.com/problems/number-of-prefix-connected-groups/) | [medium/3839-number-of-prefix-connected-groups.py](medium/3839-number-of-prefix-connected-groups.py) · [medium/3839-number-of-prefix-connected-groups.cs](medium/3839-number-of-prefix-connected-groups.cs) |
+| 3840 | [House Robber V](https://leetcode.com/problems/house-robber-v/) | [medium/3840-house-robber-v.py](medium/3840-house-robber-v.py) · [medium/3840-house-robber-v.kt](medium/3840-house-robber-v.kt) |
+| 3843 | [First Element with Unique Frequency](https://leetcode.com/problems/first-element-with-unique-frequency/) | [medium/3843-first-element-with-unique-frequency.py](medium/3843-first-element-with-unique-frequency.py) · [medium/3843-first-element-with-unique-frequency.java](medium/3843-first-element-with-unique-frequency.java) |
+| 3844 | [Longest Almost-Palindromic Substring](https://leetcode.com/problems/longest-almost-palindromic-substring/) | [medium/3844-longest-almost-palindromic-substring.py](medium/3844-longest-almost-palindromic-substring.py) · [medium/3844-longest-almost-palindromic-substring.cpp](medium/3844-longest-almost-palindromic-substring.cpp) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
 ## Solved — Hard (761)
@@ -3150,4 +3155,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3126**
+**Total solved: 3131**
