@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1492)
+## Solved — Medium (1497)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2362,6 +2362,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3784 | [Minimum Deletion Cost to Make All Characters Equal](https://leetcode.com/problems/minimum-deletion-cost-to-make-all-characters-equal/) | [medium/3784-minimum-deletion-cost-to-make-all-characters-equal.py](medium/3784-minimum-deletion-cost-to-make-all-characters-equal.py) · [medium/3784-minimum-deletion-cost-to-make-all-characters-equal.cs](medium/3784-minimum-deletion-cost-to-make-all-characters-equal.cs) |
 | 3788 | [Maximum Score of a Split](https://leetcode.com/problems/maximum-score-of-a-split/) | [medium/3788-maximum-score-of-a-split.py](medium/3788-maximum-score-of-a-split.py) · [medium/3788-maximum-score-of-a-split.kt](medium/3788-maximum-score-of-a-split.kt) |
 | 3789 | [Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | [medium/3789-minimum-cost-to-acquire-required-items.py](medium/3789-minimum-cost-to-acquire-required-items.py) · [medium/3789-minimum-cost-to-acquire-required-items.java](medium/3789-minimum-cost-to-acquire-required-items.java) |
+| 3790 | [Smallest All-Ones Multiple](https://leetcode.com/problems/smallest-all-ones-multiple/) | [medium/3790-smallest-all-ones-multiple.py](medium/3790-smallest-all-ones-multiple.py) · [medium/3790-smallest-all-ones-multiple.cpp](medium/3790-smallest-all-ones-multiple.cpp) |
+| 3795 | [Minimum Subarray Length With Distinct Sum At Least K](https://leetcode.com/problems/minimum-subarray-length-with-distinct-sum-at-least-k/) | [medium/3795-minimum-subarray-length-with-distinct-sum-at-least-k.py](medium/3795-minimum-subarray-length-with-distinct-sum-at-least-k.py) · [medium/3795-minimum-subarray-length-with-distinct-sum-at-least-k.js](medium/3795-minimum-subarray-length-with-distinct-sum-at-least-k.js) |
+| 3796 | [Find Maximum Value in a Constrained Sequence](https://leetcode.com/problems/find-maximum-value-in-a-constrained-sequence/) | [medium/3796-find-maximum-value-in-a-constrained-sequence.py](medium/3796-find-maximum-value-in-a-constrained-sequence.py) · [medium/3796-find-maximum-value-in-a-constrained-sequence.go](medium/3796-find-maximum-value-in-a-constrained-sequence.go) |
+| 3799 | [Word Squares II](https://leetcode.com/problems/word-squares-ii/) | [medium/3799-word-squares-ii.py](medium/3799-word-squares-ii.py) · [medium/3799-word-squares-ii.rs](medium/3799-word-squares-ii.rs) |
+| 3800 | [Minimum Cost to Make Two Binary Strings Equal](https://leetcode.com/problems/minimum-cost-to-make-two-binary-strings-equal/) | [medium/3800-minimum-cost-to-make-two-binary-strings-equal.py](medium/3800-minimum-cost-to-make-two-binary-strings-equal.py) · [medium/3800-minimum-cost-to-make-two-binary-strings-equal.ts](medium/3800-minimum-cost-to-make-two-binary-strings-equal.ts) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
 ## Solved — Hard (761)
@@ -3130,4 +3135,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3106**
+**Total solved: 3111**
