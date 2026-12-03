@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1547)
+## Solved — Medium (1552)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2417,6 +2417,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3909 | [Compare Sums of Bitonic Parts](https://leetcode.com/problems/compare-sums-of-bitonic-parts/) | [medium/3909-compare-sums-of-bitonic-parts.py](medium/3909-compare-sums-of-bitonic-parts.py) · [medium/3909-compare-sums-of-bitonic-parts.ts](medium/3909-compare-sums-of-bitonic-parts.ts) |
 | 3913 | [Sort Vowels by Frequency](https://leetcode.com/problems/sort-vowels-by-frequency/) | [medium/3913-sort-vowels-by-frequency.py](medium/3913-sort-vowels-by-frequency.py) · [medium/3913-sort-vowels-by-frequency.cs](medium/3913-sort-vowels-by-frequency.cs) |
 | 3914 | [Minimum Operations to Make Array Non Decreasing](https://leetcode.com/problems/minimum-operations-to-make-array-non-decreasing/) | [medium/3914-minimum-operations-to-make-array-non-decreasing.py](medium/3914-minimum-operations-to-make-array-non-decreasing.py) · [medium/3914-minimum-operations-to-make-array-non-decreasing.kt](medium/3914-minimum-operations-to-make-array-non-decreasing.kt) |
+| 3918 | [Sum of Primes Between Number and Its Reverse](https://leetcode.com/problems/sum-of-primes-between-number-and-its-reverse/) | [medium/3918-sum-of-primes-between-number-and-its-reverse.py](medium/3918-sum-of-primes-between-number-and-its-reverse.py) · [medium/3918-sum-of-primes-between-number-and-its-reverse.java](medium/3918-sum-of-primes-between-number-and-its-reverse.java) |
+| 3919 | [Minimum Cost to Move Between Indices](https://leetcode.com/problems/minimum-cost-to-move-between-indices/) | [medium/3919-minimum-cost-to-move-between-indices.py](medium/3919-minimum-cost-to-move-between-indices.py) · [medium/3919-minimum-cost-to-move-between-indices.cpp](medium/3919-minimum-cost-to-move-between-indices.cpp) |
+| 3922 | [Minimum Flips to Make Binary String Coherent](https://leetcode.com/problems/minimum-flips-to-make-binary-string-coherent/) | [medium/3922-minimum-flips-to-make-binary-string-coherent.py](medium/3922-minimum-flips-to-make-binary-string-coherent.py) · [medium/3922-minimum-flips-to-make-binary-string-coherent.js](medium/3922-minimum-flips-to-make-binary-string-coherent.js) |
+| 3923 | [Minimum Generations to Target Point](https://leetcode.com/problems/minimum-generations-to-target-point/) | [medium/3923-minimum-generations-to-target-point.py](medium/3923-minimum-generations-to-target-point.py) · [medium/3923-minimum-generations-to-target-point.go](medium/3923-minimum-generations-to-target-point.go) |
+| 3926 | [Count Valid Word Occurrences](https://leetcode.com/problems/count-valid-word-occurrences/) | [medium/3926-count-valid-word-occurrences.py](medium/3926-count-valid-word-occurrences.py) · [medium/3926-count-valid-word-occurrences.rs](medium/3926-count-valid-word-occurrences.rs) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
 ## Solved — Hard (761)
@@ -3185,4 +3190,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3161**
+**Total solved: 3166**
