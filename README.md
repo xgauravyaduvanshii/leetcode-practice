@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1487)
+## Solved — Medium (1492)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2357,6 +2357,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3775 | [Reverse Words With Same Vowel Count](https://leetcode.com/problems/reverse-words-with-same-vowel-count/) | [medium/3775-reverse-words-with-same-vowel-count.py](medium/3775-reverse-words-with-same-vowel-count.py) · [medium/3775-reverse-words-with-same-vowel-count.cpp](medium/3775-reverse-words-with-same-vowel-count.cpp) |
 | 3776 | [Minimum Moves to Balance Circular Array](https://leetcode.com/problems/minimum-moves-to-balance-circular-array/) | [medium/3776-minimum-moves-to-balance-circular-array.py](medium/3776-minimum-moves-to-balance-circular-array.py) · [medium/3776-minimum-moves-to-balance-circular-array.js](medium/3776-minimum-moves-to-balance-circular-array.js) |
 | 3779 | [Minimum Number of Operations to Have Distinct Elements](https://leetcode.com/problems/minimum-number-of-operations-to-have-distinct-elements/) | [medium/3779-minimum-number-of-operations-to-have-distinct-elements.py](medium/3779-minimum-number-of-operations-to-have-distinct-elements.py) · [medium/3779-minimum-number-of-operations-to-have-distinct-elements.go](medium/3779-minimum-number-of-operations-to-have-distinct-elements.go) |
+| 3780 | [Maximum Sum of Three Numbers Divisible by Three](https://leetcode.com/problems/maximum-sum-of-three-numbers-divisible-by-three/) | [medium/3780-maximum-sum-of-three-numbers-divisible-by-three.py](medium/3780-maximum-sum-of-three-numbers-divisible-by-three.py) · [medium/3780-maximum-sum-of-three-numbers-divisible-by-three.rs](medium/3780-maximum-sum-of-three-numbers-divisible-by-three.rs) |
+| 3781 | [Maximum Score After Binary Swaps](https://leetcode.com/problems/maximum-score-after-binary-swaps/) | [medium/3781-maximum-score-after-binary-swaps.py](medium/3781-maximum-score-after-binary-swaps.py) · [medium/3781-maximum-score-after-binary-swaps.ts](medium/3781-maximum-score-after-binary-swaps.ts) |
+| 3784 | [Minimum Deletion Cost to Make All Characters Equal](https://leetcode.com/problems/minimum-deletion-cost-to-make-all-characters-equal/) | [medium/3784-minimum-deletion-cost-to-make-all-characters-equal.py](medium/3784-minimum-deletion-cost-to-make-all-characters-equal.py) · [medium/3784-minimum-deletion-cost-to-make-all-characters-equal.cs](medium/3784-minimum-deletion-cost-to-make-all-characters-equal.cs) |
+| 3788 | [Maximum Score of a Split](https://leetcode.com/problems/maximum-score-of-a-split/) | [medium/3788-maximum-score-of-a-split.py](medium/3788-maximum-score-of-a-split.py) · [medium/3788-maximum-score-of-a-split.kt](medium/3788-maximum-score-of-a-split.kt) |
+| 3789 | [Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | [medium/3789-minimum-cost-to-acquire-required-items.py](medium/3789-minimum-cost-to-acquire-required-items.py) · [medium/3789-minimum-cost-to-acquire-required-items.java](medium/3789-minimum-cost-to-acquire-required-items.java) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
 ## Solved — Hard (761)
@@ -3125,4 +3130,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3101**
+**Total solved: 3106**
