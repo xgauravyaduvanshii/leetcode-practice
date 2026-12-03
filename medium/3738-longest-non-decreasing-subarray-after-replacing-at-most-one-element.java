@@ -30,8 +30,8 @@ class Solution {
             if (nums[i] <= nums[i + 1]) suff[i] = suff[i + 1] + 1;
         }
         int ans = 0;
+        for (int v : pref) ans = Math.max(ans, v);
         for (int i = 0; i < n; i++) {
-            ans = Math.max(ans, pref[i]);
             int left = i > 0 ? pref[i - 1] : 0;
             int right = i < n - 1 ? suff[i + 1] : 0;
             if (left > 0 && right > 0) {

@@ -24,17 +24,15 @@ var maxPathScore = function(grid, k) {
         const dp = Array.from({length: m}, () => new Array(n).fill(0));
         for (let i = 0; i < m; i++) {
             for (let j = 0; j < n; j++) {
-                const v = grid[i][j];
-                if (i === 0 && j === 0) continue;
-                let best = 0;
-                if (i > 0) best = Math.max(best, dp[i - 1][j]);
-                if (j > 0) best = Math.max(best, dp[i][j - 1]);
-                dp[i][j] = best + v;
+                if (i === 0 && j === 0) dp[i][j] = grid[i][j];
+                else if (i === 0) dp[i][j] = dp[i][j - 1] + grid[i][j];
+                else if (j === 0) dp[i][j] = dp[i - 1][j] + grid[i][j];
+                else dp[i][j] = Math.max(dp[i - 1][j], dp[i][j - 1]) + grid[i][j];
             }
         }
         return dp[m - 1][n - 1];
     }
-    const K = k;
+    const K = Math.min(k, m + n - 1);
     let prev = Array.from({length: n}, () => new Array(K + 1).fill(NEG));
     for (let i = 0; i < m; i++) {
         const cur = Array.from({length: n}, () => new Array(K + 1).fill(NEG));

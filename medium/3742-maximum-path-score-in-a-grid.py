@@ -22,36 +22,45 @@ class Solution:
             dp = [[0] * n for _ in range(m)]
             for i in range(m):
                 for j in range(n):
-                    v = grid[i][j]
                     if i == 0 and j == 0:
-                        continue
-                    best = 0
-                    if i > 0:
-                        best = max(best, dp[i - 1][j])
-                    if j > 0:
-                        best = max(best, dp[i][j - 1])
-                    dp[i][j] = best + v
+                        dp[i][j] = grid[i][j]
+                    elif i == 0:
+                        dp[i][j] = dp[i][j - 1] + grid[i][j]
+                    elif j == 0:
+                        dp[i][j] = dp[i - 1][j] + grid[i][j]
+                    else:
+                        dp[i][j] = max(dp[i - 1][j], dp[i][j - 1]) + grid[i][j]
             return dp[m - 1][n - 1]
-        K = k
-        if K > 30:
+        K = min(k, m + n - 1)
+        try:
             import numpy as np
-            prev = np.full((n, K + 1), NEG, dtype=np.int64)
-            cur = np.full((n, K + 1), NEG, dtype=np.int64)
+        except Exception:
+            np = None
+        if np is not None and K > 30:
+            prev = np.full((n, K + 1), NEG, dtype=np.int32)
             for i in range(m):
-                cur.fill(NEG)
+                cur = np.full((n, K + 1), NEG, dtype=np.int32)
                 for j in range(n):
                     v = grid[i][j]
                     cost = 0 if v == 0 else 1
                     if i == 0 and j == 0:
                         cur[j, 0] = 0
                         continue
-                    best = np.full(K + 1, NEG, dtype=np.int64)
+                    best = np.full(K + 1, NEG, dtype=np.int32)
                     if i > 0:
-                        best[cost:] = np.maximum(best[cost:], prev[j, :K + 1 - cost])
+                        up = prev[j]
+                        if cost == 0:
+                            best = np.maximum(best, up)
+                        else:
+                            best[1:] = np.maximum(best[1:], up[:-1])
                     if j > 0:
-                        best[cost:] = np.maximum(best[cost:], cur[j - 1, :K + 1 - cost])
-                    cur[j] = np.where(best != NEG, best + v, NEG)
-                prev, cur = cur, prev
+                        left = cur[j - 1]
+                        if cost == 0:
+                            best = np.maximum(best, left)
+                        else:
+                            best[1:] = np.maximum(best[1:], left[:-1])
+                    cur[j] = np.where(best < NEG // 2, NEG, best + v)
+                prev = cur
             ans = int(np.max(prev[n - 1]))
             return ans if ans != NEG else -1
         prev = [[NEG] * (K + 1) for _ in range(n)]
