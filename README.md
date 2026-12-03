@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1537)
+## Solved — Medium (1542)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2407,6 +2407,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3885 | [Design Event Manager](https://leetcode.com/problems/design-event-manager/) | [medium/3885-design-event-manager.py](medium/3885-design-event-manager.py) · [medium/3885-design-event-manager.go](medium/3885-design-event-manager.go) |
 | 3889 | [Mirror Frequency Distance](https://leetcode.com/problems/mirror-frequency-distance/) | [medium/3889-mirror-frequency-distance.py](medium/3889-mirror-frequency-distance.py) · [medium/3889-mirror-frequency-distance.rs](medium/3889-mirror-frequency-distance.rs) |
 | 3890 | [Integers With Multiple Sum of Two Cubes](https://leetcode.com/problems/integers-with-multiple-sum-of-two-cubes/) | [medium/3890-integers-with-multiple-sum-of-two-cubes.py](medium/3890-integers-with-multiple-sum-of-two-cubes.py) · [medium/3890-integers-with-multiple-sum-of-two-cubes.ts](medium/3890-integers-with-multiple-sum-of-two-cubes.ts) |
+| 3891 | [Minimum Increase to Maximize Special Indices](https://leetcode.com/problems/minimum-increase-to-maximize-special-indices/) | [medium/3891-minimum-increase-to-maximize-special-indices.py](medium/3891-minimum-increase-to-maximize-special-indices.py) · [medium/3891-minimum-increase-to-maximize-special-indices.cs](medium/3891-minimum-increase-to-maximize-special-indices.cs) |
+| 3895 | [Count Digit Appearances](https://leetcode.com/problems/count-digit-appearances/) | [medium/3895-count-digit-appearances.py](medium/3895-count-digit-appearances.py) · [medium/3895-count-digit-appearances.kt](medium/3895-count-digit-appearances.kt) |
+| 3896 | [Minimum Operations to Transform Array into Alternating Prime](https://leetcode.com/problems/minimum-operations-to-transform-array-into-alternating-prime/) | [medium/3896-minimum-operations-to-transform-array-into-alternating-prime.py](medium/3896-minimum-operations-to-transform-array-into-alternating-prime.py) · [medium/3896-minimum-operations-to-transform-array-into-alternating-prime.java](medium/3896-minimum-operations-to-transform-array-into-alternating-prime.java) |
+| 3899 | [Angles of a Triangle](https://leetcode.com/problems/angles-of-a-triangle/) | [medium/3899-angles-of-a-triangle.py](medium/3899-angles-of-a-triangle.py) · [medium/3899-angles-of-a-triangle.cpp](medium/3899-angles-of-a-triangle.cpp) |
+| 3900 | [Longest Balanced Substring After One Swap](https://leetcode.com/problems/longest-balanced-substring-after-one-swap/) | [medium/3900-longest-balanced-substring-after-one-swap.py](medium/3900-longest-balanced-substring-after-one-swap.py) · [medium/3900-longest-balanced-substring-after-one-swap.js](medium/3900-longest-balanced-substring-after-one-swap.js) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [medium/3946-maximum-number-of-items-from-sale-i.py](medium/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [medium/3947-maximum-number-of-items-from-sale-ii.py](medium/3947-maximum-number-of-items-from-sale-ii.py) |
 ## Solved — Hard (761)
@@ -3175,4 +3180,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3151**
+**Total solved: 3156**
