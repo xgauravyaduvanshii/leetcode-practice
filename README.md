@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1592)
+## Solved — Medium (1597)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2464,6 +2464,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4008 | [Minimum Initial Strength to Defeat All Monsters](https://leetcode.com/problems/minimum-initial-strength-to-defeat-all-monsters/) | [medium/4008-minimum-initial-strength-to-defeat-all-monsters.py](medium/4008-minimum-initial-strength-to-defeat-all-monsters.py) · [medium/4008-minimum-initial-strength-to-defeat-all-monsters.cpp](medium/4008-minimum-initial-strength-to-defeat-all-monsters.cpp) |
 | 4011 | [Count Subarrays With Even Odd Ratio I](https://leetcode.com/problems/count-subarrays-with-even-odd-ratio-i/) | [medium/4011-count-subarrays-with-even-odd-ratio-i.py](medium/4011-count-subarrays-with-even-odd-ratio-i.py) · [medium/4011-count-subarrays-with-even-odd-ratio-i.js](medium/4011-count-subarrays-with-even-odd-ratio-i.js) |
 | 4012 | [Count of Unfinished Tasks After Each Shift](https://leetcode.com/problems/count-of-unfinished-tasks-after-each-shift/) | [medium/4012-count-of-unfinished-tasks-after-each-shift.py](medium/4012-count-of-unfinished-tasks-after-each-shift.py) · [medium/4012-count-of-unfinished-tasks-after-each-shift.go](medium/4012-count-of-unfinished-tasks-after-each-shift.go) |
+| 4025 | [Minimize the Maximum Waiting Time at Synchronized Traffic Lights](https://leetcode.com/problems/minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/) | [medium/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights.py](medium/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights.py) · [medium/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights.kt](medium/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights.kt) |
+| 4026 | [Maximum Gap Between Stations](https://leetcode.com/problems/maximum-gap-between-stations/) | [medium/4026-maximum-gap-between-stations.py](medium/4026-maximum-gap-between-stations.py) · [medium/4026-maximum-gap-between-stations.java](medium/4026-maximum-gap-between-stations.java) |
+| 4031 | [Find All Numbers Disappeared in an Array II](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array-ii/) | [medium/4031-find-all-numbers-disappeared-in-an-array-ii.py](medium/4031-find-all-numbers-disappeared-in-an-array-ii.py) · [medium/4031-find-all-numbers-disappeared-in-an-array-ii.cpp](medium/4031-find-all-numbers-disappeared-in-an-array-ii.cpp) |
+| 4032 | [Longest Subarray With at Most K Distinct Prime Factors](https://leetcode.com/problems/longest-subarray-with-at-most-k-distinct-prime-factors/) | [medium/4032-longest-subarray-with-at-most-k-distinct-prime-factors.py](medium/4032-longest-subarray-with-at-most-k-distinct-prime-factors.py) · [medium/4032-longest-subarray-with-at-most-k-distinct-prime-factors.js](medium/4032-longest-subarray-with-at-most-k-distinct-prime-factors.js) |
+| 4034 | [Minimum Bishop Moves to Reach Target](https://leetcode.com/problems/minimum-bishop-moves-to-reach-target/) | [medium/4034-minimum-bishop-moves-to-reach-target.py](medium/4034-minimum-bishop-moves-to-reach-target.py) · [medium/4034-minimum-bishop-moves-to-reach-target.go](medium/4034-minimum-bishop-moves-to-reach-target.go) |
 ## Solved — Hard (761)
 
 | # | Problem | Solution |
@@ -3230,4 +3235,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3206**
+**Total solved: 3211**
