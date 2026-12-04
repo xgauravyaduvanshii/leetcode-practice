@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1572)
+## Solved — Medium (1577)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2444,6 +2444,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3974 | [Maximum Total Sum of K Selected Elements](https://leetcode.com/problems/maximum-total-sum-of-k-selected-elements/) | [medium/3974-maximum-total-sum-of-k-selected-elements.py](medium/3974-maximum-total-sum-of-k-selected-elements.py) · [medium/3974-maximum-total-sum-of-k-selected-elements.cs](medium/3974-maximum-total-sum-of-k-selected-elements.cs) |
 | 3975 | [Filter Occupied Intervals](https://leetcode.com/problems/filter-occupied-intervals/) | [medium/3975-filter-occupied-intervals.py](medium/3975-filter-occupied-intervals.py) · [medium/3975-filter-occupied-intervals.swift](medium/3975-filter-occupied-intervals.swift) |
 | 3976 | [Maximum Subarray Sum After Multiplier](https://leetcode.com/problems/maximum-subarray-sum-after-multiplier/) | [medium/3976-maximum-subarray-sum-after-multiplier.py](medium/3976-maximum-subarray-sum-after-multiplier.py) · [medium/3976-maximum-subarray-sum-after-multiplier.rb](medium/3976-maximum-subarray-sum-after-multiplier.rb) |
+| 3979 | [Maximum Valid Pair Sum](https://leetcode.com/problems/maximum-valid-pair-sum/) | [medium/3979-maximum-valid-pair-sum.py](medium/3979-maximum-valid-pair-sum.py) · [medium/3979-maximum-valid-pair-sum.kt](medium/3979-maximum-valid-pair-sum.kt) |
+| 3980 | [Minimum Operations to Transform Binary String](https://leetcode.com/problems/minimum-operations-to-transform-binary-string/) | [medium/3980-minimum-operations-to-transform-binary-string.py](medium/3980-minimum-operations-to-transform-binary-string.py) · [medium/3980-minimum-operations-to-transform-binary-string.java](medium/3980-minimum-operations-to-transform-binary-string.java) |
+| 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | [medium/3983-subsequence-after-one-replacement.py](medium/3983-subsequence-after-one-replacement.py) · [medium/3983-subsequence-after-one-replacement.cpp](medium/3983-subsequence-after-one-replacement.cpp) |
+| 3984 | [Divisible Game](https://leetcode.com/problems/divisible-game/) | [medium/3984-divisible-game.py](medium/3984-divisible-game.py) · [medium/3984-divisible-game.js](medium/3984-divisible-game.js) |
+| 3987 | [Minimum Total Cost to Process All Elements](https://leetcode.com/problems/minimum-total-cost-to-process-all-elements/) | [medium/3987-minimum-total-cost-to-process-all-elements.py](medium/3987-minimum-total-cost-to-process-all-elements.py) · [medium/3987-minimum-total-cost-to-process-all-elements.go](medium/3987-minimum-total-cost-to-process-all-elements.go) |
 ## Solved — Hard (761)
 
 | # | Problem | Solution |
@@ -3210,4 +3215,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3186**
+**Total solved: 3191**
