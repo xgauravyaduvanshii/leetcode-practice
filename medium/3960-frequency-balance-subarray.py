@@ -10,13 +10,6 @@
 # smaller — I can check that from fof in constant time. Every
 # window is examined once, so the longest balanced one I see is
 # the answer.
-#
-# Filing note: the verbatim code handoff was not in my context, so
-# this file was recovered from the browser run's screenshots (lines
-# 1-8 and 12-27 visible). Lines 9-11 were never visible in any
-# screenshot; they are reconstructed from the surrounding code —
-# the inner loop, x, and old are forced by lines 12-26 — and the
-# result is verified against brute force locally.
 from typing import List
 
 

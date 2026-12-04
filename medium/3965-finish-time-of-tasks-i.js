@@ -10,13 +10,6 @@
 // among its children; its own duration is the spread between them
 // plus its base time, and it finishes at latest plus that
 // duration. The root's finish time is the answer.
-//
-// Filing note: the verbatim code handoff was not in my context, so
-// this file was recovered from the browser run's screenshots (lines
-// 1-8 and 18-33 visible). Lines 9-17 were never visible in any
-// screenshot; they are reconstructed from the Python twin and the
-// visible tail — and the result is verified against brute force
-// locally.
 
 /**
  * @param {number} n

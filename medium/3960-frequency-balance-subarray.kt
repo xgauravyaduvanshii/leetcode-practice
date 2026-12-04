@@ -10,13 +10,6 @@
 // two frequencies appear and the larger is twice the smaller. Every
 // window is examined once, so the longest balanced one I see is
 // the answer.
-//
-// Filing note: the verbatim code handoff was not in my context, so
-// this file was recovered from the browser run's screenshots (lines
-// 1-10 and 18-33 visible). Lines 11-17 were never visible in any
-// screenshot; they are reconstructed from the Python twin and the
-// visible tail — and the result is verified against brute force
-// locally.
 class Solution {
     fun getLength(nums: IntArray): Int {
         val n = nums.size
@@ -29,8 +22,8 @@ class Solution {
                 val x = nums[j]
                 val old = freq.getOrDefault(x, 0)
                 if (old > 0) {
-                    fof[old] = fof.getValue(old) - 1
-                    if (fof[old] == 0) fof.remove(old)
+                    val c = fof[old]!! - 1
+                    if (c == 0) fof.remove(old) else fof[old] = c
                 } else {
                     distinct++
                 }

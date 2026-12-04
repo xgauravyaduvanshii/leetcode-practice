@@ -11,13 +11,6 @@
 // everything that bulb lights. Placing each bulb as far right as
 // possible never hurts, because any bulb covering i reaches no
 // further right, so this greedy walk uses the fewest bulbs.
-//
-// Filing note: the verbatim code handoff was not in my context, so
-// this file was recovered from the browser run's screenshots (lines
-// 1-8 and 18-33 visible). Lines 9-17 were never visible in any
-// screenshot; they are reconstructed from the Python twin and the
-// visible tail — and the result is verified against brute force
-// locally.
 #include <algorithm>
 #include <vector>
 
@@ -31,11 +24,11 @@ public:
         for (int i = 0; i < n; i++) {
             int v = lights[i];
             if (v) {
-                diff[max(0, i - v)]++;
-                if (i + v + 1 < n) diff[i + v + 1]--;
+                diff[max(0, i - v)] += 1;
+                if (i + v + 1 < n) diff[i + v + 1] -= 1;
             }
         }
-        vector<int> visible(n, 0);
+        vector<char> visible(n, 0);
         int cur = 0;
         for (int i = 0; i < n; i++) {
             cur += diff[i];

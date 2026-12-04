@@ -11,13 +11,6 @@
 # each bulb as far right as possible never hurts, because any bulb
 # covering i reaches no further right, so this greedy walk uses
 # the fewest bulbs.
-#
-# Filing note: the verbatim code handoff was not in my context, so
-# this file was recovered from the browser run's screenshots (lines
-# 1-8 and 11-26 visible). Lines 9-10 were never visible in any
-# screenshot; they are reconstructed from the surrounding code —
-# the closing difference-array update and the visible array — and
-# the result is verified against brute force locally.
 from typing import List
 
 
