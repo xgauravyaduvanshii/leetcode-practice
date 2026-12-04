@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1612)
+## Solved — Medium (1617)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2484,6 +2484,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4062 | [Transform Array Using Pair Operations](https://leetcode.com/problems/transform-array-using-pair-operations/) | [medium/4062-transform-array-using-pair-operations.py](medium/4062-transform-array-using-pair-operations.py) · [medium/4062-transform-array-using-pair-operations.cs](medium/4062-transform-array-using-pair-operations.cs) |
 | 4063 | [Longest Subarray Divisible by K with At Most One Negation I](https://leetcode.com/problems/longest-subarray-divisible-by-k-with-at-most-one-negation-i/) | [medium/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i.py](medium/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i.py) · [medium/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i.swift](medium/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i.swift) |
 | 4066 | [Maximum Equal Adjacent Pairs After at Most One Replacement](https://leetcode.com/problems/maximum-equal-adjacent-pairs-after-at-most-one-replacement/) | [medium/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement.py](medium/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement.py) · [medium/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement.rb](medium/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement.rb) |
+| 4067 | [Longest Subarray With Restricted Pair Sums](https://leetcode.com/problems/longest-subarray-with-restricted-pair-sums/) | [medium/4067-longest-subarray-with-restricted-pair-sums.py](medium/4067-longest-subarray-with-restricted-pair-sums.py) · [medium/4067-longest-subarray-with-restricted-pair-sums.kt](medium/4067-longest-subarray-with-restricted-pair-sums.kt) |
+| 4071 | [Minimum Rotations to Dial a Number II](https://leetcode.com/problems/minimum-rotations-to-dial-a-number-ii/) | [medium/4071-minimum-rotations-to-dial-a-number-ii.py](medium/4071-minimum-rotations-to-dial-a-number-ii.py) · [medium/4071-minimum-rotations-to-dial-a-number-ii.java](medium/4071-minimum-rotations-to-dial-a-number-ii.java) |
+| 4072 | [Maximum Alternating Subarray Sum With One Deletion](https://leetcode.com/problems/maximum-alternating-subarray-sum-with-one-deletion/) | [medium/4072-maximum-alternating-subarray-sum-with-one-deletion.py](medium/4072-maximum-alternating-subarray-sum-with-one-deletion.py) · [medium/4072-maximum-alternating-subarray-sum-with-one-deletion.cpp](medium/4072-maximum-alternating-subarray-sum-with-one-deletion.cpp) |
+| 4075 | [Longest Resilient Subarray I](https://leetcode.com/problems/longest-resilient-subarray-i/) | [medium/4075-longest-resilient-subarray-i.py](medium/4075-longest-resilient-subarray-i.py) · [medium/4075-longest-resilient-subarray-i.js](medium/4075-longest-resilient-subarray-i.js) |
+| 4076 | [Longest Resilient Subarray II](https://leetcode.com/problems/longest-resilient-subarray-ii/) | [medium/4076-longest-resilient-subarray-ii.py](medium/4076-longest-resilient-subarray-ii.py) · [medium/4076-longest-resilient-subarray-ii.go](medium/4076-longest-resilient-subarray-ii.go) |
 ## Solved — Hard (761)
 
 | # | Problem | Solution |
@@ -3250,4 +3255,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3226**
+**Total solved: 3231**
