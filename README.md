@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1607)
+## Solved — Medium (1612)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2479,6 +2479,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4050 | [Minimum Days to Score Exactly N Points](https://leetcode.com/problems/minimum-days-to-score-exactly-n-points/) | [medium/4050-minimum-days-to-score-exactly-n-points.py](medium/4050-minimum-days-to-score-exactly-n-points.py) · [medium/4050-minimum-days-to-score-exactly-n-points.cpp](medium/4050-minimum-days-to-score-exactly-n-points.cpp) |
 | 4053 | [Minimum Operations to Make Every Element Palindromic](https://leetcode.com/problems/minimum-operations-to-make-every-element-palindromic/) | [medium/4053-minimum-operations-to-make-every-element-palindromic.py](medium/4053-minimum-operations-to-make-every-element-palindromic.py) · [medium/4053-minimum-operations-to-make-every-element-palindromic.js](medium/4053-minimum-operations-to-make-every-element-palindromic.js) |
 | 4054 | [Count Shadow Pairs I](https://leetcode.com/problems/count-shadow-pairs-i/) | [medium/4054-count-shadow-pairs-i.py](medium/4054-count-shadow-pairs-i.py) · [medium/4054-count-shadow-pairs-i.go](medium/4054-count-shadow-pairs-i.go) |
+| 4057 | [Number of Intersecting Interval Pairs II](https://leetcode.com/problems/number-of-intersecting-interval-pairs-ii/) | [medium/4057-number-of-intersecting-interval-pairs-ii.py](medium/4057-number-of-intersecting-interval-pairs-ii.py) · [medium/4057-number-of-intersecting-interval-pairs-ii.rs](medium/4057-number-of-intersecting-interval-pairs-ii.rs) |
+| 4058 | [Maximum Pulse Value After One Subarray Rotation](https://leetcode.com/problems/maximum-pulse-value-after-one-subarray-rotation/) | [medium/4058-maximum-pulse-value-after-one-subarray-rotation.py](medium/4058-maximum-pulse-value-after-one-subarray-rotation.py) · [medium/4058-maximum-pulse-value-after-one-subarray-rotation.ts](medium/4058-maximum-pulse-value-after-one-subarray-rotation.ts) |
+| 4062 | [Transform Array Using Pair Operations](https://leetcode.com/problems/transform-array-using-pair-operations/) | [medium/4062-transform-array-using-pair-operations.py](medium/4062-transform-array-using-pair-operations.py) · [medium/4062-transform-array-using-pair-operations.cs](medium/4062-transform-array-using-pair-operations.cs) |
+| 4063 | [Longest Subarray Divisible by K with At Most One Negation I](https://leetcode.com/problems/longest-subarray-divisible-by-k-with-at-most-one-negation-i/) | [medium/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i.py](medium/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i.py) · [medium/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i.swift](medium/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i.swift) |
+| 4066 | [Maximum Equal Adjacent Pairs After at Most One Replacement](https://leetcode.com/problems/maximum-equal-adjacent-pairs-after-at-most-one-replacement/) | [medium/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement.py](medium/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement.py) · [medium/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement.rb](medium/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement.rb) |
 ## Solved — Hard (761)
 
 | # | Problem | Solution |
@@ -3245,4 +3250,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3221**
+**Total solved: 3226**
