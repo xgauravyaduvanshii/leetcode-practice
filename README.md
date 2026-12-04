@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1617)
+## Solved — Medium (1622)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2489,6 +2489,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4072 | [Maximum Alternating Subarray Sum With One Deletion](https://leetcode.com/problems/maximum-alternating-subarray-sum-with-one-deletion/) | [medium/4072-maximum-alternating-subarray-sum-with-one-deletion.py](medium/4072-maximum-alternating-subarray-sum-with-one-deletion.py) · [medium/4072-maximum-alternating-subarray-sum-with-one-deletion.cpp](medium/4072-maximum-alternating-subarray-sum-with-one-deletion.cpp) |
 | 4075 | [Longest Resilient Subarray I](https://leetcode.com/problems/longest-resilient-subarray-i/) | [medium/4075-longest-resilient-subarray-i.py](medium/4075-longest-resilient-subarray-i.py) · [medium/4075-longest-resilient-subarray-i.js](medium/4075-longest-resilient-subarray-i.js) |
 | 4076 | [Longest Resilient Subarray II](https://leetcode.com/problems/longest-resilient-subarray-ii/) | [medium/4076-longest-resilient-subarray-ii.py](medium/4076-longest-resilient-subarray-ii.py) · [medium/4076-longest-resilient-subarray-ii.go](medium/4076-longest-resilient-subarray-ii.go) |
+| 4079 | [Prime Subset Selection I](https://leetcode.com/problems/prime-subset-selection-i/) | [medium/4079-prime-subset-selection-i.py](medium/4079-prime-subset-selection-i.py) · [medium/4079-prime-subset-selection-i.rs](medium/4079-prime-subset-selection-i.rs) |
+| 4080 | [Design Bus Seat Booking System](https://leetcode.com/problems/design-bus-seat-booking-system/) | [medium/4080-design-bus-seat-booking-system.py](medium/4080-design-bus-seat-booking-system.py) · [medium/4080-design-bus-seat-booking-system.ts](medium/4080-design-bus-seat-booking-system.ts) |
+| 4084 | [Last Visited Cell in a Directional Grid](https://leetcode.com/problems/last-visited-cell-in-a-directional-grid/) | [medium/4084-last-visited-cell-in-a-directional-grid.py](medium/4084-last-visited-cell-in-a-directional-grid.py) · [medium/4084-last-visited-cell-in-a-directional-grid.cs](medium/4084-last-visited-cell-in-a-directional-grid.cs) |
+| 4085 | [Find Root of a Colored Tree](https://leetcode.com/problems/find-root-of-a-colored-tree/) | [medium/4085-find-root-of-a-colored-tree.py](medium/4085-find-root-of-a-colored-tree.py) · [medium/4085-find-root-of-a-colored-tree.swift](medium/4085-find-root-of-a-colored-tree.swift) |
+| 4089 | [Count Subarrays With Loose Bounds](https://leetcode.com/problems/count-subarrays-with-loose-bounds/) | [medium/4089-count-subarrays-with-loose-bounds.py](medium/4089-count-subarrays-with-loose-bounds.py) · [medium/4089-count-subarrays-with-loose-bounds.rb](medium/4089-count-subarrays-with-loose-bounds.rb) |
 ## Solved — Hard (761)
 
 | # | Problem | Solution |
@@ -3255,4 +3260,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3231**
+**Total solved: 3236**
