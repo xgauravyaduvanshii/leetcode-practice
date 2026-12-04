@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1622)
+## Solved — Medium (1627)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2494,6 +2494,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4084 | [Last Visited Cell in a Directional Grid](https://leetcode.com/problems/last-visited-cell-in-a-directional-grid/) | [medium/4084-last-visited-cell-in-a-directional-grid.py](medium/4084-last-visited-cell-in-a-directional-grid.py) · [medium/4084-last-visited-cell-in-a-directional-grid.cs](medium/4084-last-visited-cell-in-a-directional-grid.cs) |
 | 4085 | [Find Root of a Colored Tree](https://leetcode.com/problems/find-root-of-a-colored-tree/) | [medium/4085-find-root-of-a-colored-tree.py](medium/4085-find-root-of-a-colored-tree.py) · [medium/4085-find-root-of-a-colored-tree.swift](medium/4085-find-root-of-a-colored-tree.swift) |
 | 4089 | [Count Subarrays With Loose Bounds](https://leetcode.com/problems/count-subarrays-with-loose-bounds/) | [medium/4089-count-subarrays-with-loose-bounds.py](medium/4089-count-subarrays-with-loose-bounds.py) · [medium/4089-count-subarrays-with-loose-bounds.rb](medium/4089-count-subarrays-with-loose-bounds.rb) |
+| 4090 | [Count Magical Substring Pairs I](https://leetcode.com/problems/count-magical-substring-pairs-i/) | [medium/4090-count-magical-substring-pairs-i.py](medium/4090-count-magical-substring-pairs-i.py) · [medium/4090-count-magical-substring-pairs-i.kt](medium/4090-count-magical-substring-pairs-i.kt) |
+| 4093 | [Maximize Sum After At Most K Digit Rearrangements](https://leetcode.com/problems/maximize-sum-after-at-most-k-digit-rearrangements/) | [medium/4093-maximize-sum-after-at-most-k-digit-rearrangements.py](medium/4093-maximize-sum-after-at-most-k-digit-rearrangements.py) · [medium/4093-maximize-sum-after-at-most-k-digit-rearrangements.java](medium/4093-maximize-sum-after-at-most-k-digit-rearrangements.java) |
+| 4094 | [Count Frequency Staircase Subarrays I](https://leetcode.com/problems/count-frequency-staircase-subarrays-i/) | [medium/4094-count-frequency-staircase-subarrays-i.py](medium/4094-count-frequency-staircase-subarrays-i.py) · [medium/4094-count-frequency-staircase-subarrays-i.cpp](medium/4094-count-frequency-staircase-subarrays-i.cpp) |
+| 4098 | [Minimize the Maximum Value of GCD-Connected Array](https://leetcode.com/problems/minimize-the-maximum-value-of-gcd-connected-array/) | [medium/4098-minimize-the-maximum-value-of-gcd-connected-array.py](medium/4098-minimize-the-maximum-value-of-gcd-connected-array.py) · [medium/4098-minimize-the-maximum-value-of-gcd-connected-array.js](medium/4098-minimize-the-maximum-value-of-gcd-connected-array.js) |
+| 4099 | [Minimum Operations to Sort With Locked Indices](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) | [medium/4099-minimum-operations-to-sort-with-locked-indices.py](medium/4099-minimum-operations-to-sort-with-locked-indices.py) · [medium/4099-minimum-operations-to-sort-with-locked-indices.go](medium/4099-minimum-operations-to-sort-with-locked-indices.go) |
 ## Solved — Hard (761)
 
 | # | Problem | Solution |
@@ -3260,4 +3265,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3236**
+**Total solved: 3241**
