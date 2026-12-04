@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1582)
+## Solved — Medium (1587)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2454,6 +2454,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3994 | [Minimum Adjacent Swaps to Partition Array](https://leetcode.com/problems/minimum-adjacent-swaps-to-partition-array/) | [medium/3994-minimum-adjacent-swaps-to-partition-array.py](medium/3994-minimum-adjacent-swaps-to-partition-array.py) · [medium/3994-minimum-adjacent-swaps-to-partition-array.cs](medium/3994-minimum-adjacent-swaps-to-partition-array.cs) |
 | 3997 | [Count Dominant Nodes in a Binary Tree](https://leetcode.com/problems/count-dominant-nodes-in-a-binary-tree/) | [medium/3997-count-dominant-nodes-in-a-binary-tree.py](medium/3997-count-dominant-nodes-in-a-binary-tree.py) · [medium/3997-count-dominant-nodes-in-a-binary-tree.swift](medium/3997-count-dominant-nodes-in-a-binary-tree.swift) |
 | 3998 | [Transform Binary String Using Subsequence Sort](https://leetcode.com/problems/transform-binary-string-using-subsequence-sort/) | [medium/3998-transform-binary-string-using-subsequence-sort.py](medium/3998-transform-binary-string-using-subsequence-sort.py) · [medium/3998-transform-binary-string-using-subsequence-sort.rb](medium/3998-transform-binary-string-using-subsequence-sort.rb) |
+| 4001 | [Aggregate Two Time Series](https://leetcode.com/problems/aggregate-two-time-series/) | [medium/4001-aggregate-two-time-series.py](medium/4001-aggregate-two-time-series.py) · [medium/4001-aggregate-two-time-series.kt](medium/4001-aggregate-two-time-series.kt) |
+| 4002 | [Count Valid Sequences](https://leetcode.com/problems/count-valid-sequences/) | [medium/4002-count-valid-sequences.py](medium/4002-count-valid-sequences.py) · [medium/4002-count-valid-sequences.java](medium/4002-count-valid-sequences.java) |
+| 4008 | [Minimum Initial Strength to Defeat All Monsters](https://leetcode.com/problems/minimum-initial-strength-to-defeat-all-monsters/) | [medium/4008-minimum-initial-strength-to-defeat-all-monsters.py](medium/4008-minimum-initial-strength-to-defeat-all-monsters.py) · [medium/4008-minimum-initial-strength-to-defeat-all-monsters.cpp](medium/4008-minimum-initial-strength-to-defeat-all-monsters.cpp) |
+| 4011 | [Count Subarrays With Even Odd Ratio I](https://leetcode.com/problems/count-subarrays-with-even-odd-ratio-i/) | [medium/4011-count-subarrays-with-even-odd-ratio-i.py](medium/4011-count-subarrays-with-even-odd-ratio-i.py) · [medium/4011-count-subarrays-with-even-odd-ratio-i.js](medium/4011-count-subarrays-with-even-odd-ratio-i.js) |
+| 4012 | [Count of Unfinished Tasks After Each Shift](https://leetcode.com/problems/count-of-unfinished-tasks-after-each-shift/) | [medium/4012-count-of-unfinished-tasks-after-each-shift.py](medium/4012-count-of-unfinished-tasks-after-each-shift.py) · [medium/4012-count-of-unfinished-tasks-after-each-shift.go](medium/4012-count-of-unfinished-tasks-after-each-shift.go) |
 ## Solved — Hard (761)
 
 | # | Problem | Solution |
@@ -3220,4 +3225,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3196**
+**Total solved: 3201**
