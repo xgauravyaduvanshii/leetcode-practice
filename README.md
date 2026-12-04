@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1637)
+## Solved — Medium (1641)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2509,6 +2509,10 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [medium/4113-game-of-divisible-sums.py](medium/4113-game-of-divisible-sums.py) · [medium/4113-game-of-divisible-sums.cpp](medium/4113-game-of-divisible-sums.cpp) |
 | 4117 | [Minimum Range After Sum Operations](https://leetcode.com/problems/minimum-range-after-sum-operations/) | [medium/4117-minimum-range-after-sum-operations.py](medium/4117-minimum-range-after-sum-operations.py) · [medium/4117-minimum-range-after-sum-operations.js](medium/4117-minimum-range-after-sum-operations.js) |
 | 4118 | [Minimum Operations to Make Mountain Array I](https://leetcode.com/problems/minimum-operations-to-make-mountain-array-i/) | [medium/4118-minimum-operations-to-make-mountain-array-i.py](medium/4118-minimum-operations-to-make-mountain-array-i.py) · [medium/4118-minimum-operations-to-make-mountain-array-i.go](medium/4118-minimum-operations-to-make-mountain-array-i.go) |
+| 4121 | [Minimum Cost to Make All Array Elements Equal](https://leetcode.com/problems/minimum-cost-to-make-all-array-elements-equal/) | [medium/4121-minimum-cost-to-make-all-array-elements-equal.py](medium/4121-minimum-cost-to-make-all-array-elements-equal.py) · [medium/4121-minimum-cost-to-make-all-array-elements-equal.rs](medium/4121-minimum-cost-to-make-all-array-elements-equal.rs) |
+| 4122 | [Earliest Signal Activation Times](https://leetcode.com/problems/earliest-signal-activation-times/) | [medium/4122-earliest-signal-activation-times.py](medium/4122-earliest-signal-activation-times.py) · [medium/4122-earliest-signal-activation-times.ts](medium/4122-earliest-signal-activation-times.ts) |
+| 4126 | [Count Valid K-Distance Strings](https://leetcode.com/problems/count-valid-k-distance-strings/) | [medium/4126-count-valid-k-distance-strings.py](medium/4126-count-valid-k-distance-strings.py) · [medium/4126-count-valid-k-distance-strings.cs](medium/4126-count-valid-k-distance-strings.cs) |
+| 4127 | [Maximum Billboard Revenue](https://leetcode.com/problems/maximum-billboard-revenue/) | [medium/4127-maximum-billboard-revenue.py](medium/4127-maximum-billboard-revenue.py) · [medium/4127-maximum-billboard-revenue.swift](medium/4127-maximum-billboard-revenue.swift) |
 ## Solved — Hard (761)
 
 | # | Problem | Solution |
@@ -3275,4 +3279,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3251**
+**Total solved: 3255**
