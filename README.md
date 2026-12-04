@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1562)
+## Solved — Medium (1567)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2434,6 +2434,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 3951 | [Minimum Energy to Maintain Brightness](https://leetcode.com/problems/minimum-energy-to-maintain-brightness/) | [medium/3951-minimum-energy-to-maintain-brightness.py](medium/3951-minimum-energy-to-maintain-brightness.py) · [medium/3951-minimum-energy-to-maintain-brightness.rs](medium/3951-minimum-energy-to-maintain-brightness.rs) |
 | 3952 | [Maximum Total Value of Covered Indices](https://leetcode.com/problems/maximum-total-value-of-covered-indices/) | [medium/3952-maximum-total-value-of-covered-indices.py](medium/3952-maximum-total-value-of-covered-indices.py) · [medium/3952-maximum-total-value-of-covered-indices.ts](medium/3952-maximum-total-value-of-covered-indices.ts) |
 | 3955 | [Valid Binary Strings With Cost Limit](https://leetcode.com/problems/valid-binary-strings-with-cost-limit/) | [medium/3955-valid-binary-strings-with-cost-limit.py](medium/3955-valid-binary-strings-with-cost-limit.py) · [medium/3955-valid-binary-strings-with-cost-limit.cs](medium/3955-valid-binary-strings-with-cost-limit.cs) |
+| 3960 | [Frequency Balance Subarray](https://leetcode.com/problems/frequency-balance-subarray/) | [medium/3960-frequency-balance-subarray.py](medium/3960-frequency-balance-subarray.py) · [medium/3960-frequency-balance-subarray.kt](medium/3960-frequency-balance-subarray.kt) |
+| 3961 | [Maximize Sum of Device Ratings](https://leetcode.com/problems/maximize-sum-of-device-ratings/) | [medium/3961-maximize-sum-of-device-ratings.py](medium/3961-maximize-sum-of-device-ratings.py) · [medium/3961-maximize-sum-of-device-ratings.java](medium/3961-maximize-sum-of-device-ratings.java) |
+| 3964 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | [medium/3964-minimum-lights-to-illuminate-a-road.py](medium/3964-minimum-lights-to-illuminate-a-road.py) · [medium/3964-minimum-lights-to-illuminate-a-road.cpp](medium/3964-minimum-lights-to-illuminate-a-road.cpp) |
+| 3965 | [Finish Time of Tasks I](https://leetcode.com/problems/finish-time-of-tasks-i/) | [medium/3965-finish-time-of-tasks-i.py](medium/3965-finish-time-of-tasks-i.py) · [medium/3965-finish-time-of-tasks-i.js](medium/3965-finish-time-of-tasks-i.js) |
+| 3968 | [Maximum Manhattan Distance After All Moves](https://leetcode.com/problems/maximum-manhattan-distance-after-all-moves/) | [medium/3968-maximum-manhattan-distance-after-all-moves.py](medium/3968-maximum-manhattan-distance-after-all-moves.py) · [medium/3968-maximum-manhattan-distance-after-all-moves.go](medium/3968-maximum-manhattan-distance-after-all-moves.go) |
 ## Solved — Hard (761)
 
 | # | Problem | Solution |
@@ -3200,4 +3205,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3176**
+**Total solved: 3181**
