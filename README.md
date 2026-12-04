@@ -868,7 +868,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
-## Solved — Medium (1627)
+## Solved — Medium (1632)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2499,6 +2499,11 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4094 | [Count Frequency Staircase Subarrays I](https://leetcode.com/problems/count-frequency-staircase-subarrays-i/) | [medium/4094-count-frequency-staircase-subarrays-i.py](medium/4094-count-frequency-staircase-subarrays-i.py) · [medium/4094-count-frequency-staircase-subarrays-i.cpp](medium/4094-count-frequency-staircase-subarrays-i.cpp) |
 | 4098 | [Minimize the Maximum Value of GCD-Connected Array](https://leetcode.com/problems/minimize-the-maximum-value-of-gcd-connected-array/) | [medium/4098-minimize-the-maximum-value-of-gcd-connected-array.py](medium/4098-minimize-the-maximum-value-of-gcd-connected-array.py) · [medium/4098-minimize-the-maximum-value-of-gcd-connected-array.js](medium/4098-minimize-the-maximum-value-of-gcd-connected-array.js) |
 | 4099 | [Minimum Operations to Sort With Locked Indices](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) | [medium/4099-minimum-operations-to-sort-with-locked-indices.py](medium/4099-minimum-operations-to-sort-with-locked-indices.py) · [medium/4099-minimum-operations-to-sort-with-locked-indices.go](medium/4099-minimum-operations-to-sort-with-locked-indices.go) |
+| 4102 | [Count Valid Substrings I](https://leetcode.com/problems/count-valid-substrings-i/) | [medium/4102-count-valid-substrings-i.py](medium/4102-count-valid-substrings-i.py) · [medium/4102-count-valid-substrings-i.rs](medium/4102-count-valid-substrings-i.rs) |
+| 4103 | [Remove Elements by Type and Color](https://leetcode.com/problems/remove-elements-by-type-and-color/) | [medium/4103-remove-elements-by-type-and-color.py](medium/4103-remove-elements-by-type-and-color.py) · [medium/4103-remove-elements-by-type-and-color.ts](medium/4103-remove-elements-by-type-and-color.ts) |
+| 4104 | [Count Valid Substrings II](https://leetcode.com/problems/count-valid-substrings-ii/) | [medium/4104-count-valid-substrings-ii.py](medium/4104-count-valid-substrings-ii.py) · [medium/4104-count-valid-substrings-ii.cs](medium/4104-count-valid-substrings-ii.cs) |
+| 4106 | [Find Mismatched Segments Between Two Strings](https://leetcode.com/problems/find-mismatched-segments-between-two-strings/) | [medium/4106-find-mismatched-segments-between-two-strings.py](medium/4106-find-mismatched-segments-between-two-strings.py) · [medium/4106-find-mismatched-segments-between-two-strings.swift](medium/4106-find-mismatched-segments-between-two-strings.swift) |
+| 4107 | [Count Valid Suffix Sorts I](https://leetcode.com/problems/count-valid-suffix-sorts-i/) | [medium/4107-count-valid-suffix-sorts-i.py](medium/4107-count-valid-suffix-sorts-i.py) · [medium/4107-count-valid-suffix-sorts-i.rb](medium/4107-count-valid-suffix-sorts-i.rb) |
 ## Solved — Hard (761)
 
 | # | Problem | Solution |
@@ -3265,4 +3270,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 
-**Total solved: 3241**
+**Total solved: 3246**
