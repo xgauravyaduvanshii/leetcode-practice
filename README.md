@@ -11,7 +11,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 - `medium/` — Medium problems
 - `hard/` — Hard problems
 
-## Solved — Easy (853)
+## Solved — Easy (856)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -868,6 +868,9 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [easy/4092-binary-digit-score.py](easy/4092-binary-digit-score.py) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [easy/4097-minimum-value-of-merged-integers.py](easy/4097-minimum-value-of-merged-integers.py) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [easy/4111-count-consistent-subarrays-i.py](easy/4111-count-consistent-subarrays-i.py) |
+| 4116 | [Assign Umbrella on Rainy Days](https://leetcode.com/problems/assign-umbrella-on-rainy-days/) | [easy/4116-assign-umbrella-on-rainy-days.py](easy/4116-assign-umbrella-on-rainy-days.py) · [easy/4116-assign-umbrella-on-rainy-days.rb](easy/4116-assign-umbrella-on-rainy-days.rb) |
+| 4120 | [Count Dominant Elements](https://leetcode.com/problems/count-dominant-elements/) | [easy/4120-count-dominant-elements.py](easy/4120-count-dominant-elements.py) · [easy/4120-count-dominant-elements.kt](easy/4120-count-dominant-elements.kt) |
+| 4125 | [Find the Mirror Exception](https://leetcode.com/problems/find-the-mirror-exception/) | [easy/4125-find-the-mirror-exception.py](easy/4125-find-the-mirror-exception.py) · [easy/4125-find-the-mirror-exception.java](easy/4125-find-the-mirror-exception.java) |
 ## Solved — Medium (1641)
 
 | # | Problem | Solution |
@@ -2513,7 +2516,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4122 | [Earliest Signal Activation Times](https://leetcode.com/problems/earliest-signal-activation-times/) | [medium/4122-earliest-signal-activation-times.py](medium/4122-earliest-signal-activation-times.py) · [medium/4122-earliest-signal-activation-times.ts](medium/4122-earliest-signal-activation-times.ts) |
 | 4126 | [Count Valid K-Distance Strings](https://leetcode.com/problems/count-valid-k-distance-strings/) | [medium/4126-count-valid-k-distance-strings.py](medium/4126-count-valid-k-distance-strings.py) · [medium/4126-count-valid-k-distance-strings.cs](medium/4126-count-valid-k-distance-strings.cs) |
 | 4127 | [Maximum Billboard Revenue](https://leetcode.com/problems/maximum-billboard-revenue/) | [medium/4127-maximum-billboard-revenue.py](medium/4127-maximum-billboard-revenue.py) · [medium/4127-maximum-billboard-revenue.swift](medium/4127-maximum-billboard-revenue.swift) |
-## Solved — Hard (761)
+## Solved — Hard (762)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -3278,5 +3281,6 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4114 | [Count Consistent Subarrays II](https://leetcode.com/problems/count-consistent-subarrays-ii/) | [hard/4114-count-consistent-subarrays-ii.py](hard/4114-count-consistent-subarrays-ii.py) · [hard/4114-count-consistent-subarrays-ii.cs](hard/4114-count-consistent-subarrays-ii.cs) |
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [hard/4119-minimum-set-bits-in-a-valid-integer.py](hard/4119-minimum-set-bits-in-a-valid-integer.py) · [hard/4119-minimum-set-bits-in-a-valid-integer.kt](hard/4119-minimum-set-bits-in-a-valid-integer.kt) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
+| 4128 | [Weighted Range Sum Queries](https://leetcode.com/problems/weighted-range-sum-queries/) | [hard/4128-weighted-range-sum-queries.py](hard/4128-weighted-range-sum-queries.py) · [hard/4128-weighted-range-sum-queries.cpp](hard/4128-weighted-range-sum-queries.cpp) |
 
-**Total solved: 3255**
+**Total solved: 3259**
