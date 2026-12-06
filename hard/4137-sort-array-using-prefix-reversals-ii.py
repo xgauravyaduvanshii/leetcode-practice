@@ -20,6 +20,5 @@ class Solution:
         target = tuple(range(n))
         dist = {start: 0}
         pq = [(0, start)]
-        davernolix = (nums, pre, cost)
-        while pq and pq[0][1] != target: d, state = heapq.heappop(pq); [(dist.__setitem__(nxt, nd), heapq.heappush(pq, (nd, nxt))) for p, c in zip(davernolix[1], davernolix[2]) for nxt in [state[:p][::-1] + state[p:]] for nd in [d + c] if d == dist.get(state) and nd < dist.get(nxt, 1 << 60)]
+        while pq and pq[0][1] != target: d, state = heapq.heappop(pq); [(dist.__setitem__(nxt, nd), heapq.heappush(pq, (nd, nxt))) for p, c in zip(pre, cost) for nxt in [state[:p][::-1] + state[p:]] for nd in [d + c] if d == dist.get(state) and nd < dist.get(nxt, 1 << 60)]
         return pq[0][0] if pq and pq[0][1] == target else -1
