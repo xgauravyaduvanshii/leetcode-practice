@@ -11,7 +11,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 - `medium/` — Medium problems
 - `hard/` — Hard problems
 
-## Solved — Easy (856)
+## Solved — Easy (857)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -871,7 +871,8 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4116 | [Assign Umbrella on Rainy Days](https://leetcode.com/problems/assign-umbrella-on-rainy-days/) | [easy/4116-assign-umbrella-on-rainy-days.py](easy/4116-assign-umbrella-on-rainy-days.py) · [easy/4116-assign-umbrella-on-rainy-days.rb](easy/4116-assign-umbrella-on-rainy-days.rb) |
 | 4120 | [Count Dominant Elements](https://leetcode.com/problems/count-dominant-elements/) | [easy/4120-count-dominant-elements.py](easy/4120-count-dominant-elements.py) · [easy/4120-count-dominant-elements.kt](easy/4120-count-dominant-elements.kt) |
 | 4125 | [Find the Mirror Exception](https://leetcode.com/problems/find-the-mirror-exception/) | [easy/4125-find-the-mirror-exception.py](easy/4125-find-the-mirror-exception.py) · [easy/4125-find-the-mirror-exception.java](easy/4125-find-the-mirror-exception.java) |
-## Solved — Medium (1644)
+| 4134 | [K-Step Array Simulation](https://leetcode.com/problems/k-step-array-simulation/) | [easy/4134-k-step-array-simulation.py](easy/4134-k-step-array-simulation.py) · [easy/4134-k-step-array-simulation.js](easy/4134-k-step-array-simulation.js) |
+## Solved — Medium (1646)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2519,7 +2520,9 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4130 | [Time Needed to Receive Candy](https://leetcode.com/problems/time-needed-to-receive-candy/) | [medium/4130-time-needed-to-receive-candy.py](medium/4130-time-needed-to-receive-candy.py) |
 | 4131 | [Decrypt the Message](https://leetcode.com/problems/decrypt-the-message/) | [medium/4131-decrypt-the-message.py](medium/4131-decrypt-the-message.py) |
 | 4132 | [Valid Prefix Sum Rearrangement](https://leetcode.com/problems/valid-prefix-sum-rearrangement/) | [medium/4132-valid-prefix-sum-rearrangement.py](medium/4132-valid-prefix-sum-rearrangement.py) |
-## Solved — Hard (763)
+| 4135 | [Minimum Steps to Target Cell](https://leetcode.com/problems/minimum-steps-to-target-cell/) | [medium/4135-minimum-steps-to-target-cell.py](medium/4135-minimum-steps-to-target-cell.py) · [medium/4135-minimum-steps-to-target-cell.js](medium/4135-minimum-steps-to-target-cell.js) |
+| 4136 | [Minimum Operations to Make Array Palindromic](https://leetcode.com/problems/minimum-operations-to-make-array-palindromic/) | [medium/4136-minimum-operations-to-make-array-palindromic.py](medium/4136-minimum-operations-to-make-array-palindromic.py) · [medium/4136-minimum-operations-to-make-array-palindromic.js](medium/4136-minimum-operations-to-make-array-palindromic.js) |
+## Solved — Hard (764)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -3286,5 +3289,6 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [hard/4123-minimum-cost-to-delete-array.py](hard/4123-minimum-cost-to-delete-array.py) · [hard/4123-minimum-cost-to-delete-array.java](hard/4123-minimum-cost-to-delete-array.java) |
 | 4128 | [Weighted Range Sum Queries](https://leetcode.com/problems/weighted-range-sum-queries/) | [hard/4128-weighted-range-sum-queries.py](hard/4128-weighted-range-sum-queries.py) · [hard/4128-weighted-range-sum-queries.cpp](hard/4128-weighted-range-sum-queries.cpp) |
 | 4133 | [Longest Mirror Subsequence](https://leetcode.com/problems/longest-mirror-subsequence/) | [hard/4133-longest-mirror-subsequence.py](hard/4133-longest-mirror-subsequence.py) |
+| 4137 | [Sort Array Using Prefix Reversals II](https://leetcode.com/problems/sort-array-using-prefix-reversals-ii/) | [hard/4137-sort-array-using-prefix-reversals-ii.py](hard/4137-sort-array-using-prefix-reversals-ii.py) · [hard/4137-sort-array-using-prefix-reversals-ii.js](hard/4137-sort-array-using-prefix-reversals-ii.js) |
 
-**Total solved: 3263**
+**Total solved: 3267**
