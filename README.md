@@ -872,7 +872,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4120 | [Count Dominant Elements](https://leetcode.com/problems/count-dominant-elements/) | [easy/4120-count-dominant-elements.py](easy/4120-count-dominant-elements.py) · [easy/4120-count-dominant-elements.kt](easy/4120-count-dominant-elements.kt) |
 | 4125 | [Find the Mirror Exception](https://leetcode.com/problems/find-the-mirror-exception/) | [easy/4125-find-the-mirror-exception.py](easy/4125-find-the-mirror-exception.py) · [easy/4125-find-the-mirror-exception.java](easy/4125-find-the-mirror-exception.java) |
 | 4134 | [K-Step Array Simulation](https://leetcode.com/problems/k-step-array-simulation/) | [easy/4134-k-step-array-simulation.py](easy/4134-k-step-array-simulation.py) · [easy/4134-k-step-array-simulation.js](easy/4134-k-step-array-simulation.js) |
-## Solved — Medium (1666)
+## Solved — Medium (1676)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -1748,6 +1748,14 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 2090 | [K Radius Subarray Averages](https://leetcode.com/problems/k-radius-subarray-averages/) | [medium/2090-k-radius-subarray-averages.py](medium/2090-k-radius-subarray-averages.py) |
 | 2095 | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/) | [medium/2095-delete-the-middle-node-of-a-linked-list.py](medium/2095-delete-the-middle-node-of-a-linked-list.py) |
 | 2096 | [Step-By-Step Directions From a Binary Tree Node to Another](https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another/) | [medium/2096-step-by-step-directions-from-a-binary-tree-node-to-another.py](medium/2096-step-by-step-directions-from-a-binary-tree-node-to-another.py) |
+| 2091 | [Removing Minimum and Maximum From Array](https://leetcode.com/problems/removing-minimum-and-maximum-from-array/) | [medium/2091-removing-minimum-and-maximum-from-array.py](medium/2091-removing-minimum-and-maximum-from-array.py) |
+| 2100 | [Find Good Days to Rob the Bank](https://leetcode.com/problems/find-good-days-to-rob-the-bank/) | [medium/2100-find-good-days-to-rob-the-bank.py](medium/2100-find-good-days-to-rob-the-bank.py) |
+| 2101 | [Detonate the Maximum Bombs](https://leetcode.com/problems/detonate-the-maximum-bombs/) | [medium/2101-detonate-the-maximum-bombs.py](medium/2101-detonate-the-maximum-bombs.py) |
+| 2104 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | [medium/2104-sum-of-subarray-ranges.py](medium/2104-sum-of-subarray-ranges.py) |
+| 2105 | [Watering Plants II](https://leetcode.com/problems/watering-plants-ii/) | [medium/2105-watering-plants-ii.py](medium/2105-watering-plants-ii.py) |
+| 2109 | [Adding Spaces to a String](https://leetcode.com/problems/adding-spaces-to-a-string/) | [medium/2109-adding-spaces-to-a-string.py](medium/2109-adding-spaces-to-a-string.py) |
+| 2110 | [Number of Smooth Descent Periods of a Stock](https://leetcode.com/problems/number-of-smooth-descent-periods-of-a-stock/) | [medium/2110-number-of-smooth-descent-periods-of-a-stock.py](medium/2110-number-of-smooth-descent-periods-of-a-stock.py) |
+| 2115 | [Find All Possible Recipes from Given Supplies](https://leetcode.com/problems/find-all-possible-recipes-from-given-supplies/) | [medium/2115-find-all-possible-recipes-from-given-supplies.py](medium/2115-find-all-possible-recipes-from-given-supplies.py) |
 | 2116 | [Check if a Parentheses String Can Be Valid](https://leetcode.com/problems/check-if-a-parentheses-string-can-be-valid/) | [medium/2116-check-if-a-parentheses-string-can-be-valid.py](medium/2116-check-if-a-parentheses-string-can-be-valid.py) |
 | 2120 | [Execution of All Suffix Instructions Staying in a Grid](https://leetcode.com/problems/execution-of-all-suffix-instructions-staying-in-a-grid/) | [medium/2120-execution-of-all-suffix-instructions-staying-in-a-grid.py](medium/2120-execution-of-all-suffix-instructions-staying-in-a-grid.py) |
 | 2121 | [Intervals Between Identical Elements](https://leetcode.com/problems/intervals-between-identical-elements/) | [medium/2121-intervals-between-identical-elements.py](medium/2121-intervals-between-identical-elements.py) |
@@ -1852,6 +1860,8 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 2384 | [Largest Palindromic Number](https://leetcode.com/problems/largest-palindromic-number/) | [medium/2384-largest-palindromic-number.py](medium/2384-largest-palindromic-number.py) · [medium/2384-largest-palindromic-number.java](medium/2384-largest-palindromic-number.java) |
 | 2385 | [Amount of Time for Binary Tree to Be Infected](https://leetcode.com/problems/amount-of-time-for-binary-tree-to-be-infected/) | [medium/2385-amount-of-time-for-binary-tree-to-be-infected.py](medium/2385-amount-of-time-for-binary-tree-to-be-infected.py) · [medium/2385-amount-of-time-for-binary-tree-to-be-infected.cpp](medium/2385-amount-of-time-for-binary-tree-to-be-infected.cpp) |
 | 2390 | [Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string/) | [medium/2390-removing-stars-from-a-string.py](medium/2390-removing-stars-from-a-string.py) |
+| 2391 | [Minimum Amount of Time to Collect Garbage](https://leetcode.com/problems/minimum-amount-of-time-to-collect-garbage/) | [medium/2391-minimum-amount-of-time-to-collect-garbage.py](medium/2391-minimum-amount-of-time-to-collect-garbage.py) |
+| 2396 | [Strictly Palindromic Number](https://leetcode.com/problems/strictly-palindromic-number/) | [medium/2396-strictly-palindromic-number.py](medium/2396-strictly-palindromic-number.py) |
 | 2397 | [Maximum Rows Covered by Columns](https://leetcode.com/problems/maximum-rows-covered-by-columns/) | [medium/2397-maximum-rows-covered-by-columns.py](medium/2397-maximum-rows-covered-by-columns.py) · [medium/2397-maximum-rows-covered-by-columns.js](medium/2397-maximum-rows-covered-by-columns.js) |
 | 2400 | [Number of Ways to Reach a Position After Exactly k Steps](https://leetcode.com/problems/number-of-ways-to-reach-a-position-after-exactly-k-steps/) | [medium/2400-number-of-ways-to-reach-a-position-after-exactly-k-steps.py](medium/2400-number-of-ways-to-reach-a-position-after-exactly-k-steps.py) · [medium/2400-number-of-ways-to-reach-a-position-after-exactly-k-steps.go](medium/2400-number-of-ways-to-reach-a-position-after-exactly-k-steps.go) |
 | 2401 | [Longest Nice Subarray](https://leetcode.com/problems/longest-nice-subarray/) | [medium/2401-longest-nice-subarray.py](medium/2401-longest-nice-subarray.py) · [medium/2401-longest-nice-subarray.rs](medium/2401-longest-nice-subarray.rs) |
@@ -3348,4 +3358,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4133 | [Longest Mirror Subsequence](https://leetcode.com/problems/longest-mirror-subsequence/) | [hard/4133-longest-mirror-subsequence.py](hard/4133-longest-mirror-subsequence.py) · [hard/4133-longest-mirror-subsequence.go](hard/4133-longest-mirror-subsequence.go) |
 | 4137 | [Sort Array Using Prefix Reversals II](https://leetcode.com/problems/sort-array-using-prefix-reversals-ii/) | [hard/4137-sort-array-using-prefix-reversals-ii.py](hard/4137-sort-array-using-prefix-reversals-ii.py) · [hard/4137-sort-array-using-prefix-reversals-ii.js](hard/4137-sort-array-using-prefix-reversals-ii.js) |
 
-**Total solved: 3324**
+**Total solved: 3334**
