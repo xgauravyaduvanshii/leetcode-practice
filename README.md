@@ -2542,7 +2542,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4132 | [Valid Prefix Sum Rearrangement](https://leetcode.com/problems/valid-prefix-sum-rearrangement/) | [medium/4132-valid-prefix-sum-rearrangement.py](medium/4132-valid-prefix-sum-rearrangement.py) · [medium/4132-valid-prefix-sum-rearrangement.go](medium/4132-valid-prefix-sum-rearrangement.go) |
 | 4135 | [Minimum Steps to Target Cell](https://leetcode.com/problems/minimum-steps-to-target-cell/) | [medium/4135-minimum-steps-to-target-cell.py](medium/4135-minimum-steps-to-target-cell.py) · [medium/4135-minimum-steps-to-target-cell.js](medium/4135-minimum-steps-to-target-cell.js) |
 | 4136 | [Minimum Operations to Make Array Palindromic](https://leetcode.com/problems/minimum-operations-to-make-array-palindromic/) | [medium/4136-minimum-operations-to-make-array-palindromic.py](medium/4136-minimum-operations-to-make-array-palindromic.py) · [medium/4136-minimum-operations-to-make-array-palindromic.js](medium/4136-minimum-operations-to-make-array-palindromic.js) |
-## Solved — Hard (794)
+## Solved — Hard (801)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -3063,6 +3063,13 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 2949 | [Count Beautiful Substrings II](https://leetcode.com/problems/count-beautiful-substrings-ii/) | [hard/2949-count-beautiful-substrings-ii.py](hard/2949-count-beautiful-substrings-ii.py) |
 | 2953 | [Count Complete Substrings](https://leetcode.com/problems/count-complete-substrings/) | [hard/2953-count-complete-substrings.py](hard/2953-count-complete-substrings.py) |
 | 2954 | [Count the Number of Infection Sequences](https://leetcode.com/problems/count-the-number-of-infection-sequences/) | [hard/2954-count-the-number-of-infection-sequences.py](hard/2954-count-the-number-of-infection-sequences.py) |
+| 2959 | [Number of Possible Sets of Closing Branches](https://leetcode.com/problems/number-of-possible-sets-of-closing-branches/) | [hard/2959-number-of-possible-sets-of-closing-branches.py](hard/2959-number-of-possible-sets-of-closing-branches.py) |
+| 2963 | [Count the Number of Good Partitions](https://leetcode.com/problems/count-the-number-of-good-partitions/) | [hard/2963-count-the-number-of-good-partitions.py](hard/2963-count-the-number-of-good-partitions.py) |
+| 2968 | [Apply Operations to Maximize Frequency Score](https://leetcode.com/problems/apply-operations-to-maximize-frequency-score/) | [hard/2968-apply-operations-to-maximize-frequency-score.py](hard/2968-apply-operations-to-maximize-frequency-score.py) |
+| 2972 | [Count the Number of Incremovable Subarrays II](https://leetcode.com/problems/count-the-number-of-incremovable-subarrays-ii/) | [hard/2972-count-the-number-of-incremovable-subarrays-ii.py](hard/2972-count-the-number-of-incremovable-subarrays-ii.py) |
+| 2973 | [Find Number of Coins to Place in Tree Nodes](https://leetcode.com/problems/find-number-of-coins-to-place-in-tree-nodes/) | [hard/2973-find-number-of-coins-to-place-in-tree-nodes.py](hard/2973-find-number-of-coins-to-place-in-tree-nodes.py) |
+| 2977 | [Minimum Cost to Convert String II](https://leetcode.com/problems/minimum-cost-to-convert-string-ii/) | [hard/2977-minimum-cost-to-convert-string-ii.py](hard/2977-minimum-cost-to-convert-string-ii.py) |
+| 2983 | [Palindrome Rearrangement Queries](https://leetcode.com/problems/palindrome-rearrangement-queries/) | [hard/2983-palindrome-rearrangement-queries.py](hard/2983-palindrome-rearrangement-queries.py) |
 | 2999 | [Count the Number of Powerful Integers](https://leetcode.com/problems/count-the-number-of-powerful-integers/) | [hard/2999-count-the-number-of-powerful-integers.py](hard/2999-count-the-number-of-powerful-integers.py) · [hard/2999-count-the-number-of-powerful-integers.js](hard/2999-count-the-number-of-powerful-integers.js) |
 | 3003 | [Maximize the Number of Partitions After Operations](https://leetcode.com/problems/maximize-the-number-of-partitions-after-operations/) | [hard/3003-maximize-the-number-of-partitions-after-operations.py](hard/3003-maximize-the-number-of-partitions-after-operations.py) · [hard/3003-maximize-the-number-of-partitions-after-operations.go](hard/3003-maximize-the-number-of-partitions-after-operations.go) |
 | 3008 | [Find Beautiful Indices in the Given Array II](https://leetcode.com/problems/find-beautiful-indices-in-the-given-array-ii/) | [hard/3008-find-beautiful-indices-in-the-given-array-ii.py](hard/3008-find-beautiful-indices-in-the-given-array-ii.py) · [hard/3008-find-beautiful-indices-in-the-given-array-ii.rs](hard/3008-find-beautiful-indices-in-the-given-array-ii.rs) |
@@ -3341,4 +3348,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4133 | [Longest Mirror Subsequence](https://leetcode.com/problems/longest-mirror-subsequence/) | [hard/4133-longest-mirror-subsequence.py](hard/4133-longest-mirror-subsequence.py) · [hard/4133-longest-mirror-subsequence.go](hard/4133-longest-mirror-subsequence.go) |
 | 4137 | [Sort Array Using Prefix Reversals II](https://leetcode.com/problems/sort-array-using-prefix-reversals-ii/) | [hard/4137-sort-array-using-prefix-reversals-ii.py](hard/4137-sort-array-using-prefix-reversals-ii.py) · [hard/4137-sort-array-using-prefix-reversals-ii.js](hard/4137-sort-array-using-prefix-reversals-ii.js) |
 
-**Total solved: 3317**
+**Total solved: 3324**
