@@ -872,7 +872,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4120 | [Count Dominant Elements](https://leetcode.com/problems/count-dominant-elements/) | [easy/4120-count-dominant-elements.py](easy/4120-count-dominant-elements.py) · [easy/4120-count-dominant-elements.kt](easy/4120-count-dominant-elements.kt) |
 | 4125 | [Find the Mirror Exception](https://leetcode.com/problems/find-the-mirror-exception/) | [easy/4125-find-the-mirror-exception.py](easy/4125-find-the-mirror-exception.py) · [easy/4125-find-the-mirror-exception.java](easy/4125-find-the-mirror-exception.java) |
 | 4134 | [K-Step Array Simulation](https://leetcode.com/problems/k-step-array-simulation/) | [easy/4134-k-step-array-simulation.py](easy/4134-k-step-array-simulation.py) · [easy/4134-k-step-array-simulation.js](easy/4134-k-step-array-simulation.js) |
-## Solved — Medium (1646)
+## Solved — Medium (1650)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -1947,13 +1947,16 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 2611 | [Mice and Cheese](https://leetcode.com/problems/mice-and-cheese/) | [medium/2611-mice-and-cheese.py](medium/2611-mice-and-cheese.py) |
 | 2615 | [Sum of Distances](https://leetcode.com/problems/sum-of-distances/) | [medium/2615-sum-of-distances.py](medium/2615-sum-of-distances.py) |
 | 2616 | [Minimize the Maximum Difference of Pairs](https://leetcode.com/problems/minimize-the-maximum-difference-of-pairs/) | [medium/2616-minimize-the-maximum-difference-of-pairs.py](medium/2616-minimize-the-maximum-difference-of-pairs.py) |
+| 2618 | [Check if Object Instance of Class](https://leetcode.com/problems/check-if-object-instance-of-class/) | [medium/2618-check-if-object-instance-of-class.js](medium/2618-check-if-object-instance-of-class.js) |
 | 2622 | [Cache With Time Limit](https://leetcode.com/problems/cache-with-time-limit/) | [medium/2622-cache-with-time-limit.js](medium/2622-cache-with-time-limit.js) |
+| 2624 | [Snail Traversal](https://leetcode.com/problems/snail-traversal/) | [medium/2624-snail-traversal.js](medium/2624-snail-traversal.js) |
 | 2625 | [Flatten Deeply Nested Array](https://leetcode.com/problems/flatten-deeply-nested-array/) | [medium/2625-flatten-deeply-nested-array.js](medium/2625-flatten-deeply-nested-array.js) |
 | 2631 | [Group By](https://leetcode.com/problems/group-by/) | [medium/2631-group-by.js](medium/2631-group-by.js) |
 | 2637 | [Promise Time Limit](https://leetcode.com/problems/promise-time-limit/) | [medium/2637-promise-time-limit.js](medium/2637-promise-time-limit.js) |
 | 2640 | [Find the Score of All Prefixes of an Array](https://leetcode.com/problems/find-the-score-of-all-prefixes-of-an-array/) | [medium/2640-find-the-score-of-all-prefixes-of-an-array.py](medium/2640-find-the-score-of-all-prefixes-of-an-array.py) |
 | 2641 | [Cousins in Binary Tree II](https://leetcode.com/problems/cousins-in-binary-tree-ii/) | [medium/2641-cousins-in-binary-tree-ii.py](medium/2641-cousins-in-binary-tree-ii.py) |
 | 2645 | [Minimum Additions to Make Valid String](https://leetcode.com/problems/minimum-additions-to-make-valid-string/) | [medium/2645-minimum-additions-to-make-valid-string.py](medium/2645-minimum-additions-to-make-valid-string.py) |
+| 2649 | [Nested Array Generator](https://leetcode.com/problems/nested-array-generator/) | [medium/2649-nested-array-generator.js](medium/2649-nested-array-generator.js) |
 | 2653 | [Sliding Subarray Beauty](https://leetcode.com/problems/sliding-subarray-beauty/) | [medium/2653-sliding-subarray-beauty.py](medium/2653-sliding-subarray-beauty.py) |
 | 2654 | [Minimum Number of Operations to Make All Array Elements Equal to 1](https://leetcode.com/problems/minimum-number-of-operations-to-make-all-array-elements-equal-to-1/) | [medium/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1.py](medium/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1.py) |
 | 2657 | [Find the Prefix Common Array of Two Arrays](https://leetcode.com/problems/find-the-prefix-common-array-of-two-arrays/) | [medium/2657-find-the-prefix-common-array-of-two-arrays.py](medium/2657-find-the-prefix-common-array-of-two-arrays.py) |
@@ -1968,6 +1971,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 2683 | [Neighboring Bitwise XOR](https://leetcode.com/problems/neighboring-bitwise-xor/) | [medium/2683-neighboring-bitwise-xor.py](medium/2683-neighboring-bitwise-xor.py) |
 | 2684 | [Maximum Number of Moves in a Grid](https://leetcode.com/problems/maximum-number-of-moves-in-a-grid/) | [medium/2684-maximum-number-of-moves-in-a-grid.py](medium/2684-maximum-number-of-moves-in-a-grid.py) · [medium/2684-maximum-number-of-moves-in-a-grid.js](medium/2684-maximum-number-of-moves-in-a-grid.js) |
 | 2685 | [Count the Number of Complete Components](https://leetcode.com/problems/count-the-number-of-complete-components/) | [medium/2685-count-the-number-of-complete-components.py](medium/2685-count-the-number-of-complete-components.py) |
+| 2693 | [Call Function with Custom Context](https://leetcode.com/problems/call-function-with-custom-context/) | [medium/2693-call-function-with-custom-context.js](medium/2693-call-function-with-custom-context.js) |
 | 2694 | [Event Emitter](https://leetcode.com/problems/event-emitter/) | [medium/2694-event-emitter.js](medium/2694-event-emitter.js) |
 | 2698 | [Find the Punishment Number of an Integer](https://leetcode.com/problems/find-the-punishment-number-of-an-integer/) | [medium/2698-find-the-punishment-number-of-an-integer.py](medium/2698-find-the-punishment-number-of-an-integer.py) · [medium/2698-find-the-punishment-number-of-an-integer.go](medium/2698-find-the-punishment-number-of-an-integer.go) |
 | 2705 | [Compact Object](https://leetcode.com/problems/compact-object/) | [medium/2705-compact-object.js](medium/2705-compact-object.js) |
@@ -3291,4 +3295,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4133 | [Longest Mirror Subsequence](https://leetcode.com/problems/longest-mirror-subsequence/) | [hard/4133-longest-mirror-subsequence.py](hard/4133-longest-mirror-subsequence.py) · [hard/4133-longest-mirror-subsequence.go](hard/4133-longest-mirror-subsequence.go) |
 | 4137 | [Sort Array Using Prefix Reversals II](https://leetcode.com/problems/sort-array-using-prefix-reversals-ii/) | [hard/4137-sort-array-using-prefix-reversals-ii.py](hard/4137-sort-array-using-prefix-reversals-ii.py) · [hard/4137-sort-array-using-prefix-reversals-ii.js](hard/4137-sort-array-using-prefix-reversals-ii.js) |
 
-**Total solved: 3267**
+**Total solved: 3271**
