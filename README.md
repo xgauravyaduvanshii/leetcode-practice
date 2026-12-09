@@ -82,16 +82,16 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | [easy/0263-ugly-number.py](easy/0263-ugly-number.py) · [easy/0263-ugly-number.ts](easy/0263-ugly-number.ts) |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | [easy/0268-missing-number.py](easy/0268-missing-number.py) · [easy/0268-missing-number.ts](easy/0268-missing-number.ts) |
 | 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | [easy/278-first-bad-version.py](easy/278-first-bad-version.py) · [easy/0278-first-bad-version.ts](easy/0278-first-bad-version.ts) |
-| 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | [easy/0283-move-zeroes.py](easy/0283-move-zeroes.py) |
-| 290 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | [easy/0290-word-pattern.py](easy/0290-word-pattern.py) |
-| 292 | [Nim Game](https://leetcode.com/problems/nim-game/) | [easy/0292-nim-game.py](easy/0292-nim-game.py) |
-| 303 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | [easy/0303-range-sum-query-immutable.py](easy/0303-range-sum-query-immutable.py) |
-| 326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | [easy/0326-power-of-three.py](easy/0326-power-of-three.py) |
-| 338 | [Counting Bits](https://leetcode.com/problems/counting-bits/) | [easy/338-counting-bits.py](easy/338-counting-bits.py) |
-| 342 | [Power of Four](https://leetcode.com/problems/power-of-four/) | [easy/0342-power-of-four.py](easy/0342-power-of-four.py) |
-| 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | [easy/0344-reverse-string.py](easy/0344-reverse-string.py) |
-| 345 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | [easy/0345-reverse-vowels-of-a-string.py](easy/0345-reverse-vowels-of-a-string.py) |
-| 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | [easy/0349-intersection-of-two-arrays.py](easy/0349-intersection-of-two-arrays.py) |
+| 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | [easy/0283-move-zeroes.py](easy/0283-move-zeroes.py) · [easy/0283-move-zeroes.ts](easy/0283-move-zeroes.ts) |
+| 290 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | [easy/0290-word-pattern.py](easy/0290-word-pattern.py) · [easy/0290-word-pattern.ts](easy/0290-word-pattern.ts) |
+| 292 | [Nim Game](https://leetcode.com/problems/nim-game/) | [easy/0292-nim-game.py](easy/0292-nim-game.py) · [easy/0292-nim-game.ts](easy/0292-nim-game.ts) |
+| 303 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | [easy/0303-range-sum-query-immutable.py](easy/0303-range-sum-query-immutable.py) · [easy/0303-range-sum-query-immutable.ts](easy/0303-range-sum-query-immutable.ts) |
+| 326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | [easy/0326-power-of-three.py](easy/0326-power-of-three.py) · [easy/0326-power-of-three.ts](easy/0326-power-of-three.ts) |
+| 338 | [Counting Bits](https://leetcode.com/problems/counting-bits/) | [easy/338-counting-bits.py](easy/338-counting-bits.py) · [easy/0338-counting-bits.ts](easy/0338-counting-bits.ts) |
+| 342 | [Power of Four](https://leetcode.com/problems/power-of-four/) | [easy/0342-power-of-four.py](easy/0342-power-of-four.py) · [easy/0342-power-of-four.ts](easy/0342-power-of-four.ts) |
+| 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | [easy/0344-reverse-string.py](easy/0344-reverse-string.py) · [easy/0344-reverse-string.ts](easy/0344-reverse-string.ts) |
+| 345 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | [easy/0345-reverse-vowels-of-a-string.py](easy/0345-reverse-vowels-of-a-string.py) · [easy/0345-reverse-vowels-of-a-string.ts](easy/0345-reverse-vowels-of-a-string.ts) |
+| 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | [easy/0349-intersection-of-two-arrays.py](easy/0349-intersection-of-two-arrays.py) · [easy/0349-intersection-of-two-arrays.ts](easy/0349-intersection-of-two-arrays.ts) |
 | 350 | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | [easy/0350-intersection-of-two-arrays-ii.py](easy/0350-intersection-of-two-arrays-ii.py) |
 | 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | [easy/0367-valid-perfect-square.py](easy/0367-valid-perfect-square.py) |
 | 374 | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) | [easy/0374-guess-number-higher-or-lower.py](easy/0374-guess-number-higher-or-lower.py) |
