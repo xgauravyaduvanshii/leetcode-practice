@@ -102,16 +102,16 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 401 | [Binary Watch](https://leetcode.com/problems/binary-watch/) | [easy/0401-binary-watch.py](easy/0401-binary-watch.py) · [easy/0401-binary-watch.ts](easy/0401-binary-watch.ts) |
 | 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves/) | [easy/0404-sum-of-left-leaves.py](easy/0404-sum-of-left-leaves.py) · [easy/0404-sum-of-left-leaves.ts](easy/0404-sum-of-left-leaves.ts) |
 | 405 | [Convert a Number to Hexadecimal](https://leetcode.com/problems/convert-a-number-to-hexadecimal/) | [easy/0405-convert-a-number-to-hexadecimal.py](easy/0405-convert-a-number-to-hexadecimal.py) · [easy/0405-convert-a-number-to-hexadecimal.ts](easy/0405-convert-a-number-to-hexadecimal.ts) |
-| 409 | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) | [easy/0409-longest-palindrome.py](easy/0409-longest-palindrome.py) |
-| 412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | [easy/0412-fizz-buzz.py](easy/0412-fizz-buzz.py) |
-| 414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | [easy/0414-third-maximum-number.py](easy/0414-third-maximum-number.py) |
-| 415 | [Add Strings](https://leetcode.com/problems/add-strings/) | [easy/0415-add-strings.py](easy/0415-add-strings.py) |
-| 434 | [Number of Segments in a String](https://leetcode.com/problems/number-of-segments-in-a-string/) | [easy/0434-number-of-segments-in-a-string.py](easy/0434-number-of-segments-in-a-string.py) |
-| 441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | [easy/0441-arranging-coins.py](easy/0441-arranging-coins.py) |
-| 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | [easy/0448-find-all-numbers-disappeared-in-an-array.py](easy/0448-find-all-numbers-disappeared-in-an-array.py) |
-| 453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | [easy/0453-minimum-moves-to-equal-array-elements.py](easy/0453-minimum-moves-to-equal-array-elements.py) |
-| 455 | [Assign Cookies](https://leetcode.com/problems/assign-cookies/) | [easy/0455-assign-cookies.py](easy/0455-assign-cookies.py) |
-| 459 | [Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | [easy/0459-repeated-substring-pattern.py](easy/0459-repeated-substring-pattern.py) |
+| 409 | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) | [easy/0409-longest-palindrome.py](easy/0409-longest-palindrome.py) · [easy/0409-longest-palindrome.ts](easy/0409-longest-palindrome.ts) |
+| 412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | [easy/0412-fizz-buzz.py](easy/0412-fizz-buzz.py) · [easy/0412-fizz-buzz.ts](easy/0412-fizz-buzz.ts) |
+| 414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | [easy/0414-third-maximum-number.py](easy/0414-third-maximum-number.py) · [easy/0414-third-maximum-number.ts](easy/0414-third-maximum-number.ts) |
+| 415 | [Add Strings](https://leetcode.com/problems/add-strings/) | [easy/0415-add-strings.py](easy/0415-add-strings.py) · [easy/0415-add-strings.ts](easy/0415-add-strings.ts) |
+| 434 | [Number of Segments in a String](https://leetcode.com/problems/number-of-segments-in-a-string/) | [easy/0434-number-of-segments-in-a-string.py](easy/0434-number-of-segments-in-a-string.py) · [easy/0434-number-of-segments-in-a-string.ts](easy/0434-number-of-segments-in-a-string.ts) |
+| 441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | [easy/0441-arranging-coins.py](easy/0441-arranging-coins.py) · [easy/0441-arranging-coins.ts](easy/0441-arranging-coins.ts) |
+| 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | [easy/0448-find-all-numbers-disappeared-in-an-array.py](easy/0448-find-all-numbers-disappeared-in-an-array.py) · [easy/0448-find-all-numbers-disappeared-in-an-array.ts](easy/0448-find-all-numbers-disappeared-in-an-array.ts) |
+| 453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | [easy/0453-minimum-moves-to-equal-array-elements.py](easy/0453-minimum-moves-to-equal-array-elements.py) · [easy/0453-minimum-moves-to-equal-array-elements.ts](easy/0453-minimum-moves-to-equal-array-elements.ts) |
+| 455 | [Assign Cookies](https://leetcode.com/problems/assign-cookies/) | [easy/0455-assign-cookies.py](easy/0455-assign-cookies.py) · [easy/0455-assign-cookies.ts](easy/0455-assign-cookies.ts) |
+| 459 | [Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | [easy/0459-repeated-substring-pattern.py](easy/0459-repeated-substring-pattern.py) · [easy/0459-repeated-substring-pattern.ts](easy/0459-repeated-substring-pattern.ts) |
 | 461 | [Hamming Distance](https://leetcode.com/problems/hamming-distance/) | [easy/0461-hamming-distance.py](easy/0461-hamming-distance.py) |
 | 463 | [Island Perimeter](https://leetcode.com/problems/island-perimeter/) | [easy/0463-island-perimeter.py](easy/0463-island-perimeter.py) |
 | 476 | [Number Complement](https://leetcode.com/problems/number-complement/) | [easy/0476-number-complement.py](easy/0476-number-complement.py) |
