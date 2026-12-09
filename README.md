@@ -25,16 +25,16 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | [easy/0026-remove-duplicates-from-sorted-array.py](easy/0026-remove-duplicates-from-sorted-array.py) · [easy/0026-remove-duplicates-from-sorted-array.rs](easy/0026-remove-duplicates-from-sorted-array.rs) |
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | [easy/0027-remove-element.py](easy/0027-remove-element.py) · [easy/0027-remove-element.rs](easy/0027-remove-element.rs) |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | [easy/0028-find-index-first-occurrence.py](easy/0028-find-index-first-occurrence.py) · [easy/0028-find-index-first-occurrence.rs](easy/0028-find-index-first-occurrence.rs) |
-| 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | [easy/0035-search-insert-position.py](easy/0035-search-insert-position.py) |
-| 38 | [Count and Say](https://leetcode.com/problems/count-and-say/) | [easy/0038-count-and-say.py](easy/0038-count-and-say.py) |
-| 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | [easy/0058-length-of-last-word.py](easy/0058-length-of-last-word.py) |
-| 66 | [Plus One](https://leetcode.com/problems/plus-one/) | [easy/0066-plus-one.py](easy/0066-plus-one.py) |
-| 67 | [Add Binary](https://leetcode.com/problems/add-binary/) | [easy/0067-add-binary.py](easy/0067-add-binary.py) |
-| 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | [easy/0069-sqrt-x.py](easy/0069-sqrt-x.py) |
-| 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | [easy/0070-climbing-stairs.py](easy/0070-climbing-stairs.py) |
-| 83 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | [easy/0083-remove-duplicates-from-sorted-list.py](easy/0083-remove-duplicates-from-sorted-list.py) |
-| 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | [easy/0088-merge-sorted-array.py](easy/0088-merge-sorted-array.py) |
-| 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | [easy/0094-binary-tree-inorder-traversal.py](easy/0094-binary-tree-inorder-traversal.py) |
+| 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | [easy/0035-search-insert-position.py](easy/0035-search-insert-position.py) · [easy/0035-search-insert-position.rs](easy/0035-search-insert-position.rs) |
+| 38 | [Count and Say](https://leetcode.com/problems/count-and-say/) | [easy/0038-count-and-say.py](easy/0038-count-and-say.py) · [easy/0038-count-and-say.rs](easy/0038-count-and-say.rs) |
+| 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | [easy/0058-length-of-last-word.py](easy/0058-length-of-last-word.py) · [easy/0058-length-of-last-word.rs](easy/0058-length-of-last-word.rs) |
+| 66 | [Plus One](https://leetcode.com/problems/plus-one/) | [easy/0066-plus-one.py](easy/0066-plus-one.py) · [easy/0066-plus-one.rs](easy/0066-plus-one.rs) |
+| 67 | [Add Binary](https://leetcode.com/problems/add-binary/) | [easy/0067-add-binary.py](easy/0067-add-binary.py) · [easy/0067-add-binary.rs](easy/0067-add-binary.rs) |
+| 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | [easy/0069-sqrt-x.py](easy/0069-sqrt-x.py) · [easy/0069-sqrt-x.rs](easy/0069-sqrt-x.rs) |
+| 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | [easy/0070-climbing-stairs.py](easy/0070-climbing-stairs.py) · [easy/0070-climbing-stairs.rs](easy/0070-climbing-stairs.rs) |
+| 83 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | [easy/0083-remove-duplicates-from-sorted-list.py](easy/0083-remove-duplicates-from-sorted-list.py) · [easy/0083-remove-duplicates-from-sorted-list.rs](easy/0083-remove-duplicates-from-sorted-list.rs) |
+| 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | [easy/0088-merge-sorted-array.py](easy/0088-merge-sorted-array.py) · [easy/0088-merge-sorted-array.rs](easy/0088-merge-sorted-array.rs) |
+| 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | [easy/0094-binary-tree-inorder-traversal.py](easy/0094-binary-tree-inorder-traversal.py) · [easy/0094-binary-tree-inorder-traversal.rs](easy/0094-binary-tree-inorder-traversal.rs) |
 | 100 | [Same Tree](https://leetcode.com/problems/same-tree/) | [easy/100-same-tree.py](easy/100-same-tree.py) |
 | 101 | [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | [easy/0101-symmetric-tree.py](easy/0101-symmetric-tree.py) |
 | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | [easy/0104-maximum-depth-of-binary-tree.py](easy/0104-maximum-depth-of-binary-tree.py) |
