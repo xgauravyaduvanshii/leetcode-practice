@@ -60,18 +60,18 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 182 | [Duplicate Emails](https://leetcode.com/problems/duplicate-emails/) | [easy/182-duplicate-emails.sql](easy/182-duplicate-emails.sql) |
 | 183 | [Customers Who Never Order](https://leetcode.com/problems/customers-who-never-order/) | [easy/183-customers-who-never-order.sql](easy/183-customers-who-never-order.sql) |
 | 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | [easy/190-reverse-bits.py](easy/190-reverse-bits.py) · [easy/190-reverse-bits.rs](easy/190-reverse-bits.rs) |
-| 191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | [easy/0191-number-of-1-bits.py](easy/0191-number-of-1-bits.py) |
+| 191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | [easy/0191-number-of-1-bits.py](easy/0191-number-of-1-bits.py) · [easy/0191-number-of-1-bits.rs](easy/0191-number-of-1-bits.rs) |
 | 196 | [Delete Duplicate Emails](https://leetcode.com/problems/delete-duplicate-emails/) | [easy/196-delete-duplicate-emails.sql](easy/196-delete-duplicate-emails.sql) |
 | 197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | [easy/197-rising-temperature.sql](easy/197-rising-temperature.sql) |
-| 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | [easy/0202-happy-number.py](easy/0202-happy-number.py) |
-| 203 | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | [easy/0203-remove-linked-list-elements.py](easy/0203-remove-linked-list-elements.py) |
-| 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | [easy/0205-isomorphic-strings.py](easy/0205-isomorphic-strings.py) |
-| 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | [easy/0206-reverse-linked-list.py](easy/0206-reverse-linked-list.py) |
-| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | [easy/0217-contains-duplicate.py](easy/0217-contains-duplicate.py) |
-| 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | [easy/0219-contains-duplicate-ii.py](easy/0219-contains-duplicate-ii.py) |
-| 225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | [easy/225-implement-stack-using-queues.py](easy/225-implement-stack-using-queues.py) |
-| 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | [easy/0226-invert-binary-tree.py](easy/0226-invert-binary-tree.py) |
-| 228 | [Summary Ranges](https://leetcode.com/problems/summary-ranges/) | [easy/228-summary-ranges.py](easy/228-summary-ranges.py) |
+| 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | [easy/0202-happy-number.py](easy/0202-happy-number.py) · [easy/0202-happy-number.rs](easy/0202-happy-number.rs) |
+| 203 | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | [easy/0203-remove-linked-list-elements.py](easy/0203-remove-linked-list-elements.py) · [easy/0203-remove-linked-list-elements.rs](easy/0203-remove-linked-list-elements.rs) |
+| 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | [easy/0205-isomorphic-strings.py](easy/0205-isomorphic-strings.py) · [easy/0205-isomorphic-strings.rs](easy/0205-isomorphic-strings.rs) |
+| 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | [easy/0206-reverse-linked-list.py](easy/0206-reverse-linked-list.py) · [easy/0206-reverse-linked-list.rs](easy/0206-reverse-linked-list.rs) |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | [easy/0217-contains-duplicate.py](easy/0217-contains-duplicate.py) · [easy/0217-contains-duplicate.rs](easy/0217-contains-duplicate.rs) |
+| 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | [easy/0219-contains-duplicate-ii.py](easy/0219-contains-duplicate-ii.py) · [easy/0219-contains-duplicate-ii.rs](easy/0219-contains-duplicate-ii.rs) |
+| 225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | [easy/225-implement-stack-using-queues.py](easy/225-implement-stack-using-queues.py) · [easy/225-implement-stack-using-queues.rs](easy/225-implement-stack-using-queues.rs) |
+| 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | [easy/0226-invert-binary-tree.py](easy/0226-invert-binary-tree.py) · [easy/0226-invert-binary-tree.rs](easy/0226-invert-binary-tree.rs) |
+| 228 | [Summary Ranges](https://leetcode.com/problems/summary-ranges/) | [easy/228-summary-ranges.py](easy/228-summary-ranges.py) · [easy/228-summary-ranges.rs](easy/228-summary-ranges.rs) |
 | 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | [easy/0231-power-of-two.py](easy/0231-power-of-two.py) |
 | 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | [easy/0232-implement-queue-using-stacks.py](easy/0232-implement-queue-using-stacks.py) |
 | 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | [easy/0234-palindrome-linked-list.py](easy/0234-palindrome-linked-list.py) |
