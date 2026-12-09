@@ -112,16 +112,16 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | [easy/0453-minimum-moves-to-equal-array-elements.py](easy/0453-minimum-moves-to-equal-array-elements.py) · [easy/0453-minimum-moves-to-equal-array-elements.ts](easy/0453-minimum-moves-to-equal-array-elements.ts) |
 | 455 | [Assign Cookies](https://leetcode.com/problems/assign-cookies/) | [easy/0455-assign-cookies.py](easy/0455-assign-cookies.py) · [easy/0455-assign-cookies.ts](easy/0455-assign-cookies.ts) |
 | 459 | [Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | [easy/0459-repeated-substring-pattern.py](easy/0459-repeated-substring-pattern.py) · [easy/0459-repeated-substring-pattern.ts](easy/0459-repeated-substring-pattern.ts) |
-| 461 | [Hamming Distance](https://leetcode.com/problems/hamming-distance/) | [easy/0461-hamming-distance.py](easy/0461-hamming-distance.py) |
-| 463 | [Island Perimeter](https://leetcode.com/problems/island-perimeter/) | [easy/0463-island-perimeter.py](easy/0463-island-perimeter.py) |
-| 476 | [Number Complement](https://leetcode.com/problems/number-complement/) | [easy/0476-number-complement.py](easy/0476-number-complement.py) |
-| 482 | [License Key Formatting](https://leetcode.com/problems/license-key-formatting/) | [easy/0482-license-key-formatting.py](easy/0482-license-key-formatting.py) |
-| 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | [easy/0485-max-consecutive-ones.py](easy/0485-max-consecutive-ones.py) |
-| 492 | [Construct the Rectangle](https://leetcode.com/problems/construct-the-rectangle/) | [easy/0492-construct-the-rectangle.py](easy/0492-construct-the-rectangle.py) |
-| 495 | [Teemo Attacking](https://leetcode.com/problems/teemo-attacking/) | [easy/0495-teemo-attacking.py](easy/0495-teemo-attacking.py) |
-| 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | [easy/0496-next-greater-element-i.py](easy/0496-next-greater-element-i.py) |
-| 500 | [Keyboard Row](https://leetcode.com/problems/keyboard-row/) | [easy/0500-keyboard-row.py](easy/0500-keyboard-row.py) |
-| 501 | [Find Mode in Binary Search Tree](https://leetcode.com/problems/find-mode-in-binary-search-tree/) | [easy/501-find-mode-in-binary-search-tree.py](easy/501-find-mode-in-binary-search-tree.py) |
+| 461 | [Hamming Distance](https://leetcode.com/problems/hamming-distance/) | [easy/0461-hamming-distance.py](easy/0461-hamming-distance.py) · [easy/0461-hamming-distance.ts](easy/0461-hamming-distance.ts) |
+| 463 | [Island Perimeter](https://leetcode.com/problems/island-perimeter/) | [easy/0463-island-perimeter.py](easy/0463-island-perimeter.py) · [easy/0463-island-perimeter.ts](easy/0463-island-perimeter.ts) |
+| 476 | [Number Complement](https://leetcode.com/problems/number-complement/) | [easy/0476-number-complement.py](easy/0476-number-complement.py) · [easy/0476-number-complement.ts](easy/0476-number-complement.ts) |
+| 482 | [License Key Formatting](https://leetcode.com/problems/license-key-formatting/) | [easy/0482-license-key-formatting.py](easy/0482-license-key-formatting.py) · [easy/0482-license-key-formatting.ts](easy/0482-license-key-formatting.ts) |
+| 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | [easy/0485-max-consecutive-ones.py](easy/0485-max-consecutive-ones.py) · [easy/0485-max-consecutive-ones.ts](easy/0485-max-consecutive-ones.ts) |
+| 492 | [Construct the Rectangle](https://leetcode.com/problems/construct-the-rectangle/) | [easy/0492-construct-the-rectangle.py](easy/0492-construct-the-rectangle.py) · [easy/0492-construct-the-rectangle.ts](easy/0492-construct-the-rectangle.ts) |
+| 495 | [Teemo Attacking](https://leetcode.com/problems/teemo-attacking/) | [easy/0495-teemo-attacking.py](easy/0495-teemo-attacking.py) · [easy/0495-teemo-attacking.ts](easy/0495-teemo-attacking.ts) |
+| 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | [easy/0496-next-greater-element-i.py](easy/0496-next-greater-element-i.py) · [easy/0496-next-greater-element-i.ts](easy/0496-next-greater-element-i.ts) |
+| 500 | [Keyboard Row](https://leetcode.com/problems/keyboard-row/) | [easy/0500-keyboard-row.py](easy/0500-keyboard-row.py) · [easy/0500-keyboard-row.ts](easy/0500-keyboard-row.ts) |
+| 501 | [Find Mode in Binary Search Tree](https://leetcode.com/problems/find-mode-in-binary-search-tree/) | [easy/501-find-mode-in-binary-search-tree.py](easy/501-find-mode-in-binary-search-tree.py) · [easy/0501-find-mode-in-binary-search-tree.ts](easy/0501-find-mode-in-binary-search-tree.ts) |
 | 504 | [Base 7](https://leetcode.com/problems/base-7/) | [easy/0504-base-7.py](easy/0504-base-7.py) |
 | 506 | [Relative Ranks](https://leetcode.com/problems/relative-ranks/) | [easy/0506-relative-ranks.py](easy/0506-relative-ranks.py) |
 | 507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | [easy/507-perfect-number.py](easy/507-perfect-number.py) |
