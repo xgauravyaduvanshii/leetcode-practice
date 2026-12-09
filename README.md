@@ -72,8 +72,8 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | [easy/225-implement-stack-using-queues.py](easy/225-implement-stack-using-queues.py) · [easy/225-implement-stack-using-queues.rs](easy/225-implement-stack-using-queues.rs) |
 | 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | [easy/0226-invert-binary-tree.py](easy/0226-invert-binary-tree.py) · [easy/0226-invert-binary-tree.rs](easy/0226-invert-binary-tree.rs) |
 | 228 | [Summary Ranges](https://leetcode.com/problems/summary-ranges/) | [easy/228-summary-ranges.py](easy/228-summary-ranges.py) · [easy/228-summary-ranges.rs](easy/228-summary-ranges.rs) |
-| 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | [easy/0231-power-of-two.py](easy/0231-power-of-two.py) |
-| 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | [easy/0232-implement-queue-using-stacks.py](easy/0232-implement-queue-using-stacks.py) |
+| 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | [easy/0231-power-of-two.py](easy/0231-power-of-two.py) · [easy/0231-power-of-two.rs](easy/0231-power-of-two.rs) |
+| 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | [easy/0232-implement-queue-using-stacks.py](easy/0232-implement-queue-using-stacks.py) · [easy/0232-implement-queue-using-stacks.rs](easy/0232-implement-queue-using-stacks.rs) |
 | 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | [easy/0234-palindrome-linked-list.py](easy/0234-palindrome-linked-list.py) |
 | 235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | [easy/0235-lowest-common-ancestor-of-a-binary-search-tree.py](easy/0235-lowest-common-ancestor-of-a-binary-search-tree.py) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | [easy/0242-valid-anagram.py](easy/0242-valid-anagram.py) |
