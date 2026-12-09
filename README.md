@@ -92,16 +92,16 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | [easy/0344-reverse-string.py](easy/0344-reverse-string.py) · [easy/0344-reverse-string.ts](easy/0344-reverse-string.ts) |
 | 345 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | [easy/0345-reverse-vowels-of-a-string.py](easy/0345-reverse-vowels-of-a-string.py) · [easy/0345-reverse-vowels-of-a-string.ts](easy/0345-reverse-vowels-of-a-string.ts) |
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | [easy/0349-intersection-of-two-arrays.py](easy/0349-intersection-of-two-arrays.py) · [easy/0349-intersection-of-two-arrays.ts](easy/0349-intersection-of-two-arrays.ts) |
-| 350 | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | [easy/0350-intersection-of-two-arrays-ii.py](easy/0350-intersection-of-two-arrays-ii.py) |
-| 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | [easy/0367-valid-perfect-square.py](easy/0367-valid-perfect-square.py) |
-| 374 | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) | [easy/0374-guess-number-higher-or-lower.py](easy/0374-guess-number-higher-or-lower.py) |
-| 383 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | [easy/0383-ransom-note.py](easy/0383-ransom-note.py) |
-| 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | [easy/387-first-unique-character-in-a-string.py](easy/387-first-unique-character-in-a-string.py) |
-| 389 | [Find the Difference](https://leetcode.com/problems/find-the-difference/) | [easy/0389-find-the-difference.py](easy/0389-find-the-difference.py) |
-| 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | [easy/0392-is-subsequence.py](easy/0392-is-subsequence.py) |
-| 401 | [Binary Watch](https://leetcode.com/problems/binary-watch/) | [easy/0401-binary-watch.py](easy/0401-binary-watch.py) |
-| 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves/) | [easy/0404-sum-of-left-leaves.py](easy/0404-sum-of-left-leaves.py) |
-| 405 | [Convert a Number to Hexadecimal](https://leetcode.com/problems/convert-a-number-to-hexadecimal/) | [easy/0405-convert-a-number-to-hexadecimal.py](easy/0405-convert-a-number-to-hexadecimal.py) |
+| 350 | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | [easy/0350-intersection-of-two-arrays-ii.py](easy/0350-intersection-of-two-arrays-ii.py) · [easy/0350-intersection-of-two-arrays-ii.ts](easy/0350-intersection-of-two-arrays-ii.ts) |
+| 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | [easy/0367-valid-perfect-square.py](easy/0367-valid-perfect-square.py) · [easy/0367-valid-perfect-square.ts](easy/0367-valid-perfect-square.ts) |
+| 374 | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) | [easy/0374-guess-number-higher-or-lower.py](easy/0374-guess-number-higher-or-lower.py) · [easy/0374-guess-number-higher-or-lower.ts](easy/0374-guess-number-higher-or-lower.ts) |
+| 383 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | [easy/0383-ransom-note.py](easy/0383-ransom-note.py) · [easy/0383-ransom-note.ts](easy/0383-ransom-note.ts) |
+| 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | [easy/387-first-unique-character-in-a-string.py](easy/387-first-unique-character-in-a-string.py) · [easy/0387-first-unique-character-in-a-string.ts](easy/0387-first-unique-character-in-a-string.ts) |
+| 389 | [Find the Difference](https://leetcode.com/problems/find-the-difference/) | [easy/0389-find-the-difference.py](easy/0389-find-the-difference.py) · [easy/0389-find-the-difference.ts](easy/0389-find-the-difference.ts) |
+| 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | [easy/0392-is-subsequence.py](easy/0392-is-subsequence.py) · [easy/0392-is-subsequence.ts](easy/0392-is-subsequence.ts) |
+| 401 | [Binary Watch](https://leetcode.com/problems/binary-watch/) | [easy/0401-binary-watch.py](easy/0401-binary-watch.py) · [easy/0401-binary-watch.ts](easy/0401-binary-watch.ts) |
+| 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves/) | [easy/0404-sum-of-left-leaves.py](easy/0404-sum-of-left-leaves.py) · [easy/0404-sum-of-left-leaves.ts](easy/0404-sum-of-left-leaves.ts) |
+| 405 | [Convert a Number to Hexadecimal](https://leetcode.com/problems/convert-a-number-to-hexadecimal/) | [easy/0405-convert-a-number-to-hexadecimal.py](easy/0405-convert-a-number-to-hexadecimal.py) · [easy/0405-convert-a-number-to-hexadecimal.ts](easy/0405-convert-a-number-to-hexadecimal.ts) |
 | 409 | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) | [easy/0409-longest-palindrome.py](easy/0409-longest-palindrome.py) |
 | 412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | [easy/0412-fizz-buzz.py](easy/0412-fizz-buzz.py) |
 | 414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | [easy/0414-third-maximum-number.py](easy/0414-third-maximum-number.py) |
