@@ -122,17 +122,17 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | [easy/0496-next-greater-element-i.py](easy/0496-next-greater-element-i.py) · [easy/0496-next-greater-element-i.ts](easy/0496-next-greater-element-i.ts) |
 | 500 | [Keyboard Row](https://leetcode.com/problems/keyboard-row/) | [easy/0500-keyboard-row.py](easy/0500-keyboard-row.py) · [easy/0500-keyboard-row.ts](easy/0500-keyboard-row.ts) |
 | 501 | [Find Mode in Binary Search Tree](https://leetcode.com/problems/find-mode-in-binary-search-tree/) | [easy/501-find-mode-in-binary-search-tree.py](easy/501-find-mode-in-binary-search-tree.py) · [easy/0501-find-mode-in-binary-search-tree.ts](easy/0501-find-mode-in-binary-search-tree.ts) |
-| 504 | [Base 7](https://leetcode.com/problems/base-7/) | [easy/0504-base-7.py](easy/0504-base-7.py) |
-| 506 | [Relative Ranks](https://leetcode.com/problems/relative-ranks/) | [easy/0506-relative-ranks.py](easy/0506-relative-ranks.py) |
-| 507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | [easy/507-perfect-number.py](easy/507-perfect-number.py) |
-| 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | [easy/0509-fibonacci-number.py](easy/0509-fibonacci-number.py) |
+| 504 | [Base 7](https://leetcode.com/problems/base-7/) | [easy/0504-base-7.py](easy/0504-base-7.py) · [easy/0504-base-7.ts](easy/0504-base-7.ts) |
+| 506 | [Relative Ranks](https://leetcode.com/problems/relative-ranks/) | [easy/0506-relative-ranks.py](easy/0506-relative-ranks.py) · [easy/0506-relative-ranks.ts](easy/0506-relative-ranks.ts) |
+| 507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | [easy/507-perfect-number.py](easy/507-perfect-number.py) · [easy/507-perfect-number.ts](easy/507-perfect-number.ts) |
+| 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | [easy/0509-fibonacci-number.py](easy/0509-fibonacci-number.py) · [easy/0509-fibonacci-number.ts](easy/0509-fibonacci-number.ts) |
 | 511 | [Game Play Analysis I](https://leetcode.com/problems/game-play-analysis-i/) | [easy/511-game-play-analysis-i.sql](easy/511-game-play-analysis-i.sql) |
-| 520 | [Detect Capital](https://leetcode.com/problems/detect-capital/) | [easy/0520-detect-capital.py](easy/0520-detect-capital.py) |
-| 521 | [Longest Uncommon Subsequence I](https://leetcode.com/problems/longest-uncommon-subsequence-i/) | [easy/0521-longest-uncommon-subsequence-i.py](easy/0521-longest-uncommon-subsequence-i.py) |
-| 530 | [Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst/) | [easy/0530-minimum-absolute-difference-in-bst.py](easy/0530-minimum-absolute-difference-in-bst.py) |
-| 541 | [Reverse String II](https://leetcode.com/problems/reverse-string-ii/) | [easy/0541-reverse-string-ii.py](easy/0541-reverse-string-ii.py) |
-| 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | [easy/0543-diameter-of-binary-tree.py](easy/0543-diameter-of-binary-tree.py) |
-| 551 | [Student Attendance Record I](https://leetcode.com/problems/student-attendance-record-i/) | [easy/0551-student-attendance-record-i.py](easy/0551-student-attendance-record-i.py) |
+| 520 | [Detect Capital](https://leetcode.com/problems/detect-capital/) | [easy/0520-detect-capital.py](easy/0520-detect-capital.py) · [easy/0520-detect-capital.ts](easy/0520-detect-capital.ts) |
+| 521 | [Longest Uncommon Subsequence I](https://leetcode.com/problems/longest-uncommon-subsequence-i/) | [easy/0521-longest-uncommon-subsequence-i.py](easy/0521-longest-uncommon-subsequence-i.py) · [easy/0521-longest-uncommon-subsequence-i.ts](easy/0521-longest-uncommon-subsequence-i.ts) |
+| 530 | [Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst/) | [easy/0530-minimum-absolute-difference-in-bst.py](easy/0530-minimum-absolute-difference-in-bst.py) · [easy/0530-minimum-absolute-difference-in-bst.ts](easy/0530-minimum-absolute-difference-in-bst.ts) |
+| 541 | [Reverse String II](https://leetcode.com/problems/reverse-string-ii/) | [easy/0541-reverse-string-ii.py](easy/0541-reverse-string-ii.py) · [easy/0541-reverse-string-ii.ts](easy/0541-reverse-string-ii.ts) |
+| 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | [easy/0543-diameter-of-binary-tree.py](easy/0543-diameter-of-binary-tree.py) · [easy/0543-diameter-of-binary-tree.ts](easy/0543-diameter-of-binary-tree.ts) |
+| 551 | [Student Attendance Record I](https://leetcode.com/problems/student-attendance-record-i/) | [easy/0551-student-attendance-record-i.py](easy/0551-student-attendance-record-i.py) · [easy/0551-student-attendance-record-i.ts](easy/0551-student-attendance-record-i.ts) |
 | 557 | [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/) | [easy/0557-reverse-words-in-a-string-iii.py](easy/0557-reverse-words-in-a-string-iii.py) |
 | 559 | [Maximum Depth of N-ary Tree](https://leetcode.com/problems/maximum-depth-of-n-ary-tree/) | [easy/0559-maximum-depth-of-n-ary-tree.py](easy/0559-maximum-depth-of-n-ary-tree.py) |
 | 561 | [Array Partition](https://leetcode.com/problems/array-partition/) | [easy/0561-array-partition.py](easy/0561-array-partition.py) |
