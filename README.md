@@ -11,7 +11,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 - `medium/` — Medium problems
 - `hard/` — Hard problems
 
-## Solved — Easy (858)
+## Solved — Easy (859)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -873,7 +873,8 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4120 | [Count Dominant Elements](https://leetcode.com/problems/count-dominant-elements/) | [easy/4120-count-dominant-elements.py](easy/4120-count-dominant-elements.py) · [easy/4120-count-dominant-elements.kt](easy/4120-count-dominant-elements.kt) |
 | 4125 | [Find the Mirror Exception](https://leetcode.com/problems/find-the-mirror-exception/) | [easy/4125-find-the-mirror-exception.py](easy/4125-find-the-mirror-exception.py) · [easy/4125-find-the-mirror-exception.java](easy/4125-find-the-mirror-exception.java) |
 | 4134 | [K-Step Array Simulation](https://leetcode.com/problems/k-step-array-simulation/) | [easy/4134-k-step-array-simulation.py](easy/4134-k-step-array-simulation.py) · [easy/4134-k-step-array-simulation.js](easy/4134-k-step-array-simulation.js) |
-## Solved — Medium (1682)
+| 4139 | [Longest Subsequence With Prime Differences I](https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/) | [easy/4139-longest-subsequence-with-prime-differences-i.py](easy/4139-longest-subsequence-with-prime-differences-i.py) |
+## Solved — Medium (1684)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2559,7 +2560,9 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4132 | [Valid Prefix Sum Rearrangement](https://leetcode.com/problems/valid-prefix-sum-rearrangement/) | [medium/4132-valid-prefix-sum-rearrangement.py](medium/4132-valid-prefix-sum-rearrangement.py) · [medium/4132-valid-prefix-sum-rearrangement.go](medium/4132-valid-prefix-sum-rearrangement.go) |
 | 4135 | [Minimum Steps to Target Cell](https://leetcode.com/problems/minimum-steps-to-target-cell/) | [medium/4135-minimum-steps-to-target-cell.py](medium/4135-minimum-steps-to-target-cell.py) · [medium/4135-minimum-steps-to-target-cell.js](medium/4135-minimum-steps-to-target-cell.js) |
 | 4136 | [Minimum Operations to Make Array Palindromic](https://leetcode.com/problems/minimum-operations-to-make-array-palindromic/) | [medium/4136-minimum-operations-to-make-array-palindromic.py](medium/4136-minimum-operations-to-make-array-palindromic.py) · [medium/4136-minimum-operations-to-make-array-palindromic.js](medium/4136-minimum-operations-to-make-array-palindromic.js) |
-## Solved — Hard (801)
+| 4140 | [Count Pairs With Equal Digit Sum and Index Gap](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/) | [medium/4140-count-pairs-with-equal-digit-sum-and-index-gap.py](medium/4140-count-pairs-with-equal-digit-sum-and-index-gap.py) |
+| 4141 | [Longest Subsequence With Prime Differences II](https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/) | [medium/4141-longest-subsequence-with-prime-differences-ii.py](medium/4141-longest-subsequence-with-prime-differences-ii.py) |
+## Solved — Hard (802)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -3365,4 +3368,5 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4133 | [Longest Mirror Subsequence](https://leetcode.com/problems/longest-mirror-subsequence/) | [hard/4133-longest-mirror-subsequence.py](hard/4133-longest-mirror-subsequence.py) · [hard/4133-longest-mirror-subsequence.go](hard/4133-longest-mirror-subsequence.go) |
 | 4137 | [Sort Array Using Prefix Reversals II](https://leetcode.com/problems/sort-array-using-prefix-reversals-ii/) | [hard/4137-sort-array-using-prefix-reversals-ii.py](hard/4137-sort-array-using-prefix-reversals-ii.py) · [hard/4137-sort-array-using-prefix-reversals-ii.js](hard/4137-sort-array-using-prefix-reversals-ii.js) |
 
-**Total solved: 3341**
+| 4142 | [Smallest Balanced Split Queries](https://leetcode.com/problems/smallest-balanced-split-queries/) | [hard/4142-smallest-balanced-split-queries.py](hard/4142-smallest-balanced-split-queries.py) |
+**Total solved: 3345**
