@@ -3374,5 +3374,5 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4137 | [Sort Array Using Prefix Reversals II](https://leetcode.com/problems/sort-array-using-prefix-reversals-ii/) | [hard/4137-sort-array-using-prefix-reversals-ii.py](hard/4137-sort-array-using-prefix-reversals-ii.py) · [hard/4137-sort-array-using-prefix-reversals-ii.js](hard/4137-sort-array-using-prefix-reversals-ii.js) |
 
 | 4142 | [Smallest Balanced Split Queries](https://leetcode.com/problems/smallest-balanced-split-queries/) | [hard/4142-smallest-balanced-split-queries.py](hard/4142-smallest-balanced-split-queries.py) |
-**Total solved: 3345**
+**Total solved: 3349**
 | 4147 | [Sum of Subarray Extremum Ratios II](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-ii/) | [hard/4147-sum-of-subarray-extremum-ratios-ii.py](hard/4147-sum-of-subarray-extremum-ratios-ii.py) |
