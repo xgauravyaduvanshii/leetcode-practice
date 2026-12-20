@@ -11,7 +11,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 - `medium/` — Medium problems
 - `hard/` — Hard problems
 
-## Solved — Easy (859)
+## Solved — Easy (860)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -874,7 +874,9 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4125 | [Find the Mirror Exception](https://leetcode.com/problems/find-the-mirror-exception/) | [easy/4125-find-the-mirror-exception.py](easy/4125-find-the-mirror-exception.py) · [easy/4125-find-the-mirror-exception.java](easy/4125-find-the-mirror-exception.java) |
 | 4134 | [K-Step Array Simulation](https://leetcode.com/problems/k-step-array-simulation/) | [easy/4134-k-step-array-simulation.py](easy/4134-k-step-array-simulation.py) · [easy/4134-k-step-array-simulation.js](easy/4134-k-step-array-simulation.js) |
 | 4139 | [Longest Subsequence With Prime Differences I](https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/) | [easy/4139-longest-subsequence-with-prime-differences-i.py](easy/4139-longest-subsequence-with-prime-differences-i.py) |
-## Solved — Medium (1684)
+| 4144 | [Sum of Subarray Extremum Ratios I](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-i/) | [easy/4144-sum-of-subarray-extremum-ratios-i.py](easy/4144-sum-of-subarray-extremum-ratios-i.py) |
+
+## Solved — Medium (1686)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2562,7 +2564,10 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4136 | [Minimum Operations to Make Array Palindromic](https://leetcode.com/problems/minimum-operations-to-make-array-palindromic/) | [medium/4136-minimum-operations-to-make-array-palindromic.py](medium/4136-minimum-operations-to-make-array-palindromic.py) · [medium/4136-minimum-operations-to-make-array-palindromic.js](medium/4136-minimum-operations-to-make-array-palindromic.js) |
 | 4140 | [Count Pairs With Equal Digit Sum and Index Gap](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/) | [medium/4140-count-pairs-with-equal-digit-sum-and-index-gap.py](medium/4140-count-pairs-with-equal-digit-sum-and-index-gap.py) |
 | 4141 | [Longest Subsequence With Prime Differences II](https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/) | [medium/4141-longest-subsequence-with-prime-differences-ii.py](medium/4141-longest-subsequence-with-prime-differences-ii.py) |
-## Solved — Hard (802)
+| 4145 | [Count Subarrays With Exactly Two Equal Endpoints](https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/) | [medium/4145-count-subarrays-with-exactly-two-equal-endpoints.py](medium/4145-count-subarrays-with-exactly-two-equal-endpoints.py) |
+| 4146 | [Maximum Score With Switching and Decay Penalties I](https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-i/) | [medium/4146-maximum-score-with-switching-and-decay-penalties-i.py](medium/4146-maximum-score-with-switching-and-decay-penalties-i.py) |
+
+## Solved — Hard (803)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -3370,3 +3375,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 
 | 4142 | [Smallest Balanced Split Queries](https://leetcode.com/problems/smallest-balanced-split-queries/) | [hard/4142-smallest-balanced-split-queries.py](hard/4142-smallest-balanced-split-queries.py) |
 **Total solved: 3345**
+| 4147 | [Sum of Subarray Extremum Ratios II](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-ii/) | [hard/4147-sum-of-subarray-extremum-ratios-ii.py](hard/4147-sum-of-subarray-extremum-ratios-ii.py) |
