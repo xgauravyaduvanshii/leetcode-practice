@@ -11,7 +11,7 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 - `medium/` — Medium problems
 - `hard/` — Hard problems
 
-## Solved — Easy (860)
+## Solved — Easy (861)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -875,8 +875,9 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4134 | [K-Step Array Simulation](https://leetcode.com/problems/k-step-array-simulation/) | [easy/4134-k-step-array-simulation.py](easy/4134-k-step-array-simulation.py) · [easy/4134-k-step-array-simulation.js](easy/4134-k-step-array-simulation.js) |
 | 4139 | [Longest Subsequence With Prime Differences I](https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/) | [easy/4139-longest-subsequence-with-prime-differences-i.py](easy/4139-longest-subsequence-with-prime-differences-i.py) |
 | 4144 | [Sum of Subarray Extremum Ratios I](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-i/) | [easy/4144-sum-of-subarray-extremum-ratios-i.py](easy/4144-sum-of-subarray-extremum-ratios-i.py) |
+| 4148 | [Total Character Score](https://leetcode.com/problems/total-character-score/) | [easy/4148-total-character-score.py](easy/4148-total-character-score.py) |
 
-## Solved — Medium (1686)
+## Solved — Medium (1688)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -2566,8 +2567,10 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4141 | [Longest Subsequence With Prime Differences II](https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/) | [medium/4141-longest-subsequence-with-prime-differences-ii.py](medium/4141-longest-subsequence-with-prime-differences-ii.py) |
 | 4145 | [Count Subarrays With Exactly Two Equal Endpoints](https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/) | [medium/4145-count-subarrays-with-exactly-two-equal-endpoints.py](medium/4145-count-subarrays-with-exactly-two-equal-endpoints.py) |
 | 4146 | [Maximum Score With Switching and Decay Penalties I](https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-i/) | [medium/4146-maximum-score-with-switching-and-decay-penalties-i.py](medium/4146-maximum-score-with-switching-and-decay-penalties-i.py) |
+| 4149 | [Sum of Subarray Extremum Ratios III](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iii/) | [medium/4149-sum-of-subarray-extremum-ratios-iii.py](medium/4149-sum-of-subarray-extremum-ratios-iii.py) |
+| 4150 | [Count Good Arrays](https://leetcode.com/problems/count-good-arrays/) | [medium/4150-count-good-arrays.py](medium/4150-count-good-arrays.py) |
 
-## Solved — Hard (803)
+## Solved — Hard (804)
 
 | # | Problem | Solution |
 |---|---------|----------|
@@ -3376,3 +3379,4 @@ My LeetCode solutions in Python, sorted by difficulty, then by problem number.
 | 4142 | [Smallest Balanced Split Queries](https://leetcode.com/problems/smallest-balanced-split-queries/) | [hard/4142-smallest-balanced-split-queries.py](hard/4142-smallest-balanced-split-queries.py) |
 **Total solved: 3349**
 | 4147 | [Sum of Subarray Extremum Ratios II](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-ii/) | [hard/4147-sum-of-subarray-extremum-ratios-ii.py](hard/4147-sum-of-subarray-extremum-ratios-ii.py) |
+| 4151 | [Sum of Subarray Extremum Ratios IV](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iv/) | [hard/4151-sum-of-subarray-extremum-ratios-iv.py](hard/4151-sum-of-subarray-extremum-ratios-iv.py) |
